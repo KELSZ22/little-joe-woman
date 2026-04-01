@@ -1,0 +1,130 @@
+{%- assign section_heading = section.settings.title | escape -%}
+
+{% assign snake_case_text = section.settings.custom_class
+  | downcase
+  | replace: ' ', '_'
+  | replace: '-', '_'
+  | replace: ',', ''
+%}
+
+{% style %}
+
+{% endstyle %}
+
+<section
+  class="
+    page-width
+    {{ section.settings.custom_class }}
+  "
+>
+  {% if section_heading != blank %}
+    <h2 class="h1">{{ section_heading }}</h2>
+  {% endif %}
+  <!-- Slider main container -->
+  <div class="swiper">
+    <!-- Additional required wrapper -->
+    <div class="swiper-wrapper">
+      {% for block in section.blocks %}
+        {% if block.settings.review_author != blank and block.settings.review_content != blank %}
+          <div class="review-block swiper-slide">
+            <div class="review-block-wrapper">
+              <h3 class="review-author">
+                {{ block.settings.review_author }}
+              </h3>
+              <div class="review-stars">
+                {% render 'five-star-ratings' %}
+              </div>
+              <div class="review-content">
+                {{ block.settings.review_content }}
+              </div>
+            </div>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+
+    <!-- If we need navigation buttons -->
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+</section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    
+    const {{ snake_case_text }}_swiper = new Swiper('.{{ section.settings.custom_class }} .swiper', {
+      // Optional parameters
+      slidesPerView: 2,
+      spaceBetween: 50,
+      autoHeight: false,
+      speed: 500, // ensure this matches your transition
+      loop: false,
+      // Navigation arrows
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+      breakpoints: {
+        '@0.00': {
+          slidesPerView: 1,
+          spaceBetween: 10
+        },
+        '@0.75': {
+          slidesPerView: 1,
+          spaceBetween: 20,
+        },
+        '@1.00': {
+          slidesPerView: 2,
+          spaceBetween: 30,
+        },
+        '@1.50': {
+          slidesPerView: 2,
+          spaceBetween: 40,
+        },
+      },
+    });
+
+});
+
+
+</script>
+
+{% schema %}
+{
+  "name": "Written reviews",
+  "settings": [
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": "Custom class"
+    }, {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Customer reviews"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "Review",
+      "settings": [
+        {
+          "type": "text",
+          "id": "review_author",
+          "label": "Review author"
+        }, {
+          "type": "richtext",
+          "id": "review_content",
+          "label": "Review content"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Written reviews"
+    }
+  ]
+}
+{% endschema %}

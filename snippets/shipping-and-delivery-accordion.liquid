@@ -1,0 +1,35 @@
+<div class="product__accordion accordion">
+    <button class="collapsible-header accordion__title inline-richtext h4">
+      Shipping & Delivery
+      <span class="untoggled">
+        <svg
+          fill="#fff"
+          width="14px"
+          height="14px"
+          viewBox="0 0 32 32"
+          xmlns="http://www.w3.org/2000/svg"
+          stroke="#fff"
+        >
+          <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M9,17h6v6a1,1,0,0,0,2,0V17h6a1,1,0,0,0,0-2H17V9a1,1,0,0,0-2,0v6H9a1,1,0,0,0,0,2Z"></path> </g>
+        </svg>
+      </span>
+      <span class="toggled" style="display: none;">
+        <svg
+          width="14x"
+          height="14px"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          stroke="#000000"
+        >
+          <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M6 12L18 12" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g>
+        </svg>
+      </span>
+    </button>
+    <div class="" style="">
+      <div class="collapsible-content accordion__content rte">
+        <!-- <div class="delivery-widget__manual"></div><br> -->
+        {% render 'pickup-availability' %}
+      </div>
+    </div>
+  </div>

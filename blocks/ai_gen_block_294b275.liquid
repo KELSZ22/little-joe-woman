@@ -1,0 +1,137 @@
+{% doc %}
+  @prompt
+    Create a code block that changes the default sorting option for collections to 'best-selling'
+
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .collection-sort-override-{{ ai_gen_id }} {
+    display: none;
+  }
+{% endstyle %}
+
+<div class="collection-sort-override-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <script>
+    (function() {
+      class CollectionSortOverride extends HTMLElement {
+        constructor() {
+          super();
+          this.defaultSortBy = "{{ block.settings.default_sort_by }}";
+          this.init();
+        }
+
+        init() {
+          // Only run on collection pages
+          if (!window.location.pathname.includes('/collections/')) {
+            return;
+          }
+
+          // Check if this is the initial page load without sort parameters
+          const urlParams = new URLSearchParams(window.location.search);
+          const hasSortBy = urlParams.has('sort_by');
+
+          if (!hasSortBy) {
+            this.applySorting();
+          }
+        }
+
+        applySorting() {
+          // Find the sort selector
+          const sortSelectors = document.querySelectorAll('select[name="sort_by"]');
+          
+          if (sortSelectors.length > 0) {
+            // Update all sort selectors on the page
+            sortSelectors.forEach(selector => {
+              selector.value = this.defaultSortBy;
+              
+              // Dispatch change event to trigger any listeners
+              const event = new Event('change', { bubbles: true });
+              selector.dispatchEvent(event);
+            });
+            
+            // If the page uses a form for sorting, submit it
+            const sortForm = document.querySelector('form[action*="sort_by"]');
+            if (sortForm) {
+              sortForm.submit();
+            } else {
+              // Otherwise, update the URL directly
+              const url = new URL(window.location.href);
+              url.searchParams.set('sort_by', this.defaultSortBy);
+              window.location.href = url.toString();
+            }
+          } else {
+            // If selectors aren't found immediately, they might be loaded later
+            // Try again after a short delay
+            setTimeout(() => {
+              const delayedSelectors = document.querySelectorAll('select[name="sort_by"]');
+              if (delayedSelectors.length > 0) {
+                this.applySorting();
+              }
+            }, 500);
+          }
+        }
+      }
+
+      customElements.define('collection-sort-override-{{ ai_gen_id }}', CollectionSortOverride);
+    })();
+  </script>
+</div>
+
+{% schema %}
+{
+  "name": "Collection Sort Default",
+  "tag": null,
+  "settings": [
+    {
+      "type": "select",
+      "id": "default_sort_by",
+      "label": "Default sort by",
+      "options": [
+        {
+          "value": "best-selling",
+          "label": "Best selling"
+        },
+        {
+          "value": "manual",
+          "label": "Featured"
+        },
+        {
+          "value": "title-ascending",
+          "label": "Alphabetically, A-Z"
+        },
+        {
+          "value": "title-descending",
+          "label": "Alphabetically, Z-A"
+        },
+        {
+          "value": "price-ascending",
+          "label": "Price, low to high"
+        },
+        {
+          "value": "price-descending",
+          "label": "Price, high to low"
+        },
+        {
+          "value": "created-ascending",
+          "label": "Date, old to new"
+        },
+        {
+          "value": "created-descending",
+          "label": "Date, new to old"
+        }
+      ],
+      "default": "best-selling"
+    },
+    {
+      "type": "paragraph",
+      "content": "This block changes the default sorting option for collections. It will only apply when a customer first visits a collection page without a sort parameter in the URL."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collection Sort Default"
+    }
+  ]
+}
+{% endschema %}

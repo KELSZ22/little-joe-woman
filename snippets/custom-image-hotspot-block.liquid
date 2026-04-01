@@ -1,0 +1,15 @@
+<div class="custom-image-hotspot-block swiper-slide">
+    <img src="{{ settings.image | image_url }}" class="custom-image-hotspot-block__img">
+    <div>{{ children }}</div>
+</div>
+
+{% stylesheet %}
+.custom-image-hotspot-block {
+    position: relative;
+}
+.custom-image-hotspot-block__img {
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+}
+{% endstylesheet %}

@@ -1,0 +1,119 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "settings": {
+        "show_collection_description": false,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "free_items_kUyekU": {
+      "type": "free-items",
+      "blocks": {
+        "column_TdfqHk": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/GWP_-_Red_yellow_sarong.jpg",
+            "title": "",
+            "text": "<p>Receive FREE sarong with every order. No minimum spend required.</p>"
+          }
+        },
+        "column_Kbqbwa": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/WhatsApp_Image_2025-06-03_at_10.12.59.jpg",
+            "title": "",
+            "text": "<p>Receive FREE beach bag with every order.<span> No minimum spend required</span>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "column_TdfqHk",
+        "column_Kbqbwa"
+      ],
+      "disabled": true,
+      "settings": {
+        "columns_per_row": 2,
+        "image_position": "left"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "custom_css": [
+        ".wc_product_review_title {display: none;}",
+        ".product-grid-container .grid__item {margin-right: -20px;}",
+        "@media screen and (max-width: 768px) {.grid--2-col-tablet-down .grid__item {margin-right: 0px; }}"
+      ],
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "color_scheme": "",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "standard",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "columns_mobile": "2",
+        "collection_category_menu": "products-sidebar",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "free_items_VGHxHd": {
+      "type": "free-items",
+      "blocks": {
+        "column_bBhVWw": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_8018.jpg",
+            "title": "",
+            "text": "<p>Receive FREE Lace Clutch Bag valued at $85 when you spend over $400 USD.</p>"
+          }
+        },
+        "column_EPHW7N": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/WhatsAppImage2025-05-06at12.45.12PM_d37f4e13-3af2-4f43-9a1e-1eff939ba6e2.jpg",
+            "title": "",
+            "text": "<p>Receive FREE ‍Bella Camisole <span> (valued at $160) when you spend over $600 USD</span>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "column_bBhVWw",
+        "column_EPHW7N"
+      ],
+      "custom_css": [
+        ".content-area {max-width: max-content;}",
+        "img {padding: 0; width: 120px;}",
+        ".multicolumn-item {max-width: 700px;}"
+      ],
+      "settings": {
+        "columns_per_row": 1,
+        "image_position": "left"
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "free_items_kUyekU",
+    "product-grid",
+    "free_items_VGHxHd"
+  ]
+}

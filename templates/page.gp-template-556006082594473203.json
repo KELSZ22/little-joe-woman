@@ -1,0 +1,25 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_556006148294050738": {
+      "settings": {
+        "checksum": "ed3f3026cfb066a72885b7df0ec83f2679dc8ab96b0780f28432ddeee478fe7f_1_1_0_0__1",
+        "ggI-Olqpa_R_text": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(26,25,24);font-size:14px;\">If you have any questions regarding sizing or fit or need assistance selecting your correct size,</span></p><p><span style=\"background-color:rgb(255,255,255);color:rgb(26,25,24);font-size:14px;\">please contact customer service at: </span><a href=\"mailto:customerservice@littlejoewoman.com\"><span style=\"font-size:14px;\"><i><u>customerservice@littlejoewoman.com</u></i></span></a><span style=\"font-size:14px;\"><i><u>.</u></i></span></p>",
+        "ggIVroV-Sy4_text": "International Size Guide",
+        "section_preload": "true"
+      },
+      "type": "gp-section-556006148294050738"
+    }
+  },
+  "order": [
+    "gp_section_556006148294050738"
+  ]
+}

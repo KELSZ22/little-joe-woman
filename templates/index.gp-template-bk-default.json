@@ -1,0 +1,1230 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "order": [
+    "image_banner_qjXWrz",
+    "rich_text_hyFW3A",
+    "scrolling_logos_W6GFtf",
+    "rich_text_eHJPGj",
+    "collection_slider_qBeWrj",
+    "video_background_zQCYaA",
+    "collection_list_FQz9i7",
+    "gp_global_section_555150674677990480_8VRPjJ",
+    "rich_text_HDqahd",
+    "custom_image_hotspot_qL7ViD",
+    "multicolumn_TLKVCE",
+    "rich_text_AkMEMf",
+    "free_items_nnVj9K",
+    "written_reviews_fDaedm",
+    "gp_global_section_555150710598009936_KwG6xi",
+    "17549054621584843b"
+  ],
+  "sections": {
+    "17549054621584843b": {
+      "block_order": [
+        "sauce_instagram_tiktok_ugc_live_feed_yWc7b4",
+        "sauce_instagram_tiktok_ugc_insta_shop_gallery_DpUDVa",
+        "sauce_instagram_tiktok_ugc_as_seen_on_gallery_X8QpVx"
+      ],
+      "blocks": {
+        "sauce_instagram_tiktok_ugc_as_seen_on_gallery_X8QpVx": {
+          "disabled": true,
+          "settings": {
+            "async_load": true,
+            "bg_color": "rgba(0,0,0,0)",
+            "bottom_space": 0,
+            "left_space": 0,
+            "right_space": 0,
+            "sm_bottom_space": 0,
+            "sm_left_space": 0,
+            "sm_right_space": 0,
+            "sm_top_space": 0,
+            "top_space": 0,
+            "user_id": ""
+          },
+          "type": "shopify://apps/sauce-instagram-tiktok-ugc/blocks/as-seen-on-gallery/210be7da-51e5-44ad-8997-282a659fdac8"
+        },
+        "sauce_instagram_tiktok_ugc_insta_shop_gallery_DpUDVa": {
+          "disabled": true,
+          "settings": {
+            "async_load": true,
+            "bg_color": "rgba(0,0,0,0)",
+            "bottom_space": 0,
+            "left_space": 0,
+            "right_space": 0,
+            "sm_bottom_space": 0,
+            "sm_left_space": 0,
+            "sm_right_space": 0,
+            "sm_top_space": 0,
+            "top_space": 0,
+            "user_id": ""
+          },
+          "type": "shopify://apps/sauce-instagram-tiktok-ugc/blocks/insta-shop-gallery/210be7da-51e5-44ad-8997-282a659fdac8"
+        },
+        "sauce_instagram_tiktok_ugc_live_feed_yWc7b4": {
+          "settings": {
+            "async_load": true,
+            "bg_color": "rgba(0,0,0,0)",
+            "bottom_space": 0,
+            "left_space": 0,
+            "right_space": 0,
+            "sm_bottom_space": 0,
+            "sm_left_space": 0,
+            "sm_right_space": 0,
+            "sm_top_space": 0,
+            "top_space": 0,
+            "user_id": ""
+          },
+          "type": "shopify://apps/sauce-instagram-tiktok-ugc/blocks/live-feed/210be7da-51e5-44ad-8997-282a659fdac8"
+        }
+      },
+      "settings": {
+        "include_margins": true
+      },
+      "type": "apps"
+    },
+    "collection_list_FQz9i7": {
+      "block_order": [
+        "featured_collection_bdRcfP",
+        "featured_collection_PKQgrd",
+        "featured_collection_KAb9mf",
+        "featured_collection_JbDrky",
+        "featured_collection_CKthPM",
+        "featured_collection_MNNBMz",
+        "featured_collection_VxRUnn",
+        "featured_collection_w7Gfe7"
+      ],
+      "blocks": {
+        "featured_collection_CKthPM": {
+          "settings": {
+            "collection": "above-knee-dresses",
+            "custom_title": ""
+          },
+          "type": "featured_collection"
+        },
+        "featured_collection_JbDrky": {
+          "settings": {
+            "collection": "below-knee-dresses",
+            "custom_title": ""
+          },
+          "type": "featured_collection"
+        },
+        "featured_collection_KAb9mf": {
+          "settings": {
+            "collection": "maxi-dresses",
+            "custom_title": ""
+          },
+          "type": "featured_collection"
+        },
+        "featured_collection_MNNBMz": {
+          "settings": {
+            "collection": "designer-dresses-for-women",
+            "custom_title": "All Dresses"
+          },
+          "type": "featured_collection"
+        },
+        "featured_collection_PKQgrd": {
+          "settings": {
+            "collection": "womens-silk-slip-dresses",
+            "custom_title": "Slip Dresses"
+          },
+          "type": "featured_collection"
+        },
+        "featured_collection_VxRUnn": {
+          "settings": {
+            "collection": "tops",
+            "custom_title": "Tops & Jackets"
+          },
+          "type": "featured_collection"
+        },
+        "featured_collection_bdRcfP": {
+          "settings": {
+            "collection": "newarrivals",
+            "custom_title": ""
+          },
+          "type": "featured_collection"
+        },
+        "featured_collection_w7Gfe7": {
+          "settings": {
+            "collection": "bottoms",
+            "custom_title": ""
+          },
+          "type": "featured_collection"
+        }
+      },
+      "settings": {
+        "color_scheme": "",
+        "columns_desktop": 4,
+        "columns_mobile": "1",
+        "custom_class": "shop-by-category",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "padding_bottom": 36,
+        "padding_top": 36,
+        "show_view_all": true,
+        "swipe_on_mobile": false,
+        "title": "SHOP BY CATEGORY"
+      },
+      "type": "collection-list"
+    },
+    "collection_slider_qBeWrj": {
+      "settings": {
+        "collection": "best-sellers-home",
+        "color_scheme": "",
+        "columns_desktop": 5,
+        "columns_mobile": "2",
+        "custom_class": "featured-collection-slider",
+        "custom_id": "custom_product_highlights",
+        "description": "",
+        "description_style": "body",
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "heading_size": "h1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "padding_bottom": 36,
+        "padding_top": 36,
+        "products_to_show": 25,
+        "quick_add": "standard",
+        "show_description": false,
+        "show_rating": false,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_view_all": false,
+        "swipe_on_mobile": false,
+        "title": "",
+        "view_all_style": "solid"
+      },
+      "type": "collection-slider"
+    },
+    "custom_image_hotspot_qL7ViD": {
+      "block_order": [
+        "custom_image_hotspot_block_EDiPYq",
+        "custom_image_hotspot_block_X4RWiL",
+        "custom_image_hotspot_block_pQRTYD",
+        "custom_image_hotspot_block_T47a86"
+      ],
+      "blocks": {
+        "custom_image_hotspot_block_EDiPYq": {
+          "block_order": [
+            "custom_hotspot_NcPGCG",
+            "custom_hotspot_iKTqN4"
+          ],
+          "blocks": {
+            "custom_hotspot_NcPGCG": {
+              "blocks": {},
+              "name": "Hotspot",
+              "settings": {
+                "horizontal": 48,
+                "product": "moonlight-maxi-dress-hanalei-flower-print",
+                "vertical": 38
+              },
+              "type": "custom-hotspot"
+            },
+            "custom_hotspot_iKTqN4": {
+              "blocks": {},
+              "disabled": true,
+              "name": "Hotspot",
+              "settings": {
+                "horizontal": 56,
+                "product": "candy-clutch-black-multicolour",
+                "vertical": 28
+              },
+              "type": "custom-hotspot"
+            }
+          },
+          "name": "Custom Hotspot Block",
+          "settings": {
+            "image": "shopify://shop_images/1_e6117da3-e26d-4ffe-86d2-6fae706a2eb5.png"
+          },
+          "type": "custom-image-hotspot-block"
+        },
+        "custom_image_hotspot_block_T47a86": {
+          "block_order": [
+            "custom_hotspot_NBBtnf",
+            "custom_hotspot_AA84Je",
+            "custom_hotspot_rGMqGW"
+          ],
+          "blocks": {
+            "custom_hotspot_AA84Je": {
+              "blocks": {},
+              "name": "Hotspot",
+              "settings": {
+                "horizontal": 47,
+                "product": "walker-bag-deep-tan",
+                "vertical": 68
+              },
+              "type": "custom-hotspot"
+            },
+            "custom_hotspot_NBBtnf": {
+              "blocks": {},
+              "name": "Hotspot",
+              "settings": {
+                "horizontal": 70,
+                "product": "dillon-sandal-deep-tan",
+                "vertical": 90
+              },
+              "type": "custom-hotspot"
+            },
+            "custom_hotspot_rGMqGW": {
+              "blocks": {},
+              "name": "Hotspot",
+              "settings": {
+                "horizontal": 69,
+                "product": "the-lindbergh-silk-dress-coral-watercolour-print",
+                "vertical": 35
+              },
+              "type": "custom-hotspot"
+            }
+          },
+          "name": "Custom Hotspot Block",
+          "settings": {
+            "image": "shopify://shop_images/unnamed_4_ad481400-72cd-42ef-84b7-3bfa25050b94.jpg"
+          },
+          "type": "custom-image-hotspot-block"
+        },
+        "custom_image_hotspot_block_X4RWiL": {
+          "block_order": [
+            "custom_hotspot_8dPGWi",
+            "custom_hotspot_mbq6gk"
+          ],
+          "blocks": {
+            "custom_hotspot_8dPGWi": {
+              "blocks": {},
+              "name": "Hotspot",
+              "settings": {
+                "horizontal": 35,
+                "product": "lenny-love-crochet-tote-bag-white-grey-beige",
+                "vertical": 71
+              },
+              "type": "custom-hotspot"
+            },
+            "custom_hotspot_mbq6gk": {
+              "blocks": {},
+              "name": "Hotspot",
+              "settings": {
+                "horizontal": 50,
+                "product": "lolita-maxi-dress-midnight-leopard-print",
+                "vertical": 50
+              },
+              "type": "custom-hotspot"
+            }
+          },
+          "name": "Custom Hotspot Block",
+          "settings": {
+            "image": "shopify://shop_images/What_Gail_s_Wearing.png"
+          },
+          "type": "custom-image-hotspot-block"
+        },
+        "custom_image_hotspot_block_pQRTYD": {
+          "block_order": [
+            "custom_hotspot_c6bX7z"
+          ],
+          "blocks": {
+            "custom_hotspot_c6bX7z": {
+              "blocks": {},
+              "name": "Hotspot",
+              "settings": {
+                "horizontal": 48,
+                "product": "gigi-maxi-dress-royal-pheasant",
+                "vertical": 40
+              },
+              "type": "custom-hotspot"
+            }
+          },
+          "name": "Custom Hotspot Block",
+          "settings": {
+            "image": "shopify://shop_images/2_122262b0-b6f7-4f50-9210-60726d64ec59.png"
+          },
+          "type": "custom-image-hotspot-block"
+        }
+      },
+      "name": "Custom Image Hotspot",
+      "settings": {
+        "hotspot_color": "#ffffff"
+      },
+      "type": "custom-image-hotspot"
+    },
+    "free_items_nnVj9K": {
+      "block_order": [
+        "column_Ncy3TD",
+        "column_ydJAPz",
+        "column_jUgbgJ",
+        "column_DDeVQE"
+      ],
+      "blocks": {
+        "column_DDeVQE": {
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/WhatsAppImage2025-05-06at12.45.12PM_d37f4e13-3af2-4f43-9a1e-1eff939ba6e2.jpg",
+            "text": "<p>Receive FREE ‍Bella Camisole <span> (valued at $160) when you spend over $600 USD</span>.</p>",
+            "title": ""
+          },
+          "type": "column"
+        },
+        "column_Ncy3TD": {
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/GWP_1_ff7eed17-1d6e-46e4-899e-96a9432029b9.jpg",
+            "text": "<p>Receive FREE Designer Sarong valued at $40 with every purchase.</p>",
+            "title": ""
+          },
+          "type": "column"
+        },
+        "column_jUgbgJ": {
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/WhatsApp_Image_2025-06-03_at_10.12.59_9b5ea6ad-a489-4164-830d-b91ae851d765.jpg",
+            "text": "<p>Receive FREE ‍LJW Beach Bag <span> (valued at $140) when you spend over $400 USD</span>.</p>",
+            "title": ""
+          },
+          "type": "column"
+        },
+        "column_ydJAPz": {
+          "settings": {
+            "image": "shopify://shop_images/IMG_8018.jpg",
+            "text": "<p>Receive FREE Lace Clutch Bag valued at $85 when you spend over $400 USD.</p>",
+            "title": ""
+          },
+          "type": "column"
+        }
+      },
+      "custom_css": [
+        ".content-area {max-width: max-content;}",
+        "img {padding: 0; width: 120px;}",
+        ".multicolumn-item {max-width: 700px;}"
+      ],
+      "settings": {
+        "columns_per_row": 1,
+        "image_position": "left"
+      },
+      "type": "free-items"
+    },
+    "gp_global_section_555150674677990480_8VRPjJ": {
+      "settings": {
+        "checksum": "",
+        "ggPXvykXxnb_label": "<p>CHAT WITH GAIL NOW</p>",
+        "ggbkb0DXb4r_text": "<p>If you have any questions about sizing, fit, color or anything else you may need to know about our brand, I will be here to personally answer all your inquiries.</p>",
+        "ggmtbfmWkjc_text": "YOUR PERSONAL STYLIST",
+        "section_preload": "off_lazy_script"
+      },
+      "type": "gp-global-section-555150674677990480"
+    },
+    "gp_global_section_555150710598009936_KwG6xi": {
+      "settings": {
+        "checksum": "",
+        "gg2mFD5qRrf_text": "<span style=\"font-size:14px;\"><strong>ETHICAL, SUSTAINABLE, &amp;</strong></span><br><span style=\"font-size:14px;\"><strong>FAIR TRADE</strong></span>",
+        "gg7q3WUG8OF_text": "<span style=\"font-size:14px;\"><strong>FREE ALTERATIONS AND</strong></span><br><span style=\"font-size:14px;\"><strong>PERSONAL STYLING</strong></span>",
+        "ggMl7QLJqpb_text": "<p><span style=\"font-size:14px;\">For your most perfect fit</span></p>",
+        "ggPC_xzreTY_text": "<p><span style=\"font-size:14px;\">Via DHL on qualifying orders</span></p>",
+        "ggUmO9Qsyl-_text": "<p><span style=\"font-size:14px;\">By a team of experienced &amp;</span></p><p><span style=\"font-size:14px;\">talented local women</span></p>",
+        "ggjvAsUrNEe_text": "<span style=\"font-size:14px;\"><strong>FREE WORLDWIDE SHIPPING</strong></span>",
+        "section_preload": "off_lazy_script"
+      },
+      "type": "gp-global-section-555150710598009936"
+    },
+    "image_banner_qjXWrz": {
+      "block_order": [
+        "banner_stars_944EDE",
+        "text_GQj4eF",
+        "buttons_98jkhK"
+      ],
+      "blocks": {
+        "banner_stars_944EDE": {
+          "settings": {
+            "text": "10,000+ Satisfied Customers Worldwide"
+          },
+          "type": "banner_stars"
+        },
+        "buttons_98jkhK": {
+          "settings": {
+            "button_label_1": "SHOP NOW",
+            "button_label_2": "",
+            "button_label_3": "",
+            "button_link_1": "shopify://collections/newarrivals",
+            "button_link_2": "",
+            "button_link_3": "",
+            "button_style_secondary_1": false,
+            "button_style_secondary_2": false,
+            "button_style_secondary_3": false
+          },
+          "type": "buttons"
+        },
+        "text_GQj4eF": {
+          "settings": {
+            "text": "Timeless pieces for life, work and everything in between.",
+            "text_style": "body"
+          },
+          "type": "text"
+        }
+      },
+      "settings": {
+        "color_scheme": "scheme-1",
+        "custom_class": "main-image-banner",
+        "desktop_content_alignment": "left",
+        "desktop_content_position": "middle-right",
+        "image": "shopify://shop_images/LJW_LP_NEW_1.jpg",
+        "image_2": "shopify://shop_images/Landing_Page_Mobile_copy_708e8883-721f-40f2-a853-495cda9bfa07.jpg",
+        "image_behavior": "none",
+        "image_height": "adapt",
+        "image_overlay_opacity": 0,
+        "mobile_content_alignment": "center",
+        "show_text_below": false,
+        "show_text_box": false,
+        "stack_images_on_mobile": false
+      },
+      "type": "image-banner"
+    },
+    "multicolumn_TLKVCE": {
+      "block_order": [
+        "column_673Tci",
+        "column_KcifiY"
+      ],
+      "blocks": {
+        "column_673Tci": {
+          "settings": {
+            "image": "shopify://shop_images/gempages_551153789537616769-c9a7-min.png",
+            "link": "",
+            "link_label": "",
+            "text": "",
+            "title": ""
+          },
+          "type": "column"
+        },
+        "column_KcifiY": {
+          "settings": {
+            "image": "shopify://shop_images/gempages_551153789537616769-c9a7053f-102c-44e3-bfe2-d18ad2ddc0f6.png",
+            "link": "",
+            "link_label": "",
+            "text": "",
+            "title": ""
+          },
+          "type": "column"
+        }
+      },
+      "disabled": true,
+      "settings": {
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "column_alignment": "center",
+        "columns_desktop": 2,
+        "columns_mobile": "1",
+        "custom_class": "shop-what-gail-images",
+        "heading_size": "h1",
+        "image_ratio": "adapt",
+        "image_width": "full",
+        "padding_bottom": 36,
+        "padding_top": 0,
+        "swipe_on_mobile": false,
+        "title": ""
+      },
+      "type": "multicolumn"
+    },
+    "rich_text_AkMEMf": {
+      "block_order": [
+        "button_pmzXrV"
+      ],
+      "blocks": {
+        "button_pmzXrV": {
+          "settings": {
+            "button_label": "DISCOVER MORE",
+            "button_label_2": "",
+            "button_link": "https://littlejoewoman.com/collections/whatgailswearing",
+            "button_link_2": "",
+            "button_style_secondary": false,
+            "button_style_secondary_2": false
+          },
+          "type": "button"
+        }
+      },
+      "disabled": true,
+      "settings": {
+        "color_scheme": "",
+        "content_alignment": "center",
+        "custom_class": "",
+        "desktop_content_position": "center",
+        "full_width": true,
+        "padding_bottom": 8,
+        "padding_top": 0
+      },
+      "type": "rich-text"
+    },
+    "rich_text_HDqahd": {
+      "block_order": [
+        "heading_CHnLGt",
+        "text_Pkjh3W",
+        "text_BdNUXQ"
+      ],
+      "blocks": {
+        "heading_CHnLGt": {
+          "settings": {
+            "heading": "SHOP WHAT GAIL'S WEARING",
+            "heading_size": "h1"
+          },
+          "type": "heading"
+        },
+        "text_BdNUXQ": {
+          "disabled": true,
+          "settings": {
+            "text": "<p>A collection of her most favorite pieces, curated for the woman who loves</p><p>effortless elegance.</p>"
+          },
+          "type": "text"
+        },
+        "text_Pkjh3W": {
+          "settings": {
+            "text": "<p>A collection of her most favorite pieces, curated for the woman who loves effortless elegance.</p>"
+          },
+          "type": "text"
+        }
+      },
+      "settings": {
+        "color_scheme": "",
+        "content_alignment": "center",
+        "custom_class": "shop-what-gail-heading",
+        "desktop_content_position": "center",
+        "full_width": true,
+        "padding_bottom": 28,
+        "padding_top": 40
+      },
+      "type": "rich-text"
+    },
+    "rich_text_eHJPGj": {
+      "block_order": [
+        "heading_Dxp7NY",
+        "text_iJzbwp",
+        "button_qkwjbt"
+      ],
+      "blocks": {
+        "button_qkwjbt": {
+          "settings": {
+            "button_label": "SHOP ALL",
+            "button_label_2": "",
+            "button_link": "shopify://collections/best-sellers-home",
+            "button_link_2": "",
+            "button_style_secondary": false,
+            "button_style_secondary_2": false
+          },
+          "type": "button"
+        },
+        "heading_Dxp7NY": {
+          "settings": {
+            "heading": "2026 COLLECTION",
+            "heading_size": "h1"
+          },
+          "type": "heading"
+        },
+        "text_iJzbwp": {
+          "settings": {
+            "text": "<p>Refresh your wardrobe with Little Joe Woman's latest designs made with luxurious fabrics and feminine details.</p>"
+          },
+          "type": "text"
+        }
+      },
+      "settings": {
+        "color_scheme": "",
+        "content_alignment": "center",
+        "custom_class": "collection-heading",
+        "desktop_content_position": "center",
+        "full_width": true,
+        "padding_bottom": 52,
+        "padding_top": 40
+      },
+      "type": "rich-text"
+    },
+    "rich_text_hyFW3A": {
+      "block_order": [
+        "heading_PxAYPB"
+      ],
+      "blocks": {
+        "heading_PxAYPB": {
+          "settings": {
+            "heading": "AS SEEN IN",
+            "heading_size": "h2"
+          },
+          "type": "heading"
+        }
+      },
+      "settings": {
+        "color_scheme": "",
+        "content_alignment": "center",
+        "custom_class": "",
+        "desktop_content_position": "center",
+        "full_width": false,
+        "padding_bottom": 0,
+        "padding_top": 36
+      },
+      "type": "rich-text"
+    },
+    "scrolling_logos_W6GFtf": {
+      "block_order": [
+        "logo_hGjqbH",
+        "logo_J6RiW4",
+        "logo_r3mWmg",
+        "logo_ewppXB",
+        "logo_fT98Hn",
+        "logo_dU8UmX",
+        "logo_8L8itM",
+        "logo_g4ATXj",
+        "logo_Bn9diT",
+        "logo_L4aHFM",
+        "logo_qAPYbr",
+        "logo_edtiwR",
+        "logo_B8nUAC",
+        "logo_grcKpQ",
+        "logo_Vfk4mG"
+      ],
+      "blocks": {
+        "logo_8L8itM": {
+          "settings": {
+            "logo": "shopify://shop_images/gempages_551153789537616769-1c104d11-6bf7-47eb-b0d5-8e344b3750bd.png",
+            "logo_width": 100
+          },
+          "type": "logo"
+        },
+        "logo_B8nUAC": {
+          "settings": {
+            "logo": "shopify://shop_images/vogue-logo-png.png",
+            "logo_width": 60
+          },
+          "type": "logo"
+        },
+        "logo_Bn9diT": {
+          "settings": {
+            "logo": "shopify://shop_images/gempages_551153789537616769-70670fd8-ae2f-4137-96b2-57e7fe1b2140.png",
+            "logo_width": 120
+          },
+          "type": "logo"
+        },
+        "logo_J6RiW4": {
+          "settings": {
+            "logo": "shopify://shop_images/gempages_551153789537616769-a394e543-3acc-4158-97a0-53081ca4133b.png",
+            "logo_width": 70
+          },
+          "type": "logo"
+        },
+        "logo_L4aHFM": {
+          "settings": {
+            "logo": "shopify://shop_images/gempages_551153789537616769-c3b0b4e1-0f01-4aa9-9e15-ba6dc6145de6.png",
+            "logo_width": 120
+          },
+          "type": "logo"
+        },
+        "logo_Vfk4mG": {
+          "settings": {
+            "logo": "shopify://shop_images/Prestige-logo.png",
+            "logo_width": 90
+          },
+          "type": "logo"
+        },
+        "logo_dU8UmX": {
+          "settings": {
+            "logo": "shopify://shop_images/gempages_551153789537616769-c35fc68b-ce3f-4c48-8613-183587ce771c.png",
+            "logo_width": 80
+          },
+          "type": "logo"
+        },
+        "logo_edtiwR": {
+          "settings": {
+            "logo": "shopify://shop_images/gempages_551153789537616769-1baffd39-5d74-451a-baee-83e54aea5464.png",
+            "logo_width": 70
+          },
+          "type": "logo"
+        },
+        "logo_ewppXB": {
+          "settings": {
+            "logo": "shopify://shop_images/gempages_551153789537616769-a41e5179-3092-4ae2-a557-93efb29ceab3.png",
+            "logo_width": 170
+          },
+          "type": "logo"
+        },
+        "logo_fT98Hn": {
+          "settings": {
+            "logo": "shopify://shop_images/gempages_551153789537616769-931ddf0e-8c3b-4685-a6f1-3bd02f9f0d5f.png",
+            "logo_width": 70
+          },
+          "type": "logo"
+        },
+        "logo_g4ATXj": {
+          "settings": {
+            "logo": "shopify://shop_images/gempages_551153789537616769-8fc74821-8776-4db1-b1d7-48e232a1a0af.png",
+            "logo_width": 120
+          },
+          "type": "logo"
+        },
+        "logo_grcKpQ": {
+          "settings": {
+            "logo": "shopify://shop_images/Grazia-Logo-psvg.png",
+            "logo_width": 70
+          },
+          "type": "logo"
+        },
+        "logo_hGjqbH": {
+          "settings": {
+            "logo": "shopify://shop_images/gempages_551153789537616769-6ade9e3f-947b-44dd-9147-531528635800.png",
+            "logo_width": 50
+          },
+          "type": "logo"
+        },
+        "logo_qAPYbr": {
+          "settings": {
+            "logo": "shopify://shop_images/gempages_551153789537616769-8a7be765-dedd-4c7a-85a0-e2de19ec55b4.png",
+            "logo_width": 50
+          },
+          "type": "logo"
+        },
+        "logo_r3mWmg": {
+          "settings": {
+            "logo": "shopify://shop_images/gempages_551153789537616769-cce917b7-21bf-4660-b2ff-c2df663d924f.png",
+            "logo_width": 130
+          },
+          "type": "logo"
+        }
+      },
+      "settings": {
+        "color_scheme": "",
+        "logo_width": 100,
+        "padding_bottom": 0,
+        "padding_top": 0,
+        "scroll_speed": 10,
+        "spacing": 35
+      },
+      "type": "scrolling-logos"
+    },
+    "video_background_zQCYaA": {
+      "settings": {
+        "button_link": "shopify://collections/best-sellers",
+        "button_text": "SHOP NOW",
+        "content_position": "center",
+        "custom_class": "",
+        "desktop_height": 700,
+        "heading": "Best Sellers",
+        "mobile_height": 500,
+        "overlay_opacity": 0,
+        "subheading": "Explore our best-selling women's dresses — timeless styles and everyday favorites loved by all.",
+        "video_url": "shopify://files/videos/best-sellers-new-video-desktop.mp4",
+        "video_url_mobile": "shopify://files/videos/best-sellers-new-video-mobile.mp4"
+      },
+      "type": "video-background"
+    },
+    "written_reviews_fDaedm": {
+      "block_order": [
+        "review_rwGChQ",
+        "review_ikjcMR",
+        "review_tRxB7r",
+        "review_3GdnHE",
+        "review_Lwb8Pg",
+        "review_DUPfGN",
+        "review_HrqbWg",
+        "review_yEG7xF",
+        "review_DWgNUj",
+        "review_L4rWpH",
+        "review_t7Ybzc",
+        "review_matPYC",
+        "review_fVAGaa",
+        "review_KdygVq",
+        "review_hpF8j4",
+        "review_JeYRGb",
+        "review_DACgYM",
+        "review_Hy33F4",
+        "review_ihrieQ",
+        "review_kRqdaH",
+        "review_8DxEca",
+        "review_GNF3UA",
+        "review_6eFr7Q",
+        "review_f3iJPr",
+        "review_Vp6jVK",
+        "review_kd93cE",
+        "review_7CmRiA",
+        "review_wJQgX6",
+        "review_tGiqKe",
+        "review_kp4GFz",
+        "review_VKph4q",
+        "review_yYNMpi",
+        "review_P4KjBz",
+        "review_GXUGxA",
+        "review_bz3ccB",
+        "review_kJHmFC",
+        "review_NLAKxw",
+        "review_T8JdAf",
+        "review_eEgt4y",
+        "review_dnzjUc",
+        "review_9Ya4dp",
+        "review_EN86QP",
+        "review_gjcRU9",
+        "review_M3BXbm",
+        "review_67JaD4",
+        "review_UwGQjr",
+        "review_A6AMYD",
+        "review_z3Kriq",
+        "review_fjRBdG",
+        "review_BPYUpz"
+      ],
+      "blocks": {
+        "review_3GdnHE": {
+          "settings": {
+            "review_author": "Jennifer - Palm Springs, USA",
+            "review_content": "<p>Hi Gail,</p><p>Just purchased!! Yahoo for me! I did the 2 Wild Honey dresses -so feminine & sexy, but mellow & easy. I also bought the Nika maxi in black. Your site us very user friendly.</p><p>Thanks! I love it!Very excited, your style is fabulous. Ahhhhhh Gail - thank you so much!</p>"
+          },
+          "type": "review"
+        },
+        "review_67JaD4": {
+          "settings": {
+            "review_author": "Dianne - Lennox Head, Australia",
+            "review_content": "<p>Thanks Gail, you were so helpful with my<br/>enquiry about size and length - my pants fit like a glove...</p>"
+          },
+          "type": "review"
+        },
+        "review_6eFr7Q": {
+          "settings": {
+            "review_author": "Gisela - Sweden",
+            "review_content": "<p>Hi Gail,</p><p>You are an inspiration to me.</p><p>Your inner beauty shines through, making you even more beautiful and sattvic.</p><p>And I do looooove your fashion line - your Little Joe Woman store will be the first I stop at when I come to Bali!</p><p>Take care!</p>"
+          },
+          "type": "review"
+        },
+        "review_7CmRiA": {
+          "settings": {
+            "review_author": "Emma x - Queenstown, New Zealand",
+            "review_content": "<p>I can’t wait to receive all my lovely items.</p><p>Your dresses are my absolute faves and I always get so many compliments when wearing them.</p>"
+          },
+          "type": "review"
+        },
+        "review_8DxEca": {
+          "settings": {
+            "review_author": "Sandra - New Zealand",
+            "review_content": "<p>Thanks so much Gail, I loved my order so much, I just made another one!</p><p>Looking forward to receiving my next Little Joe order, I feel like your clothes are<br/>made for me! </p>"
+          },
+          "type": "review"
+        },
+        "review_9Ya4dp": {
+          "settings": {
+            "review_author": "Nicole - Edmonton, Canada",
+            "review_content": "<p>Hi Gail,</p><p>Thank you so much. I am beyond appreciative that you are essentially offering a couture service, and the size inclusivity will open so many doors.</p>"
+          },
+          "type": "review"
+        },
+        "review_A6AMYD": {
+          "settings": {
+            "review_author": "Nicole - Edmonton, Canada",
+            "review_content": "<p>Dear Gail and Team,</p><p>Thank you for the beautiful custom length<br/>dresses.</p><p>I love them!</p><p>They are a perfect fit!</p><p>I am so excited to have something pretty and fresh to wear for our very short summer season.</p><p>I am so proud to wear your designs!</p>"
+          },
+          "type": "review"
+        },
+        "review_BPYUpz": {
+          "settings": {
+            "review_author": "Susan - Victoria, Australia",
+            "review_content": "<p>Hi Gail,</p><p>Just letting you know that I received the slip dress and white leather jacket. </p><p>OMG I f......love it. I put the outfit on with the Montana boots and it look fabulous. I literally cannot wait to wear this out. </p><p>Thanks so much. I appreciate how accommodating you have been to make this outfit perfect for me and for keeping me updated.</p><p>Hope you're having a great day!</p>"
+          },
+          "type": "review"
+        },
+        "review_DACgYM": {
+          "settings": {
+            "review_author": "DJS",
+            "review_content": "<p>Thanks Gail,</p><p>And thank you for the amazing customer experience.</p><p>I’ll order from your website and thank you for letting me return post X Mas if it’s not quite right. Xx<br/><br/><br/><br/></p>"
+          },
+          "type": "review"
+        },
+        "review_DUPfGN": {
+          "settings": {
+            "review_author": "Beverly - Colorado,USA",
+            "review_content": "<p>Hi Gail,</p><p>You were so kind to thank me for my positive review, but I have to tell you about the positive response I got when I wore my new jacket! I walked into a room of beautiful, fashionable women, and several of them said, “This jacket is gorgeous! Where did you get it?!”</p><p>These women are 10 years younger than me and weren’t familiar with your brand. I sent the link to your website to all of them, and they were very excited. I love how your pieces bridge age, body shape and style.</p><p>Thank you for being so interactive with your customers and for being a ray of sunshine in this world!</p>"
+          },
+          "type": "review"
+        },
+        "review_DWgNUj": {
+          "settings": {
+            "review_author": "Jennifer - Palm Springs, United States",
+            "review_content": "<p>Hi Gail,</p><p>From the first moment I noticed Little Joe Woman, I have been so impressed.The communication is meaningful, the response time is almost immediate, and the customer service is beyond superior! I felt heard, valued, and appreciated. The website is awesome- great descriptions, super sizing charts, and terrific clarity. The designs are gorgeous! The clothes are stunning. I am so excited to wear my four new dresses. Thank you so much!!!</p>"
+          },
+          "type": "review"
+        },
+        "review_EN86QP": {
+          "settings": {
+            "review_author": "Traci - Victoria, Australia",
+            "review_content": "<p>Good morning﻿ </p><p>May I please just say I love my boots, I purchased the tan ones a couple of years ago and am just so happy with my new black ones  thank you Gail.</p>"
+          },
+          "type": "review"
+        },
+        "review_GNF3UA": {
+          "settings": {
+            "review_author": "Leanda - Sydney, Australia",
+            "review_content": "<p>Hi Gail,</p><p>Got your lovely message and will order later today as soon as I get home and thanks so much for your care and promptness.</p><p>Have a lovely day.</p>"
+          },
+          "type": "review"
+        },
+        "review_GXUGxA": {
+          "settings": {
+            "review_author": "Nicole - Edmonton, Canada",
+            "review_content": "<p>Hi Gail,</p><p>Thank you so much, your custom length is<br/>a really nice offer.</p><p>In future, since custom length is an option I will look at the slip dresses.</p><p>I’m very much looking forward to my new wardrobe of pretty summer dresses.</p>"
+          },
+          "type": "review"
+        },
+        "review_HrqbWg": {
+          "settings": {
+            "review_author": "Jennifer - Palm Springs, USA",
+            "review_content": "<p>Hi Gail,</p><p>Is it silly that I want to visit Bali JUST to see your store?! I mean, AND Bali……but, mainly your store! Haha Are you closer to 1 of the 2 Four Seasons resorts? I so appreciate your advice re. sizing, you’re the best!</p>"
+          },
+          "type": "review"
+        },
+        "review_Hy33F4": {
+          "settings": {
+            "review_author": "Renee - Victoria, Australia",
+            "review_content": "<p>I love that white Wild At Heart limited edition T-shirt.</p><p>I still wear many of your pieces, so many years later and still always get remarks.</p><p>Hope your business is going okay... it’s been a crazy year.</p><p>Thanks again for your help </p>"
+          },
+          "type": "review"
+        },
+        "review_JeYRGb": {
+          "settings": {
+            "review_author": "Sharyn - Queensland, Australia",
+            "review_content": "<p>Hi Gail...</p><p>﻿I literally just unpacked my beautiful dress and wanted to say a big THANK YOU... it is absolutely perfect and I LOVE it.</p><p>The packaging is also beautiful.</p><p>Thank you for going to the effort to make sure it was exactly what I wanted, it is so appreciated.<br/><br/><br/><br/></p>"
+          },
+          "type": "review"
+        },
+        "review_KdygVq": {
+          "settings": {
+            "review_author": "Amelia - Nedlands, Western Australia",
+            "review_content": "<p>Love the skirt! Arrived quickly and the packaging never ceases to amaze me!</p><p>Thank you so much xxx</p>"
+          },
+          "type": "review"
+        },
+        "review_L4rWpH": {
+          "settings": {
+            "review_author": "Tammy - Queensland, Australia",
+            "review_content": "<p>This is how all online packages should arrive!!</p><p>Thank you @LITTLEJOEWOMAN</p>"
+          },
+          "type": "review"
+        },
+        "review_Lwb8Pg": {
+          "settings": {
+            "review_author": "Amie - Malibu, California",
+            "review_content": "<p>Hi Gail,</p><p>Need to send an appreciation message. I bought a jumpsuit from you for my 40th - 14 years ago. I still love it! Thank you. I wore it recently and it still rocks ❤️</p>"
+          },
+          "type": "review"
+        },
+        "review_M3BXbm": {
+          "settings": {
+            "review_author": "Christina - Singapore",
+            "review_content": "<p>Gail,</p><p>Can’t thank you enough for this! You have no idea how helpful you’ve been, what amazing customer service.</p><p>Thank you, thank you, thank you!</p>"
+          },
+          "type": "review"
+        },
+        "review_NLAKxw": {
+          "settings": {
+            "review_author": "Renata - NSW, Australia",
+            "review_content": "<p>Can’t wait for the weather to warm up so<br/>I can wear my beautiful Can﻿yon Lands blouse.</p><p>Thanks for always taking the time to answer my questions so quickly with your outstanding customer service Gail!</p>"
+          },
+          "type": "review"
+        },
+        "review_P4KjBz": {
+          "settings": {
+            "review_author": "Jenni - Sydney, Australia",
+            "review_content": "<p>My new Wild At Heart t-shirts just turned up.</p><p>Love the new packaging!!!</p><p>Love, love the tees - the size S is perfect with my tits!</p>"
+          },
+          "type": "review"
+        },
+        "review_T8JdAf": {
+          "settings": {
+            "review_author": "Joanna - Ontario, Canada",
+            "review_content": "<p>Amazing brand !</p><p>Beautiful clothes. And the customized service is the icing on the cake for me !</p>"
+          },
+          "type": "review"
+        },
+        "review_UwGQjr": {
+          "settings": {
+            "review_author": "Vanessa - New Zealand",
+            "review_content": "<p>Excellent customer service and shipment came quickly.</p><p>Product was well made and came dressed in the most beautiful bamboo box.</p><p>New favourite piece! </p>"
+          },
+          "type": "review"
+        },
+        "review_VKph4q": {
+          "settings": {
+            "review_author": "Chiquita - Albuquerque, United States",
+            "review_content": "<p>I have loved every garment I’ve purchased<br/>from Little Joe Woman - they are always sensual, feminine and casually comfortable.</p><p>They make me feel alive and sexy when I wear them.</p><p>Take care!</p>"
+          },
+          "type": "review"
+        },
+        "review_Vp6jVK": {
+          "settings": {
+            "review_author": "Natalie - Wollongong, Australia",
+            "review_content": "<p>Hi Gail,</p><p>We can’t wait to come back to Bali - we usually come twice a year and sometimes more frequently, we just love it there.</p><p>I also love visiting your store in Seminyak as your clothing is perfect for me and my lifestyle so am thankful that for now I can<br/>purchase online.</p><p>I can’t believe that a supermodel would email me back  I follow you on Instagram and love seeing your photos and past achievements as a model.</p><p>It must have been an interesting journey.</p><p>Thank you again Gail, stay safe and I hope to be on the Island Of The Gods soon.</p>"
+          },
+          "type": "review"
+        },
+        "review_bz3ccB": {
+          "settings": {
+            "review_author": "Candy - NSW, Australia",
+            "review_content": "<p>Thank you Gail for always inspiring us and for designing such beautiful clothes.</p><p>I love every piece of my Little Joe Woman wardrobe!</p>"
+          },
+          "type": "review"
+        },
+        "review_dnzjUc": {
+          "settings": {
+            "review_author": "May - Singapore",
+            "review_content": "<p>Hello,</p><p>I was at the Agora Curated event in Singapore on Friday and spotted a few of your pieces there and bought a dress that I’m already in love with﻿!</p><p>Can’t wait for my online order from you to arrive!!!</p>"
+          },
+          "type": "review"
+        },
+        "review_eEgt4y": {
+          "settings": {
+            "review_author": "Martha - Illinois, USA",
+            "review_content": "<p>Hi Gail,</p><p>I have just received the zebra skirt last Thursday, it’s beautiful, I love it!</p><p>Thank you so much!</p>"
+          },
+          "type": "review"
+        },
+        "review_f3iJPr": {
+          "settings": {
+            "review_author": "xxx Renata - NSW,Australia",
+            "review_content": "<p>Good morning Gail,</p><p>Just to let you know my gorgeous tee’s arrived and the size small is perfect.</p><p>Can’t wait to wear them.</p><p>Thank you as always,</p>"
+          },
+          "type": "review"
+        },
+        "review_fVAGaa": {
+          "settings": {
+            "review_author": "Sandra - New Zealand",
+            "review_content": "<p>Thanks so much for the amazing clothes Gail. The compliments have been insane.</p><p>I finally feel like I have finally found a designer who gets ME!</p><p>Not to mention your personal marketing is exceptional so I admire you in a business sense too.</p><p>We have a boutique company too - we sell property.</p>"
+          },
+          "type": "review"
+        },
+        "review_fjRBdG": {
+          "settings": {
+            "review_author": "California, USA",
+            "review_content": "<p>In love with my beautiful Honey Kisses blouse which I paired with the matching skirt.</p><p>The off the shoulder stays off the shoulder too when you lift your arms up.</p><p>Lots of comments - it’s lovely to wear.</p>"
+          },
+          "type": "review"
+        },
+        "review_gjcRU9": {
+          "settings": {
+            "review_author": "Lisa - Bankstown, Australia",
+            "review_content": "<p>Hi,</p><p>Just wanted to let you know my Rhode sandals arrived today and I’m so excited they look just like they did on the model and they look great on, and so comfortable .</p><p>Thank you so much!</p>"
+          },
+          "type": "review"
+        },
+        "review_hpF8j4": {
+          "settings": {
+            "review_author": "Jennifer - Palm Springs, United States",
+            "review_content": "<p>Hi Gail,</p><p>I just want to say: I’m still out of town, but just received a text that my goodies are on the way. When I saw the text, I was out with friends & let out a little joyful gasp!</p><p>So excited!!!!!!!! Thanks again, Gail, for being so spectacular!!!!!</p>"
+          },
+          "type": "review"
+        },
+        "review_ihrieQ": {
+          "settings": {
+            "review_author": "Hugs, Kathryn - Queenstown, New Zealand",
+            "review_content": "<p>Hi Gail,</p><p>I’m loving the gorgeous limited edition black t-shirt - I’m also loving my Little Joe dresses.</p><p>They have been a favourite staple of my summer wardrobe over the years and I always feel very special when wearing one of your designs.</p><p>Thank you.</p>"
+          },
+          "type": "review"
+        },
+        "review_ikjcMR": {
+          "settings": {
+            "review_author": "Elizabeth - USA",
+            "review_content": "<p>Gail,</p><p>I luv the quality and fit of the black top, I had to get it in white too :) I also luv supporting your brand because you are so sweet!!! ♥️</p>"
+          },
+          "type": "review"
+        },
+        "review_kJHmFC": {
+          "settings": {
+            "review_author": "Joanna - Ancaster, Canada",
+            "review_content": "<p>Such a stylish and comfortable boot that<br/>looks amazing dressed up or with more casual pieces.</p><p>So versatile - I’ve ordered my second pair of Montana boots already :)</p>"
+          },
+          "type": "review"
+        },
+        "review_kRqdaH": {
+          "settings": {
+            "review_author": "Natalie - NSW, Australia",
+            "review_content": "<p>Good afternoon Gail,</p><p>Thank you for checking my order - I would in fact like two of the Baby I Know skirts (1 for me and 1 for my sister).</p><p>I hope you are well in Bali, I’m missing being there so much.</p><p>I hope we all can get back there again soon.</p><p>Thank you again and who knew there were still people out there with such excellent service!</p><p> </p><p>Kind Regards,</p>"
+          },
+          "type": "review"
+        },
+        "review_kd93cE": {
+          "settings": {
+            "review_author": "Fiona - New Zealand",
+            "review_content": "<p>Hi Gail,</p><p>My first order arrived yesterday, I think everything except the leather jacket which is on its way. LOVE!!! Such gorgeous pieces all<br/>of them!</p><p>My husband particularly loves the Mysterious Ways jaguar print maxi dress.</p><p>Thanks so much xx</p>"
+          },
+          "type": "review"
+        },
+        "review_kp4GFz": {
+          "settings": {
+            "review_author": "Sharon - Sydney, Australia",
+            "review_content": "<p>Thank you Gail,</p><p>I love, love, love all my purchases past and present - they are all gorgeous, versatile and timeless.</p>"
+          },
+          "type": "review"
+        },
+        "review_matPYC": {
+          "settings": {
+            "review_author": "Angie - Sydney, Australia",
+            "review_content": "<p>So much looove for you Gail and all that you’re doing.</p><p>Little Joe Woman ticks all the boxes.</p><p>Such a beautiful rarity - thank you... xx</p>"
+          },
+          "type": "review"
+        },
+        "review_rwGChQ": {
+          "settings": {
+            "review_author": "Cath - Palm Springs, USA",
+            "review_content": "<p>Hi Gail,</p><p>For the “Take you there” (LOVE the name), I’d like it in black! Please forward me an online invoice. Do you need any information or do you have it? Again, you are just spectacular. I love a phenomenal business, as yours!</p><p>You’re doing a fine job!Will all my new delicious goodies come together OR will the last dress ordered be a separate package? I’ll wear them in good times. Can I tag you, or shall I tag the store? Keep up the wonderful job!……already looking forward to next season!</p>"
+          },
+          "type": "review"
+        },
+        "review_t7Ybzc": {
+          "settings": {
+            "review_author": "Leanne - New Zealand",
+            "review_content": "<p>Hi Gail,</p><p>I love the t-shirt... thank you very much... and all the packaging... and the scrunchies!</p><p>It’s all very beautiful - very much appreciated.</p>"
+          },
+          "type": "review"
+        },
+        "review_tGiqKe": {
+          "settings": {
+            "review_author": "Basha - Queensland, Australia",
+            "review_content": "<p>Gail,</p><p>The jumpsuit is divine and will get a lot of wear during the summer.</p><p>Thanks again.</p>"
+          },
+          "type": "review"
+        },
+        "review_tRxB7r": {
+          "settings": {
+            "review_author": "Debra xx - Queensland, Australia",
+            "review_content": "<p>Hi Gail,</p><p>Thanks so much for your advice on wearing a bikini top as a pretty bra which I bought yesterday and is perfect. Also Thank You for the Ella bache mist which I discovered when packing my bag! Your customer service is the best and love shopping with you.</p><p>Thanks again!</p>"
+          },
+          "type": "review"
+        },
+        "review_wJQgX6": {
+          "settings": {
+            "review_author": "Angie - Sydney, Australia",
+            "review_content": "<p>Thanks so much Gail - the new graphic tee feels so soft and light on.</p><p>I lovvvvvve it... ditto my new white Keyboard Riff dress.</p><p>Thanks again for going the extra mile with the other beautiful Reflections top too. You’re the best! Xx</p>"
+          },
+          "type": "review"
+        },
+        "review_yEG7xF": {
+          "settings": {
+            "review_author": "Penny xxx - NewZealand",
+            "review_content": "<p>Hello Gail,</p><p>My beautiful shirts and exquisite camis arrived today and they’re lovely, and they fit perfectly!</p><p>Thank you, I’m thrilled!</p><p>My daughter just loves wearing your garments, she says your white with animal stripes top is her ‘fave.’</p><p>Thanks for the scrunchies too - I have short hair but my two granddaughters will love them.</p>"
+          },
+          "type": "review"
+        },
+        "review_yYNMpi": {
+          "settings": {
+            "review_author": "Erica - NSW, Australia",
+            "review_content": "<p>An amazingly beautiful leather jacket and<br/>such an easy experience to purchase from Little Joe online.</p><p>My jacket arrived super fast too.</p><p>I’m so in love with my leather jacket - it’s my favourite :)</p>"
+          },
+          "type": "review"
+        },
+        "review_z3Kriq": {
+          "settings": {
+            "review_author": "Tracey - Western Australia",
+            "review_content": "<p>In love with this beautiful My Angel dress with sequins sprinkled across the top - photos don’t do it justice!</p><p>I’m a huge fan of LJW with 15 dresses with various names in various prints and colours in this style.</p><p>Gail chooses the most gorgeous fabrics, so that not only are her clothes well cut, but they’ve a delight to wear.</p><p>I get so many compliments wearing LJW clothing and have many items including shirts, dresses, shirts and scarves.</p><p>Cannot recommend high enough.</p>"
+          },
+          "type": "review"
+        }
+      },
+      "settings": {
+        "custom_class": "written-reviews",
+        "title": "Customer reviews"
+      },
+      "type": "written-reviews"
+    }
+  }
+}

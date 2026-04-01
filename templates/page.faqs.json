@@ -1,0 +1,295 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "custom_collapsible_E79yzk": {
+      "type": "custom-collapsible",
+      "blocks": {
+        "collapsible_row_egYP9B": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Are your jars airtight?",
+            "icon": "none",
+            "row_content": "<p>Yes, they are. We carefully select the items we carry for both function & style. Our Artisan Acacia jars have airtight silicone seals that ensure the lids securely seal the containers. Our Marrakech Spice Jars have screw caps that ensure spices stay fresh longer. Our <a href=\"https://mayfairhome.co/collections/atelier/products/sydney-sleek-stackable-clear-bins\" target=\"_blank\">Sydney Scandi Stackable bins </a>also have airtight lids. </p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_M8XT67": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is Borosilicate glass? Is it safe for food storage?",
+            "icon": "none",
+            "row_content": "<p>Absolutely. In fact, it is THE standard for food safety when in comes to glass. Borosilicate glass is the glass of choice used in medical labs because it does not allow chemicals to leach. It has higher heat resistance compared to ordinary glass so you it's safe to have around the hot cooking stove. It's also thermal-shock resistant - so it can withstand sudden changes in temperature and not crack. Best of all, it is more durable and less breakable than ordinary glass. </p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_7g47tU": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Are your labels waterproof? Oil-proof?",
+            "icon": "none",
+            "row_content": "<p>Our labels are made of premium matte repositionable vinyl that’s waterproof, oil-proof, and overall weather-proof – meaning they can even be left outdoors and they will not peel off nor fade. We only use non-solvent based inks, making them toxin-free and fade-proof as well.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_KJiJ4x": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Why do I need to apply the labels myself? Can you deliver the items with the labels installed already?",
+            "icon": "none",
+            "row_content": "<p>We endeavor to get your orders to you in the fastest possible time and in the most pristine condition, while adhering to strict sanitary practices. To achieve this, we’ve intentionally designed our operations to have minimal pass-on handling of each product. Rest assured, our labels are application-friendly, repositionable, and will not leave any white adhesive residue, should you need to make adjustments to the application. Step by step instructions will be sent along with your package and you may also view our <a href=\"https://mayfairhome.co/pages/easy-breezy-label-application\" target=\"_blank\">Easy Breezy Label Application video</a>.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_egUEHB": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do you apply the labels?",
+            "icon": "none",
+            "row_content": "<p>You don’t need to be an expert to apply our labels. They are made of premium-grade vinyl that are easy to position and apply. They are also repositionable and leave no white adhesive residue should you need to adjust the application.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_9GiN44": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What happens if there are bubbles on my label after application? What should I do?",
+            "icon": "none",
+            "row_content": "<p>Not to worry! Our labels are repositionable – meaning you can gently and easily peel them off and re-apply them again. Starting from either the left or right side of the label, make sure to smooth the whole length of the label up and down as you smooth the label towards the other end. And because our labels are premium-grade, it will leave no white adhesive residue should you need to adjust the application - even after several times. Should you wish to re-position your label best you do it within the hour of first application.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_yxdjKm": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What if I applied my label unevenly? What should I do?",
+            "icon": "none",
+            "row_content": "<p>Not to worry! Our labels are repositionable – meaning you can gently and easily peel them off and re-apply them again. Starting from either the left or right side of the label, make sure to smooth the whole length of the label up and down as you smooth the label towards the other end. And because our labels are premium-grade, it will leave no white adhesive residue should you need to adjust the application - even after several times. Should you wish to re-position your label best you do it within the hour of first application.<br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_RryqdP": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Are your containers safe for food storage? Storing baby food?",
+            "icon": "none",
+            "row_content": "<p>All our containers are made of materials that are certified by the US FDA as food-grade, <a href=\"https://mayfairhome.co/collections/pantry-jars/bpa-free-plastic\" target=\"_blank\">BPA-free</a>, and lead-free.<br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_WzDg7L": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can we wash the jars and containers even with the labels on them?",
+            "icon": "none",
+            "row_content": "<p>Absolutely! Our labels are water-proof and oil-proof so you can wash them without fear of the print fading nor the label peeling off.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_7eJAgX": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I change the customization on my order once I've checked out?",
+            "icon": "none",
+            "row_content": "<p>To ensure we fulfill your orders faithfully and within the shortest possible time, we strictly adhere to a stringent customization process. As such, we cannot accept alterations or revisions once the order has been checked out. We strongly encourage and prompt our customers to review and double check their customizations with a Confirmation box before submitting their orders. We appreciate your understanding on this matter.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_egYP9B",
+        "collapsible_row_M8XT67",
+        "collapsible_row_7g47tU",
+        "collapsible_row_KJiJ4x",
+        "collapsible_row_egUEHB",
+        "collapsible_row_9GiN44",
+        "collapsible_row_yxdjKm",
+        "collapsible_row_RryqdP",
+        "collapsible_row_WzDg7L",
+        "collapsible_row_7eJAgX"
+      ],
+      "settings": {
+        "custom_class": "faqs-page",
+        "caption": "",
+        "heading": "General FAQs",
+        "faqs_page": "",
+        "seemore_label": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image": "shopify://shop_images/faqs-image_1.png",
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_wR3x4N": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_gbC3x8": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shipping FAQ",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_gbC3x8"
+      ],
+      "settings": {
+        "custom_class": "shipping-faq-heading",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_3MTtmz": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_WMLVh3": {
+          "type": "heading",
+          "settings": {
+            "heading": "Processing time",
+            "heading_size": "h1"
+          }
+        },
+        "text_TyFhRe": {
+          "type": "text",
+          "settings": {
+            "text": "<p>All orders are processed within a standard 7-10 business days. Orders without customization may be processed within 5-7 days. Orders are not shipped or delivered on holidays. </p><p>If we are experiencing a high volume of orders, shipments may be delayed by a few days. Please allow additional days in transit for delivery. If there will be a significant delay in shipment of your order, we will contact you via email or telephone.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_WMLVh3",
+        "text_TyFhRe"
+      ],
+      "settings": {
+        "custom_class": "faqs-processing-time",
+        "image": "shopify://shop_images/Rectangle_255.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_Ppw8tG": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_QKRNkW": {
+          "type": "heading",
+          "settings": {
+            "heading": "Contact information",
+            "heading_size": "h1"
+          }
+        },
+        "text_qr87xi": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Get in touch with us at <a href=\"mailto:hello@mayfairhome.co \" title=\"mailto:hello@mayfairhome.co \"><em><strong>hello@mayfairhome.co</strong></em><strong> </strong></a>for any inquiries, support, or feedback. We’re here to assist you and ensure you have the best experience with Mayfair Home. Feel free to reach out—we’d love to hear from you!</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_QKRNkW",
+        "text_qr87xi"
+      ],
+      "settings": {
+        "custom_class": "faqs-contact-information",
+        "image": "shopify://shop_images/Rectangle_255_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_gQEMjL": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_aCVUzk": {
+          "type": "heading",
+          "settings": {
+            "heading": "International shipping",
+            "heading_size": "h1"
+          }
+        },
+        "text_bBm9pc": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We ship worldwide! For shipping outside the Philippines, please email us at <a href=\"mailto:hello@mayfairhome.co \" title=\"mailto:hello@mayfairhome.co \"><em><strong>hello@mayfairhome.co </strong></em></a>to request a personalized shipping quote. We’re happy to assist you in bringing Mayfair Home to your doorstep, no matter where you are!</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_aCVUzk",
+        "text_bBm9pc"
+      ],
+      "settings": {
+        "custom_class": "faqs-international-shipping",
+        "image": "shopify://shop_images/Rectangle_255_2.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "custom_collapsible_E79yzk",
+    "rich_text_wR3x4N",
+    "image_with_text_3MTtmz",
+    "image_with_text_Ppw8tG",
+    "image_with_text_gQEMjL"
+  ]
+}

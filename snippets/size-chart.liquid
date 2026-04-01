@@ -1,0 +1,116 @@
+{% assign type = product_type | downcase %}
+
+{% if type == 'Gift Cards' %}
+
+
+{% else %}
+
+{% if type != 'bags' and type != 'accessories' and type != 'gift cards' %}
+  <p style="cursor: initial; font-family: 'Open Sans', sans-serif;">To find your best fit, please use our</p>
+  <button
+    class="size-chart-toggle"
+    type="button"
+    data-dialog="dialogOne"
+    style="
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: underline;
+      text-decoration-color: red;
+      text-underline-offset: 3px;
+      margin-bottom: 16px;
+    "
+  >
+    <span style="color: red;">International Size Chart </span>
+  </button>
+
+  <dialog id="dialogOne">
+    <!-- <p style="text-align: left;">Please use our Size Guide to find your best fit.</p> -->
+
+    {% if type == 'boots' or type == 'sandals' %}
+      <h4 style="text-align: left;">
+        <strong><span>INTERNATIONAL SIZING CHART</span></strong>
+      </h4>
+      <div class="image-wrap" style="max-width: 100%;">
+        <a href="mailto:customerservice@littlejoewoman.com?subject=Product Question">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0158/4864/files/footwear_430x.jpg?v=1701926766"
+            alt="Sizing Chart"
+            data-rimg=""
+          >
+        </a>
+      </div>
+
+    {% else %}
+      <h4 style="text-align: left;">
+        <strong><span>INTERNATIONAL SIZING CHART:</span></strong>
+      </h4>
+      <div class="image-wrap" style="max-width: 100%;">
+        <a href="mailto:customerservice@littlejoewoman.com?subject=Product Question">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0158/4864/files/sizing_e8782032-1d78-4476-9131-20b96f6e3503.jpg?v=1707188633"
+            alt="Sizing Chart"
+            data-rimg=""
+          >
+        </a>
+      </div>
+    {% endif %}
+
+    <!--
+      <p style="text-align: left">Our online customer service representative will be happy to help with any questions you might have.
+      <a href="mailto:customerservice@littlejoewoman.com">customerservice@littlejoewoman.com</a></p>
+    -->
+    <button type="button" class="closeDialog">Close</button>
+  </dialog>
+
+  {% style %}
+    #dialogOne{
+    width: 100%;
+    max-width:700px;
+    max-height: auto;;
+    padding:30px 30px 70px 30px;
+    border:0;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+    border-radius:5px;
+    position:relative;
+    }
+
+    #dialogOne button{
+    position:absolute;
+    bottom:20px;
+    right:30px;
+    background:#000000;
+    color:#ffffff;
+    padding: 3px;
+    }
+    #dialogOne p{
+    color:#aaa;
+    padding-bottom:10px;
+    line-height:2;
+    font-size:14px;
+    }
+    #dialogOne img {
+      width: 100%;
+    }
+  {% endstyle %}
+
+  <script>
+  document.querySelectorAll("[data-dialog]").forEach(button => {
+    button.addEventListener("click", () => {
+      const dialog = document.querySelector(`#${button.dataset.dialog}`);
+      dialog.showModal();
+
+      document.body.style.overflow = "hidden";
+      document.documentElement.style.overflow = "hidden";
+
+      dialog.querySelector(".closeDialog").addEventListener("click", () => {
+        dialog.close();
+        document.body.style.removeProperty("overflow");
+        document.documentElement.style.removeProperty("overflow");
+      })
+    })
+  });
+  </script>
+{% endif %}
+
+{% endif %}

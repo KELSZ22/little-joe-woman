@@ -1,0 +1,57 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_na8xpg": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_DBChyp": {
+          "type": "heading",
+          "settings": {
+            "heading": "Join the Mayfair & Co. community",
+            "heading_size": "h1"
+          }
+        },
+        "text_wrcVhA": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Mayfair & Co. is looking to connect and collaborate with talented creators like you. Our brand focuses on home goods and decor, and we're all about the joy of modern homemaking. Turn any space into a sanctuary with our chic and functional home organizing accessories. Join our team and bring your unique talents to our brand. Let's work together to create something special. We look forward to hearing from you.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_DBChyp",
+        "text_wrcVhA"
+      ],
+      "custom_css": [
+        ".rich-text__blocks{max-width: 80rem !important;}"
+      ],
+      "settings": {
+        "custom_class": "",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    },
+    "collabs": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "rich_text_na8xpg",
+    "collabs"
+  ]
+}

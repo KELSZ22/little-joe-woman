@@ -1,0 +1,34 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_555152718293894333": {
+      "settings": {
+        "checksum": "3e51f9581eb7a5cce2304e4d8723fdfa8d5631cb90a9df254d41416225c35bb0_1_1_0_0__1",
+        "ggEtVQoASTb_text": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;About Us",
+        "ggyBq0mK0LX_text": "<p>Founded in New York, moved to Sydney and now based on the amazing island of Bali, Little Joe Woman by Gail Elliott is a women's fashion brand of resort wear, and it’s Co-Founder, Creative Director and Designer Gail Elliott is a world-renowned model and beauty icon.</p><p>&nbsp;</p><p>Gail has graced the fashion pages, covers and runways for the world’s top international fashion magazines and designers and is known for her sense of style.</p><p>&nbsp;</p><p>Gail and her husband, Joe Coffey who is the CEO of their brand Little Joe Woman by Gail Elliott, lived in New York for 24 years where she enjoyed a long and successful career as a model and he as a property developer.</p><p>&nbsp;</p><p>As a young woman living in the city during the famous ’supermodel’ era, Gail worked for all the preeminent designers and heralded photographers, stylists and fashion editors and came to appreciate quality, luxury and how beautiful clothes can make a woman feel.</p><p>&nbsp;</p><p>The brand was inspired by Gail’s need to express her fashion experience and style in a hands-on and creative way by balancing style, comfort and rock-chic elegance and draws on inspiration from her life and her love of the fashion world.</p>",
+        "section_preload": "true"
+      },
+      "type": "gp-section-555152718293894333"
+    },
+    "gp_section_555153209044239226": {
+      "settings": {
+        "checksum": "ddd823f00a9eb7aa2092bb63271491ab3a39992905860345d4a4dae2bdabf1fa_1_1_0_0__1",
+        "ggC8Za2PXlP_text": "<p>Working from their own design studio and factory in Bali, they produce ethically and sustainably with local pattern makers, seamstresses and craftsmen.</p><p>&nbsp;</p><p>Gail’s designs struck a cord with her supermodel girlfriends Cindy Crawford, Yasmin Le Bon and Helena Christensen and Little Joe Woman’s reputation for ’supermodel style’ and exceptional quality were solidified in the international fashion arena.</p><p>&nbsp;</p><p>She designs luxe, high quality, timeless pieces for life, work and everything in between and you will love living in Little Joe Woman.</p>",
+        "ggCmG7bOTWt_label": "<p>Shop now</p>"
+      },
+      "type": "gp-section-555153209044239226"
+    }
+  },
+  "order": [
+    "gp_section_555152718293894333",
+    "gp_section_555153209044239226"
+  ]
+}

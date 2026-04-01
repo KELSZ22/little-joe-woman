@@ -1,0 +1,48 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_555766675127927585": {
+      "settings": {
+        "checksum": "4cf94ab5b36df395f83209b342aeab7bafe6b1320746c5f7387c3a2995820e8d_1_1_0_0__1",
+        "gg0-pMC-s7k_label": "<p><span style=\"font-size:14px;\">Help</span></p>",
+        "gg75w8EbBNT_text": "<span style=\"font-size:14px;\"><strong>For Refunds/Returns/Exchanges &amp; All Other Inquiries</strong></span>",
+        "gg9wDFSqqHZ_label": "<p><span style=\"font-size:14px;\">Sizing</span></p>",
+        "ggGo5MRzXyC_label": "<p><span style=\"font-size:14px;\">Returns</span></p>",
+        "ggKIu13nyE8_label": "<p><span style=\"font-size:14px;\">Shipping</span></p>",
+        "ggL2flAE97__label": "<p><span style=\"font-size:14px;\">My Account</span></p>",
+        "ggV1aok7cpn_text": "<p><span style=\"font-size:14px;\">If at any time you have any questions, please email </span><a href=\"mailto:customerservice@littlejoewoman.com\"><span style=\"font-size:14px;\"><i><u>customerservice@littlejoewoman.com</u></i></span></a><span style=\"font-size:14px;\"><i>&nbsp;</i></span><br><span style=\"font-size:14px;\">during business hours (9 am to 5.30 pm) GMT+8.</span></p>",
+        "ggb9K5gSiNN_text": "<p><span style=\"font-size:14px;\">On receiving your Return Authorisation Number, you will be provided with the address to post your return parcel to. We will notify you by email once your return has been received and processed.</span></p>",
+        "ggor5cdZdMQ_text": "Contact Us",
+        "ggvMrC1WNIu_label": "<p><span style=\"font-size:14px;\">FAQs</span></p>",
+        "section_preload": "true"
+      },
+      "type": "gp-section-555766675127927585"
+    },
+    "gp_section_555768931093054707": {
+      "settings": {
+        "checksum": "6ff893e9eab6949ae565caf1e0d421bf496f63164b9be41d3e20ecee70ece786_1_1_0_0__1",
+        "gg1_sB3pZ8s_text": "<p><span style=\"font-size:14px;\"><strong>Subject *</strong></span></p>",
+        "gg2i7OoEfoo_text": "<span style=\"font-size:14px;\"><strong>Contact Us</strong></span>",
+        "gg8RFJzGk2t_text": "<p><span style=\"font-size:14px;\"><strong>Message *</strong></span></p>",
+        "ggUFZI-pyj6_errorMessage": "Can’t send email. Please try again later.",
+        "ggUFZI-pyj6_successMessage": "Thanks for contacting us. We'll get back to you as soon as possible.",
+        "ggUPvi3IXGs_label": "Send",
+        "gge8Pgz_XG3_text": "<p><span style=\"font-size:14px;\"><strong>Email *</strong></span></p>",
+        "ggyWsxCSE4T_text": "<p><span style=\"font-size:14px;\"><strong>Full Name *</strong></span></p>"
+      },
+      "type": "gp-section-555768931093054707"
+    }
+  },
+  "order": [
+    "gp_section_555766675127927585",
+    "gp_section_555768931093054707"
+  ]
+}

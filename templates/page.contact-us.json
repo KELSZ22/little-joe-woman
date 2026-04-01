@@ -1,0 +1,102 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_VxFFbn": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_nPbNNL": {
+          "type": "heading",
+          "settings": {
+            "heading": "Need More Guidance?",
+            "heading_size": "h1"
+          }
+        },
+        "text_mnq6NU": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Learn more from our FAQs or send us a message or inquiry below.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_nPbNNL",
+        "text_mnq6NU"
+      ],
+      "settings": {
+        "custom_class": "contact-section-one",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 8
+      }
+    },
+    "multicolumn_GPMeGa": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_xqgjj7": {
+          "type": "column",
+          "settings": {
+            "title": "FAQs",
+            "text": "<p>Answers to the most frequently asked questions.</p>",
+            "link_label": "Link",
+            "link": "shopify://pages/frequently-asked-questions"
+          }
+        }
+      },
+      "block_order": [
+        "column_xqgjj7"
+      ],
+      "settings": {
+        "custom_class": "contact-section-two",
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "contact_form_TKA7KW": {
+      "type": "contact-form",
+      "settings": {
+        "heading": "Send a message or inquiry.",
+        "heading_size": "h1",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_VxFFbn",
+    "multicolumn_GPMeGa",
+    "contact_form_TKA7KW"
+  ]
+}

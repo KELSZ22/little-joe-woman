@@ -1,0 +1,401 @@
+{% schema %}
+{
+  "name": "Recently Viewed",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "RECENTLY VIEWED"
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "min": 4,
+      "max": 12,
+      "step": 1,
+      "label": "Max products to show",
+      "default": 8
+    }
+  ],
+  "presets": [
+    {
+      "name": "Recently Viewed"
+    }
+  ]
+}
+{% endschema %}
+
+<style>
+.rv-section {
+  padding: 40px 0;
+  overflow: hidden;
+}
+
+.rv-heading {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin: 0 0 20px 0;
+  padding: 0 16px;
+}
+
+.rv-carousel-wrapper {
+  position: relative;
+}
+
+.rv-track-container {
+  overflow: hidden;
+  padding: 0 15px;
+}
+
+.rv-track {
+  display: flex;
+  gap: 16px;
+  transition: transform 0.4s ease;
+  will-change: transform;
+}
+
+.rv-card {
+  flex: 0 0 calc(16.666% - 14px);
+  min-width: 0;
+}
+
+.rv-card-image-wrap {
+  position: relative;
+  overflow: hidden;
+  background: #f5f5f5;
+  aspect-ratio: 3/4;
+  display: block;
+}
+
+.rv-card-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.rv-card-image-wrap:hover img {
+  transform: scale(1.04);
+}
+
+.rv-card-info {
+  padding: 10px 0 0;
+}
+
+.rv-card-title {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin: 0 0 4px;
+  color: #111;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rv-card-stars {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-bottom: 3px;
+}
+
+.rv-card-stars .star {
+  font-size: 11px;
+  color: #111;
+}
+
+.rv-card-stars .rv-review-count {
+  font-size: 11px;
+  color: #555;
+  margin-left: 2px;
+}
+
+.rv-card-price {
+  font-size: 12px;
+  color: #111;
+  margin: 0;
+}
+
+.rv-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  transition: box-shadow 0.2s;
+  padding: 0;
+}
+
+.rv-btn:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.22);
+}
+
+.rv-btn svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.rv-btn--prev {
+  left: 6px;
+}
+
+.rv-btn--next {
+  right: 6px;
+}
+
+.rv-btn--hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.rv-mobile-grid {
+  display: none;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  padding: 0 16px;
+}
+
+.rv-mobile-grid .rv-card {
+  flex: unset;
+  min-width: unset;
+}
+
+@media (max-width: 767px) {
+  .rv-carousel-wrapper {
+    display: none;
+  }
+
+  .rv-mobile-grid {
+    display: grid;
+  }
+
+  .rv-heading {
+    padding: 0 16px;
+  }
+}
+</style>
+
+<section class="rv-section" data-section-id="{{ section.id }}" data-section-type="recently-viewed">
+  <h2 class="rv-heading">{{ section.settings.heading }}</h2>
+
+  <div class="rv-carousel-wrapper" id="rv-carousel-{{ section.id }}">
+    <button class="rv-btn rv-btn--prev rv-btn--hidden" aria-label="Previous" id="rv-prev-{{ section.id }}">
+    </button>
+
+    <div class="rv-track-container">
+      <div class="rv-track" id="rv-track-{{ section.id }}">
+      </div>
+    </div>
+
+    <button class="rv-btn rv-btn--next" aria-label="Next" id="rv-next-{{ section.id }}">
+    </button>
+  </div>
+
+  <div class="rv-mobile-grid" id="rv-mobile-{{ section.id }}">
+  </div>
+</section>
+
+<script>
+(function() {
+  var sectionId = '{{ section.id }}';
+  var maxProducts = {{ section.settings.products_to_show }};
+  var moneyFormat = {{ shop.money_format | json }};
+
+  function formatMoney(cents) {
+    if (typeof cents === 'string') {
+      cents = cents.replace('.', '');
+    }
+    cents = parseInt(cents, 10);
+    var amount = (cents / 100).toFixed(2);
+    var amountNoDecimals = Math.round(cents / 100).toString();
+    var amountWithComma = amount.replace('.', ',');
+    var amountNoDecimalsWithComma = amountNoDecimals.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+
+    return moneyFormat
+      .replace(/\{\{amount\}\}/g, amount)
+      .replace(/\{\{amount_no_decimals\}\}/g, amountNoDecimals)
+      .replace(/\{\{amount_with_comma_separator\}\}/g, amountWithComma)
+      .replace(/\{\{amount_no_decimals_with_comma_separator\}\}/g, amountNoDecimalsWithComma);
+  }
+
+  function renderStars(rating, count) {
+    if (!rating || !count || count === 0) return '';
+    var fullStars = Math.round(rating);
+    var html = '<div class="rv-card-stars">';
+    for (var i = 0; i < 5; i++) {
+      html += '<span class="star">' + (i < fullStars ? '★' : '☆') + '</span>';
+    }
+    html += '<span class="rv-review-count">(' + count + ')</span>';
+    html += '</div>';
+    return html;
+  }
+
+  function buildCard(product) {
+    var image = product.featured_image ? product.featured_image : '';
+    var imgTag = image
+      ? '<img src="' + image + '" alt="' + product.title + '" loading="lazy">'
+      : '<div style="width:100%;height:100%;background:#eee;"></div>';
+    var rating = product.metafields && product.metafields.reviews ? product.metafields.reviews.rating : 0;
+    var reviewCount = product.metafields && product.metafields.reviews ? product.metafields.reviews.rating_count : 0;
+
+    return '<div class="rv-card">'
+      + '<a class="rv-card-image-wrap" href="' + product.url + '">' + imgTag + '</a>'
+      + '<div class="rv-card-info">'
+      + '<p class="rv-card-title">' + product.title + '</p>'
+      + renderStars(rating, reviewCount)
+      + '<p class="rv-card-price">' + formatMoney(product.price) + '</p>'
+      + '</div>'
+      + '</div>';
+  }
+
+  function initCarousel(products) {
+    var track = document.getElementById('rv-track-' + sectionId);
+    var mobileGrid = document.getElementById('rv-mobile-' + sectionId);
+    var prevBtn = document.getElementById('rv-prev-' + sectionId);
+    var nextBtn = document.getElementById('rv-next-' + sectionId);
+
+    if (!track || !products.length) return;
+
+    var html = '';
+    products.forEach(function(p) { html += buildCard(p); });
+    track.innerHTML = html;
+    if (mobileGrid) mobileGrid.innerHTML = html;
+
+    var currentIndex = 0;
+    var gap = 16;
+    var totalCards = products.length;
+
+    function getVisibleCount() {
+      var w = window.innerWidth;
+      if (w < 480) return 2;
+      if (w < 768) return 3;
+      if (w < 1024) return 4;
+      if (w < 1280) return 5;
+      return 6;
+    }
+
+    function getCardWidth() {
+      var cards = track.querySelectorAll('.rv-card');
+      if (!cards.length) return 0;
+      return cards[0].offsetWidth;
+    }
+
+    function maxIndex() {
+      return Math.max(0, totalCards - getVisibleCount());
+    }
+
+    function updateButtons() {
+      if (currentIndex <= 0) {
+        prevBtn.classList.add('rv-btn--hidden');
+      } else {
+        prevBtn.classList.remove('rv-btn--hidden');
+      }
+      if (currentIndex >= maxIndex()) {
+        nextBtn.classList.add('rv-btn--hidden');
+      } else {
+        nextBtn.classList.remove('rv-btn--hidden');
+      }
+    }
+
+    function slideTo(index) {
+      currentIndex = Math.max(0, Math.min(index, maxIndex()));
+      var cw = getCardWidth();
+      var offset = currentIndex * (cw + gap);
+      track.style.transform = 'translateX(-' + offset + 'px)';
+      updateButtons();
+    }
+
+    prevBtn.addEventListener('click', function() { slideTo(currentIndex - 1); });
+    nextBtn.addEventListener('click', function() { slideTo(currentIndex + 1); });
+
+    window.addEventListener('resize', function() {
+      slideTo(Math.min(currentIndex, maxIndex()));
+    });
+
+    updateButtons();
+  }
+
+  function getRecentlyViewed() {
+    var stored = localStorage.getItem('recently_viewed_products');
+    if (!stored) return [];
+    try {
+      return JSON.parse(stored);
+    } catch(e) {
+      return [];
+    }
+  }
+
+  function fetchProducts(handles, callback) {
+    var products = [];
+    var remaining = handles.length;
+    if (!remaining) { callback([]); return; }
+
+    handles.forEach(function(handle) {
+      fetch('/products/' + handle + '.js')
+        .then(function(r) { return r.json(); })
+        .then(function(p) {
+          products.push(p);
+          remaining--;
+          if (remaining === 0) callback(products);
+        })
+        .catch(function() {
+          remaining--;
+          if (remaining === 0) callback(products);
+        });
+    });
+  }
+
+  var handles = getRecentlyViewed().slice(0, maxProducts);
+
+  var currentHandle = '{{ product.handle }}';
+  if (currentHandle && currentHandle !== '') {
+    handles = handles.filter(function(h) { return h !== currentHandle; });
+    if (!handles.includes(currentHandle)) {
+      var all = getRecentlyViewed();
+      if (!all.includes(currentHandle)) {
+        all.unshift(currentHandle);
+        localStorage.setItem('recently_viewed_products', JSON.stringify(all.slice(0, 20)));
+      }
+    }
+  }
+
+  if (handles.length === 0) {
+    var section = document.querySelector('[data-section-id="' + sectionId + '"]');
+    if (section) section.style.display = 'none';
+    return;
+  }
+
+  fetchProducts(handles, function(products) {
+    if (!products.length) {
+      var section = document.querySelector('[data-section-id="' + sectionId + '"]');
+      if (section) section.style.display = 'none';
+      return;
+    }
+    initCarousel(products);
+  });
+
+  if ('{{ template.name }}' === 'product' && '{{ product.handle }}' !== '') {
+    var rv = getRecentlyViewed();
+    var h = '{{ product.handle }}';
+    rv = rv.filter(function(x) { return x !== h; });
+    rv.unshift(h);
+    localStorage.setItem('recently_viewed_products', JSON.stringify(rv.slice(0, 20)));
+  }
+})();
+</script>

@@ -1,0 +1,230 @@
+{% style %}
+
+  .content-area {
+    margin-top: 5rem;
+    max-width: 1200px;
+    width: 100%;
+  }
+  .multicolumn-section {
+    display: grid;
+    gap: 20px;
+    margin-top: -1rem;
+    margin-bottom: 1rem;
+  }
+
+  .multicolumn-wrapper {
+    display: grid;
+    gap: 20px;
+  }
+
+  .multicolumn-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #f4ede5;
+    font-family: "Open Sans", sans-serif;
+  }
+
+  .multicolumn-item p {
+    max-width: 280px;
+    font-weight: 500;
+    line-height: 2rem;
+  }
+
+  .multicolumn-item img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .multicolumn-item.left {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: left;
+  }
+
+  .multicolumn-item.left img {
+    margin-right: 15px;
+    width: 80px;
+    height: auto;
+    object-fit: cover;
+    background: #fff;
+  }
+
+  .multicolumn-wrapper.single-item {
+    display: flex;
+    justify-content: center;
+  }
+
+  .multicolumn-wrapper.single-item .multicolumn-item {
+    max-width: 400px; /* Optional: limit width for better appearance */
+    flex-direction: row;
+  }
+
+  .multicolumn-wrapper.single-item .multicolumn-item img {
+    margin-right: 15px;
+    width: 80px;
+    height: auto;
+    object-fit: cover;
+    background: #fff;
+    padding: 5px;
+  }
+  
+  @media screen and (max-width: 1400px){
+    .multicolumn-section {
+      margin-top: 0;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .content-area {
+      margin-top: 1rem;
+    }
+    .multicolumn-section {
+      margin-top: 1rem;
+    }
+    .multicolumn-wrapper {
+      grid-template-columns: repeat(1, 1fr) !important;
+    }
+
+    .multicolumn-item p {
+      font-size: 1.4rem;
+    }
+
+    .multicolumn-item.left {
+      flex-direction: row;
+      text-align: center;
+      align-items: center;
+    }
+
+    .multicolumn-item.left {
+      justify-content: flex-start;
+    }
+
+    .multicolumn-item.left img {
+      margin-right: 0;
+      width: 100px;
+      height: auto;
+      object-fit: cover;
+      background: #fff;
+    }
+
+    .multicolumn-item.left img + div {
+      max-width: 220px;
+      margin: auto;
+    }
+  }
+{% endstyle %}
+
+<div class="content-area page-width">
+  <div class="multicolumn-section">
+    {%- assign block_count = section.blocks | size -%}
+<div
+  class="multicolumn-wrapper{% if block_count == 1 %} single-item{% endif %}"
+  style="grid-template-columns: repeat({{ section.settings.columns_per_row }}, 1fr);"
+>
+      {% for block in section.blocks %}
+        <div class="multicolumn-item {{ section.settings.image_position }}" {{ block.shopify_attributes }}>
+          {% if block.settings.image %}
+            <img src="{{ block.settings.image | image_url }}" alt="{{ block.settings.title }}" loading="lazy">
+          {% endif %}
+          <div style="padding: 5px">
+            <h3>{{ block.settings.title }}</h3>
+            <p>{{ block.settings.text }}</p>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<script>
+
+  function updateThreshold(){
+    // Get the remaining amount to threshold
+    const remainingThreshold = document.getElementById(
+      "to-threshold-beach-bag"
+    );
+    const baseThreshold = 630.95; // Adjust this value as per your store's default threshold
+
+    const currentCurrency =
+      Shopify.currency.active || Shopify.currency.default;
+    const conversionRate = Shopify.currency.rate || 1; // Use rate or fallback to 1
+    const convertedThreshold = baseThreshold * conversionRate;
+
+    // Get all instances of fs-threshold-amount
+    const convertedRate = new Intl.NumberFormat("en-US", {
+      style: "currency",
+      currency: currentCurrency,
+    }).format(convertedThreshold);
+
+    remainingThreshold.textContent = `${convertedRate}`;
+  }
+  updateThreshold();
+</script>
+
+{% schema %}
+{
+  "name": "Free Items",
+  "tag": "section",
+  "class": "multicolumn-section",
+  "settings": [
+    {
+      "type": "range",
+      "id": "columns_per_row",
+      "label": "Columns per row",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": "Image position",
+      "options": [
+        { "value": "top", "label": "Top" },
+        { "value": "left", "label": "Left" }
+      ],
+      "default": "top"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "column",
+      "name": "Column",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Column Title"
+        },
+        {
+          "type": "liquid",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Column description text.</p>"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Free Items",
+      "blocks": [
+        { "type": "column" },
+        { "type": "column" },
+      ]
+    }
+  ]
+}
+{% endschema %}

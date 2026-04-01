@@ -1,0 +1,454 @@
+
+    {% render 'gp-head', isThemeSection: true %}
+    
+    <style {% if section.settings.section_preload == "false" %} class="gps-link gps-style" type="text/disabled-css" {% endif %}>.gps-597516236884017719.gps.gpsil [style*="--as:"]{align-self:var(--as)}.gps-597516236884017719.gps.gpsil [style*="--aspect:"]{aspect-ratio:var(--aspect)}.gps-597516236884017719.gps.gpsil [style*="--bg:"]{background:var(--bg)}.gps-597516236884017719.gps.gpsil [style*="--bga:"]{background-attachment:var(--bga)}.gps-597516236884017719.gps.gpsil [style*="--bgc:"]{background-color:var(--bgc)}.gps-597516236884017719.gps.gpsil [style*="--bgi:"]{background-image:var(--bgi)}.gps-597516236884017719.gps.gpsil [style*="--bgp:"]{background-position:var(--bgp)}.gps-597516236884017719.gps.gpsil [style*="--bgr:"]{background-repeat:var(--bgr)}.gps-597516236884017719.gps.gpsil [style*="--bgs:"]{background-size:var(--bgs)}.gps-597516236884017719.gps.gpsil [style*="--b:"]{border:var(--b)}.gps-597516236884017719.gps.gpsil [style*="--bb:"]{border-bottom:var(--bb)}.gps-597516236884017719.gps.gpsil [style*="--bc:"]{border-color:var(--bc)}.gps-597516236884017719.gps.gpsil [style*="--bblr:"]{border-bottom-left-radius:var(--bblr)}.gps-597516236884017719.gps.gpsil [style*="--bbrr:"]{border-bottom-right-radius:var(--bbrr)}.gps-597516236884017719.gps.gpsil [style*="--bl:"]{border-left:var(--bl)}.gps-597516236884017719.gps.gpsil [style*="--bs:"]{border-style:var(--bs)}.gps-597516236884017719.gps.gpsil [style*="--bt:"]{border-top:var(--bt)}.gps-597516236884017719.gps.gpsil [style*="--btlr:"]{border-top-left-radius:var(--btlr)}.gps-597516236884017719.gps.gpsil [style*="--btrr:"]{border-top-right-radius:var(--btrr)}.gps-597516236884017719.gps.gpsil [style*="--bw:"]{border-width:var(--bw)}.gps-597516236884017719.gps.gpsil [style*="--shadow:"]{box-shadow:var(--shadow)}.gps-597516236884017719.gps.gpsil [style*="--c:"]{color:var(--c)}.gps-597516236884017719.gps.gpsil [style*="--cg:"]{-moz-column-gap:var(--cg);column-gap:var(--cg)}.gps-597516236884017719.gps.gpsil [style*="--ff:"]{font-family:var(--ff)}.gps-597516236884017719.gps.gpsil [style*="--size:"]{font-size:var(--size)}.gps-597516236884017719.gps.gpsil [style*="--weight:"]{font-weight:var(--weight)}.gps-597516236884017719.gps.gpsil [style*="--gtc:"]{grid-template-columns:var(--gtc)}.gps-597516236884017719.gps.gpsil [style*="--h:"]{height:var(--h)}.gps-597516236884017719.gps.gpsil [style*="--jc:"]{justify-content:var(--jc)}.gps-597516236884017719.gps.gpsil [style*="--lh:"]{line-height:var(--lh)}.gps-597516236884017719.gps.gpsil [style*="--tdt:"]{text-decoration-thickness:var(--tdt)}.gps-597516236884017719.gps.gpsil [style*="--tdl:"]{text-decoration-line:var(--tdl)}.gps-597516236884017719.gps.gpsil [style*="--m:"]{margin:var(--m)}.gps-597516236884017719.gps.gpsil [style*="--mb:"]{margin-bottom:var(--mb)}.gps-597516236884017719.gps.gpsil [style*="--op:"]{opacity:var(--op)}.gps-597516236884017719.gps.gpsil [style*="--o:"]{order:var(--o)}.gps-597516236884017719.gps.gpsil [style*="--pc:"]{place-content:var(--pc)}.gps-597516236884017719.gps.gpsil [style*="--p:"]{padding:var(--p)}.gps-597516236884017719.gps.gpsil [style*="--pb:"]{padding-bottom:var(--pb)}.gps-597516236884017719.gps.gpsil [style*="--pl:"]{padding-left:var(--pl)}.gps-597516236884017719.gps.gpsil [style*="--pr:"]{padding-right:var(--pr)}.gps-597516236884017719.gps.gpsil [style*="--pt:"]{padding-top:var(--pt)}.gps-597516236884017719.gps.gpsil [style*="--pos:"]{position:var(--pos)}.gps-597516236884017719.gps.gpsil [style*="--rg:"]{row-gap:var(--rg)}.gps-597516236884017719.gps.gpsil [style*="--ta:"]{text-align:var(--ta)}.gps-597516236884017719.gps.gpsil [style*="--ts:"]{text-shadow:var(--ts)}.gps-597516236884017719.gps.gpsil [style*="--tt:"]{text-transform:var(--tt)}.gps-597516236884017719.gps.gpsil [style*="--top:"]{top:var(--top)}.gps-597516236884017719.gps.gpsil [style*="--t:"]{transform:var(--t)}.gps-597516236884017719.gps.gpsil [style*="--w:"]{width:var(--w)}.gps-597516236884017719.gps.gpsil [style*="--line-clamp:"]{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:var(--line-clamp)}@media only screen and (max-width:1024px){.gps-597516236884017719.gps.gpsil [style*="--aspect-tablet:"]{aspect-ratio:var(--aspect-tablet)}.gps-597516236884017719.gps.gpsil [style*="--bgi-tablet:"]{background-image:var(--bgi-tablet)}.gps-597516236884017719.gps.gpsil [style*="--size-tablet:"]{font-size:var(--size-tablet)}.gps-597516236884017719.gps.gpsil [style*="--h-tablet:"]{height:var(--h-tablet)}.gps-597516236884017719.gps.gpsil [style*="--lh-tablet:"]{line-height:var(--lh-tablet)}.gps-597516236884017719.gps.gpsil [style*="--mb-tablet:"]{margin-bottom:var(--mb-tablet)}.gps-597516236884017719.gps.gpsil [style*="--pc-tablet:"]{place-content:var(--pc-tablet)}.gps-597516236884017719.gps.gpsil [style*="--pl-tablet:"]{padding-left:var(--pl-tablet)}.gps-597516236884017719.gps.gpsil [style*="--pr-tablet:"]{padding-right:var(--pr-tablet)}.gps-597516236884017719.gps.gpsil [style*="--pos-tablet:"]{position:var(--pos-tablet)}.gps-597516236884017719.gps.gpsil [style*="--ta-tablet:"]{text-align:var(--ta-tablet)}.gps-597516236884017719.gps.gpsil [style*="--top-tablet:"]{top:var(--top-tablet)}.gps-597516236884017719.gps.gpsil [style*="--w-tablet:"]{width:var(--w-tablet)}.gps-597516236884017719.gps.gpsil [style*="--line-clamp-tablet:"]{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:var(--line-clamp-tablet)}}@media only screen and (max-width:767px){.gps-597516236884017719.gps.gpsil [style*="--aspect-mobile:"]{aspect-ratio:var(--aspect-mobile)}.gps-597516236884017719.gps.gpsil [style*="--bgi-mobile:"]{background-image:var(--bgi-mobile)}.gps-597516236884017719.gps.gpsil [style*="--bgp-mobile:"]{background-position:var(--bgp-mobile)}.gps-597516236884017719.gps.gpsil [style*="--bgr-mobile:"]{background-repeat:var(--bgr-mobile)}.gps-597516236884017719.gps.gpsil [style*="--bgs-mobile:"]{background-size:var(--bgs-mobile)}.gps-597516236884017719.gps.gpsil [style*="--size-mobile:"]{font-size:var(--size-mobile)}.gps-597516236884017719.gps.gpsil [style*="--gtc-mobile:"]{grid-template-columns:var(--gtc-mobile)}.gps-597516236884017719.gps.gpsil [style*="--h-mobile:"]{height:var(--h-mobile)}.gps-597516236884017719.gps.gpsil [style*="--lh-mobile:"]{line-height:var(--lh-mobile)}.gps-597516236884017719.gps.gpsil [style*="--mb-mobile:"]{margin-bottom:var(--mb-mobile)}.gps-597516236884017719.gps.gpsil [style*="--pc-mobile:"]{place-content:var(--pc-mobile)}.gps-597516236884017719.gps.gpsil [style*="--pb-mobile:"]{padding-bottom:var(--pb-mobile)}.gps-597516236884017719.gps.gpsil [style*="--pl-mobile:"]{padding-left:var(--pl-mobile)}.gps-597516236884017719.gps.gpsil [style*="--pr-mobile:"]{padding-right:var(--pr-mobile)}.gps-597516236884017719.gps.gpsil [style*="--pt-mobile:"]{padding-top:var(--pt-mobile)}.gps-597516236884017719.gps.gpsil [style*="--pos-mobile:"]{position:var(--pos-mobile)}.gps-597516236884017719.gps.gpsil [style*="--ta-mobile:"]{text-align:var(--ta-mobile)}.gps-597516236884017719.gps.gpsil [style*="--top-mobile:"]{top:var(--top-mobile)}.gps-597516236884017719.gps.gpsil [style*="--w-mobile:"]{width:var(--w-mobile)}.gps-597516236884017719.gps.gpsil [style*="--line-clamp-mobile:"]{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:var(--line-clamp-mobile)}}.gps-597516236884017719 .gp-g-paragraph-1{font-family:var(--g-p1-ff);font-size:var(--g-p1-size);font-style:var(--g-p1-fs);font-weight:var(--g-p1-weight);letter-spacing:var(--g-p1-ls);line-height:var(--g-p1-lh)}.gps-597516236884017719 .gp-invisible{visibility:hidden}.gps-597516236884017719 .\!gp-absolute{position:absolute!important}.gps-597516236884017719 .gp-absolute{position:absolute}.gps-597516236884017719 .gp-relative{position:relative}.gps-597516236884017719 .-gp-z-1{z-index:-1}.gps-597516236884017719 .gp-mx-auto{margin-left:auto;margin-right:auto}.gps-597516236884017719 .gp-mb-0{margin-bottom:0}.gps-597516236884017719 .gp-flex{display:flex}.gps-597516236884017719 .gp-inline-flex{display:inline-flex}.gps-597516236884017719 .gp-grid{display:grid}.gps-597516236884017719 .\!gp-hidden{display:none!important}.gps-597516236884017719 .gp-hidden{display:none}.gps-597516236884017719 .gp-h-full{height:100%}.gps-597516236884017719 .gp-w-full{width:100%}.gps-597516236884017719 .gp-max-w-full{max-width:100%}.gps-597516236884017719 .gp-grid-rows-\[1fr\]{grid-template-rows:1fr}.gps-597516236884017719 .gp-flex-col{flex-direction:column}.gps-597516236884017719 .\!gp-content-stretch{align-content:stretch!important}.gps-597516236884017719 .gp-items-center{align-items:center}.gps-597516236884017719 .gp-justify-center{justify-content:center}.gps-597516236884017719 .\!gp-self-center{align-self:center!important}.gps-597516236884017719 .gp-self-center{align-self:center}.gps-597516236884017719 .gp-overflow-hidden{overflow:hidden}.gps-597516236884017719 .gp-break-words{overflow-wrap:break-word}.gps-597516236884017719 .gp-text-center{text-align:center}.gps-597516236884017719 .gp-text-g-text-3{color:var(--g-c-text-3)}.gps-597516236884017719 .gp-no-underline{text-decoration-line:none}.gps-597516236884017719 .gp-transition-colors{transition-duration:.15s;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-597516236884017719 .gp-duration-200{transition-duration:.2s}.gps-597516236884017719 .gp-ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-597516236884017719 .disabled\:gp-btn-disabled:disabled{cursor:default}.gps-597516236884017719 .disabled\:gp-opacity-30:disabled{opacity:.3}.gps-597516236884017719 .gp-group\/button:active .group-active\/button\:\!gp-text-inherit{color:inherit!important}.gps-597516236884017719 .gp-group[data-state=loading] .group-data-\[state\=loading\]\:gp-invisible{visibility:hidden}@media (max-width:1024px){.gps-597516236884017719 .tablet\:\!gp-absolute{position:absolute!important}.gps-597516236884017719 .tablet\:\!gp-relative{position:relative!important}.gps-597516236884017719 .tablet\:\!gp-hidden{display:none!important}.gps-597516236884017719 .tablet\:gp-hidden{display:none}.gps-597516236884017719 .tablet\:\!gp-content-stretch{align-content:stretch!important}.gps-597516236884017719 .tablet\:gp-justify-center{justify-content:center}.gps-597516236884017719 .tablet\:\!gp-self-center{align-self:center!important}}@media (max-width:767px){.gps-597516236884017719 .mobile\:\!gp-absolute{position:absolute!important}.gps-597516236884017719 .mobile\:\!gp-relative{position:relative!important}.gps-597516236884017719 .mobile\:\!gp-hidden{display:none!important}.gps-597516236884017719 .mobile\:gp-hidden{display:none}.gps-597516236884017719 .mobile\:\!gp-h-auto{height:auto!important}.gps-597516236884017719 .mobile\:\!gp-content-stretch{align-content:stretch!important}.gps-597516236884017719 .mobile\:gp-justify-end{justify-content:flex-end}.gps-597516236884017719 .mobile\:gp-justify-center{justify-content:center}.gps-597516236884017719 .mobile\:\!gp-self-center{align-self:center!important}}.gps-597516236884017719 .\[\&\>\*\]\:\!gp-justify-center>*{justify-content:center!important}@media (max-width:1024px){.gps-597516236884017719 .tablet\:\[\&\>\*\]\:\!gp-justify-center>*{justify-content:center!important}}@media (max-width:767px){.gps-597516236884017719 .mobile\:\[\&\>\*\]\:\!gp-justify-end>*{justify-content:flex-end!important}.gps-597516236884017719 .mobile\:\[\&\>\*\]\:\!gp-justify-center>*{justify-content:center!important}}.gps-597516236884017719 .\[\&_\*\]\:gp-max-w-full *{max-width:100%}.gps-597516236884017719 .\[\&_p\]\:gp-whitespace-pre-line p{white-space:pre-line}</style>
+    <style {% if section.settings.section_preload == "false" %} class="gps-link" type="text/disabled-css" {% endif %}>@font-face {
+  font-family: 'Baskervville';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/baskervville/v20/YA9Br0yU4l_XOrogbkun3kQ6vLFYXmpq8sRsYuDrugM.ttf) format('truetype');
+}
+
+
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: normal;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4n.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: normal;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4n.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4V1s.ttf) format('truetype');
+}
+</style>
+  
+    
+    
+    
+
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+
+    
+        <section
+          class="gp-mx-auto gp-max-w-full [&_*]:gp-max-w-full {% if section.settings.section_preload == "false" %}gps-lazy {% endif %}"
+          style="--w:100%;--w-tablet:100%;--w-mobile:calc(var(--g-ct-w, 100%) + 2 * var(--g-ct-p, 15px));--pl:none;--pl-tablet:none;--pl-mobile:none;--pr:none;--pr-tablet:none;--pr-mobile:none"
+        >
+          
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"transparent","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"g-rv2rhl8W"}' data-id="g-rv2rhl8W" id="g-rv2rhl8W" data-same-height-subgrid-container class="g-rv2rhl8W gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--blockPadding:base;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--cg:16px;--rg:0px;--gtc:minmax(0, 12fr);--w:100%;--w-tablet:100%;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gOxReWFZJ- gp-relative gp-flex gp-flex-col"
+    >
+      
+      <gp-hero-banner
+        
+        data-id="gL1gNT3sxr"
+        class="gL1gNT3sxr gp-group/hero gp-flex gp-w-full gp-flex-col gp-self-center gp-transition-colors gp-duration-200 gp-ease-in-out !gp-self-center tablet:!gp-self-center mobile:!gp-self-center"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:flex;--d-mobile:none;--d-tablet:flex;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--w:auto;--w-tablet:auto;--w-mobile:100%;--h:auto;--h-tablet:auto;--h-mobile:600px"
+        gp-data='{"background":{"desktop":{"attachment":"scroll","image":{"backupFileKey":"gempages_551153789537616769-aa281f10-f907-4b45-9f07-d3f851ae95ff.png","height":700,"src":"https://cdn.shopify.com/s/files/1/0158/4864/files/ny-eve-sale-banner-new-fwefwe.png","storage":"FILE_CONTENT","width":1728},"lazyLoad":false,"loop":true,"position":{"x":50,"y":50},"preload":true,"repeat":"no-repeat","size":"cover","type":"image","video":"","videoHtml5":"","videoType":"youtube"},"tablet":{"attachment":"scroll","image":{"backupFileKey":"gempages_551153789537616769-aa281f10-f907-4b45-9f07-d3f851ae95ff.png","height":700,"src":"https://cdn.shopify.com/s/files/1/0158/4864/files/ny-eve-sale-banner-new-fwefwe.png","storage":"FILE_CONTENT","width":1728},"lazyLoad":false,"loop":true,"position":{"x":50,"y":50},"preload":true,"repeat":"no-repeat","size":"cover","type":"image","video":"","videoHtml5":"","videoType":"youtube"},"mobile":{"attachment":"scroll","image":{"backupFileKey":"gempages_551153789537616769-b903b6fa-40b8-4992-bb15-20cf4b0cf344.webp","height":3648,"src":"https://cdn.shopify.com/s/files/1/0158/4864/files/IMG_7692-banner-mobile.webp","storage":"FILE_CONTENT","width":2918},"lazyLoad":false,"loop":true,"position":{"x":50,"y":50},"preload":false,"repeat":"no-repeat","size":"cover","type":"image","video":"","videoHtml5":"","videoType":"youtube"}},"uid":"gL1gNT3sxr","enableParallax":false,"speedParallax":0.6,"hoverEffect":false,"hoverEffectScale":"120%","layout":{"desktop":{"cols":[12],"display":"fill"},"mobile":{"cols":[12],"display":"fill","type":"center-bottom"}},"contentPosition1Col":{"desktop":"center","mobile":"bottom"},"contentPosition2Col":{"desktop":"center"},"aspectRatio":{"desktop":"16/9","mobile":"auto"},"sizeSetting":{"desktop":{"gap":"","height":"","shape":"original","shapeLinked":true,"width":"","widthHeightLinked":false},"tablet":{"customShapeValue":"","gap":"","height":"","shape":"original","shapeLinked":true,"width":"","widthHeightLinked":false},"mobile":{"height":"600px","shape":"custom","width":"100%","widthHeightLinked":false}},"videoObjectFit":{},"target":"_self","href":"","linkType":"","hoverEffectDuration":0.5,"isYoutubeVideoMigrated":true}'
+      >
+        
+  <div class="gp-relative gp-flex gp-w-full gp-flex-col gp-items-center gp-overflow-hidden hero-banner-container gp-justify-center tablet:gp-justify-center mobile:gp-justify-end" style="--h:auto;--h-tablet:auto;--h-mobile:600px;--aspect:auto;--aspect-tablet:auto">
+      <div
+        class="gp-hero-banner-bg gp-absolute gp-overflow-hidden gp-w-full gp-h-full top-0 left-0"
+        style="clip-path:inset(0px)"
+      >
+        <div class="hero-banner-bg gp-hero-banner-image-background hero-banner-bg-parallax" style="--bgi:url({{ "ny-eve-sale-banner-new-fwefwe.png" | file_url }});--bgi-tablet:url({{ "ny-eve-sale-banner-new-fwefwe.png" | file_url }});--bgi-mobile:url({{ "IMG_7692-banner-mobile.webp" | file_url }});--h:100%;--h-tablet:100%;--h-mobile:100%;--w:100%;--w-tablet:100%;--w-mobile:100%;--top:;--top-tablet:;--top-mobile:;--bgp:50% 50%;--bgp-mobile:50% 50%;--bgs:cover;--bgs-mobile:cover;--bgr:no-repeat;--bgr-mobile:no-repeat;--duration:0.5s;--scale:120%;--pos:absolute;--pos-tablet:absolute;--pos-mobile:absolute;transform:;transition:transform 0.5s cubic-bezier(0,0,0,1)">
+          
+          
+        </div>
+        
+      </div>
+      
+    
+
+    
+
+    
+    <gp-row gp-data='{}' data-id id data-same-height-subgrid-container class="gp-hero-banner-row !gp-absolute tablet:!gp-absolute mobile:!gp-relative  tablet:[&>*>*]:!gp-justify-undefined mobile:[&>*>*]:!gp-justify-undefined !gp-content-stretch [&>*]:!gp-justify-center tablet:!gp-content-stretch tablet:[&>*]:!gp-justify-center mobile:!gp-content-stretch mobile:[&>*]:!gp-justify-end mobile:!gp-h-auto gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--pl:16px;--pr:16px;--pt:4px;--pb:4px;--pl-mobile:16px;--pr-mobile:16px;--pt-mobile:16px;--pb-mobile:16px;--cg:32px;--gtc:minmax(0, 12fr);--gtc-mobile:minmax(0, 12fr);--w:100%;--w-tablet:100%;--w-mobile:var(--g-ct-w, 1200px);--pc:center;--pc-tablet:center;--pc-mobile:end">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="gbSUZ3CTNr gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="g5zWTHBtFO"
+        class="g5zWTHBtFO"
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:0px;--mb-mobile:0px;--mb-tablet:0px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <h2
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ts:none;--ta:center;--ta-tablet:center;--ta-mobile:center;--ff:var(--g-font-Baskervville, 'Baskervville'), var(--g-font-heading, heading);--size:40px;--size-tablet:32px;--size-mobile:24px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--weight:bold;--c:#151515;--tt:uppercase;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.gg5zWTHBtFO_text | replace: '$locationOrigin', locationOrigin }}
+        </h2>
+      </div>
+    </div>
+    
+      <style id="custom-css-g5zWTHBtFO">
+        @media screen and (max-width: 767px){
+    .g5zWTHBtFO {
+        color: #fff !important;
+    }
+}
+      </style>
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gFn5ngZEta"
+        class="gFn5ngZEta"
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:0px;--mb-mobile:0px;--mb-tablet:0px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ts:none;--ta:center;--ta-tablet:center;--ta-mobile:center;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Open-Sans, 'Open Sans'), var(--g-font-body, body);--size:29px;--size-tablet:26px;--size-mobile:20px;--lh:130%;--lh-tablet:180%;--lh-mobile:180%;--weight:bold;--c:#151515;--tt:uppercase;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          <p>{{ section.settings.ggFn5ngZEta_text | replace: '$locationOrigin', locationOrigin }}</p>
+        </div>
+      </div>
+    </div>
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="g1mYriK2q6"
+        class="g1mYriK2q6"
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-l);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ts:none;--ta:center;--ta-tablet:center;--ta-mobile:center;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Open-Sans, 'Open Sans'), var(--g-font-body, body);--weight:400;--size:18px;--size-tablet:18px;--size-mobile:16px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#151515;--tt:none;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          <p>{{ section.settings.gg1mYriK2q6_text | replace: '$locationOrigin', locationOrigin }}</p>
+        </div>
+      </div>
+    </div>
+    
+    <gp-button
+      gp-data='{"btnLink":{"link":"#collection-template--20887480828133__featured_collection_ny_3gpetT","target":"_self","title":"Element","type":"scroll-to"}}'
+      
+      class="gp-flex gp-flex-col"
+    >
+      <div style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--ta:center" >
+        <style>[data-id="g2vRMqDeKC"].gp-button-base::before, [data-id="g2vRMqDeKC-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    border-style: none;
+  border-width: 1px 1px 1px 1px;
+  border-color: var(--g-c-line-3, line-3);
+  
+    
+      border-bottom-left-radius: 0px;
+      border-bottom-right-radius: 0px;
+      border-top-left-radius: 0px;
+      border-top-right-radius: 0px;
+      
+  
+    }
+  
+      
+  [data-id="g2vRMqDeKC"]:hover::before, [data-id="g2vRMqDeKC-interaction"]:hover::before {
+    
+    
+  }</style>
+        <a
+            class="gp-trigger-button-link gp-hidden"
+            href=#collection-template--20887480828133__featured_collection_ny_3gpetT
+            target=_self
+          ></a>
+        <a
+          data-id="g2vRMqDeKC" dataId="g2vRMqDeKC" data-state="idle" aria-label="<p>Tap to view our stunning offer</p>"
+          
+          href="#collection-template--20887480828133__featured_collection_ny_3gpetT" target="_self"
+          style="--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:12px;--pb:12px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--bgi:;--bg:var(--g-c-brand, brand);--c:var(--g-c-text-3, text-3);--tt:uppercase"
+          class="g2vRMqDeKC gp-text-center gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 gp-text-g-text-3 gp-g-paragraph-1"
+        >
+        
+        <div class="gp-inline-flex">
+          
+          
+    <span
+      data-gp-text
+      style="--tt:uppercase;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      <p>{{ section.settings.gg2vRMqDeKC_label }}</p>
+    </span>
+        </div>
+        
+        </a>
+      </div>
+      <script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>
+    </gp-button>
+  
+    </div>
+
+      
+    </gp-row>
+  
+  
+        
+    <picture style="border-radius:inherit" class="gp-w-full gp-invisible -gp-z-1">
+      
+      <source media="(max-width: 767px)" data-srcSet="{{ "IMG_7692-banner-mobile.webp" | file_url }}" srcset="{{ "IMG_7692-banner-mobile.webp" | file_url }}" />
+      <source media="(max-width: 1024px)" data-srcSet="{{ "ny-eve-sale-banner-new-fwefwe.png" | file_url }}" srcset="{{ "ny-eve-sale-banner-new-fwefwe.png" | file_url }}" />
+    
+      
+      <img
+        loading="eager" fetchpriority="high" title fallbackImg="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyMCIgaGVpZ2h0PSI5MDAiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayI+CiAgICA8ZGVmcz4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJnLTE5MjAtOTAwIj4KICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSJyZ2JhKDUxLCA1MSwgNTEsIDApIiBvZmZzZXQ9IjIwJSIgLz4KICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSJyZ2JhKDUxLCA1MSwgNTEsIDApIiBvZmZzZXQ9IjUwJSIgLz4KICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSJyZ2JhKDUxLCA1MSwgNTEsIDApIiBvZmZzZXQ9IjcwJSIgLz4KICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDwvZGVmcz4KICAgIDxyZWN0IHdpZHRoPSIxOTIwIiBoZWlnaHQ9IjkwMCIgZmlsbD0icmdiYSg1MSwgNTEsIDUxLCAwKSIgLz4KICAgIDxyZWN0IGlkPSJyIiB3aWR0aD0iMTkyMCIgaGVpZ2h0PSI5MDAiIGZpbGw9InVybCgjZy0xOTIwLTkwMCkiIC8+CiAgICA8YW5pbWF0ZSB4bGluazpocmVmPSIjciIgYXR0cmlidXRlTmFtZT0ieCIgZnJvbT0iLTE5MjAiIHRvPSIxOTIwIiBkdXI9IjFzIiByZXBlYXRDb3VudD0iaW5kZWZpbml0ZSIgIC8+CiAgPC9zdmc+"
+        src="{{ "ny-eve-sale-banner-new-fwefwe.png" | file_url }}" data-src="{{ "ny-eve-sale-banner-new-fwefwe.png" | file_url }}"
+        alt=""
+        width="100%"
+        style="--aspect:auto;--aspect-tablet:auto;--d:block;--d-tablet:block;--d-mobile:none;--h:auto;--h-tablet:auto;--h-mobile:600px;--w:auto;--w-tablet:auto;--w-mobile:100%"
+        class="adaptive-hero-banner"
+      />
+    
+    </picture>
+  
+  </div>
+
+        
+      </gp-hero-banner>
+       <script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-hero-banner-v2-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>
+
+  
+      <style id="custom-css-gL1gNT3sxr">
+        .gL1gNT3sxr {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+      </style>
+    
+      <gp-hero-banner
+        
+        data-id="gqR-7hPSSC"
+        class="gqR-7hPSSC gp-group/hero gp-flex gp-w-full gp-flex-col gp-self-center gp-transition-colors gp-duration-200 gp-ease-in-out !gp-self-center tablet:!gp-self-center mobile:!gp-self-center"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:none;--d-mobile:flex;--d-tablet:none;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--w:100%;--w-tablet:100%;--w-mobile:auto;--h:600px;--h-tablet:500px;--h-mobile:auto"
+        gp-data='{"background":{"desktop":{"attachment":"scroll","image":{"backupFileKey":"gempages_551153789537616769-aa281f10-f907-4b45-9f07-d3f851ae95ff.png","height":700,"src":"https://cdn.shopify.com/s/files/1/0158/4864/files/ny-eve-sale-banner-new-fwefwe.png","storage":"FILE_CONTENT","width":1728},"lazyLoad":false,"loop":true,"position":{"x":50,"y":50},"preload":false,"repeat":"no-repeat","size":"cover","type":"image","video":"","videoHtml5":"","videoType":"youtube"},"tablet":{"attachment":"scroll","image":{"backupFileKey":"gempages_551153789537616769-aa281f10-f907-4b45-9f07-d3f851ae95ff.png","height":700,"src":"https://cdn.shopify.com/s/files/1/0158/4864/files/ny-eve-sale-banner-new-fwefwe.png","storage":"FILE_CONTENT","width":1728},"lazyLoad":false,"loop":true,"position":{"x":50,"y":50},"preload":false,"repeat":"no-repeat","size":"cover","type":"image","video":"","videoHtml5":"","videoType":"youtube"},"mobile":{"attachment":"scroll","image":{"backupFileKey":"gempages_551153789537616769-84d06e55-6600-47e7-bc2e-2c3c9d9fa70c.JPG","height":3648,"src":"https://cdn.shopify.com/s/files/1/0158/4864/files/IMG_7692.jpg","storage":"FILE_CONTENT","width":4864},"lazyLoad":false,"loop":true,"position":{"x":100,"y":50},"preload":true,"repeat":"no-repeat","size":"cover","type":"image","video":"","videoHtml5":"","videoType":"youtube"}},"uid":"gqR-7hPSSC","enableParallax":false,"speedParallax":0.6,"hoverEffect":false,"hoverEffectScale":"120%","layout":{"desktop":{"cols":[12],"display":"fill"},"mobile":{"cols":[12],"display":"fill","type":"center"}},"contentPosition1Col":{"desktop":"center","mobile":"center"},"contentPosition2Col":{"desktop":"center"},"aspectRatio":{"desktop":"16/9","mobile":"auto"},"sizeSetting":{"desktop":{"gap":"","height":"600px","shape":"custom","shapeLinked":false,"shapeValue":"","width":"100%","widthHeightLinked":false},"tablet":{"customShapeValue":"","gap":"","height":"500px","shape":"custom","shapeLinked":false,"shapeValue":"","width":"100%","widthHeightLinked":false},"mobile":{"customShapeValue":"","gap":"","height":"","shape":"original","shapeLinked":true,"width":"","widthHeightLinked":false}},"videoObjectFit":{},"target":"_self","href":"","linkType":"","hoverEffectDuration":0.5,"isYoutubeVideoMigrated":true}'
+      >
+        
+  <div class="gp-relative gp-flex gp-w-full gp-flex-col gp-items-center gp-overflow-hidden hero-banner-container gp-justify-center tablet:gp-justify-center mobile:gp-justify-center" style="--h:600px;--h-tablet:500px;--h-mobile:auto;--aspect-mobile:auto">
+      <div
+        class="gp-hero-banner-bg gp-absolute gp-overflow-hidden gp-w-full gp-h-full top-0 left-0"
+        style="clip-path:inset(0px)"
+      >
+        <div class="hero-banner-bg gp-hero-banner-image-background hero-banner-bg-parallax" style="--bgi:url({{ "ny-eve-sale-banner-new-fwefwe.png" | file_url }});--bgi-tablet:url({{ "ny-eve-sale-banner-new-fwefwe.png" | file_url }});--bgi-mobile:url({{ "IMG_7692.jpg" | file_url }});--h:100%;--h-tablet:100%;--h-mobile:100%;--w:100%;--w-tablet:100%;--w-mobile:100%;--top:;--top-tablet:;--top-mobile:;--bgp:50% 50%;--bgp-mobile:100% 50%;--bgs:cover;--bgs-mobile:cover;--bgr:no-repeat;--bgr-mobile:no-repeat;--duration:0.5s;--scale:120%;--pos:absolute;--pos-tablet:absolute;--pos-mobile:absolute;transform:;transition:transform 0.5s cubic-bezier(0,0,0,1)">
+          
+          
+        </div>
+        
+      </div>
+      
+    
+
+    
+
+    
+    <gp-row gp-data='{}' data-id id data-same-height-subgrid-container class="gp-hero-banner-row tablet:!gp-relative mobile:!gp-absolute  tablet:[&>*>*]:!gp-justify-undefined mobile:[&>*>*]:!gp-justify-undefined !gp-content-stretch [&>*]:!gp-justify-center tablet:!gp-content-stretch tablet:[&>*]:!gp-justify-center mobile:!gp-content-stretch mobile:[&>*]:!gp-justify-center mobile:!gp-h-auto gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--pl:16px;--pr:16px;--pt:4px;--pb:4px;--pl-mobile:16px;--pr-mobile:16px;--pt-mobile:16px;--pb-mobile:16px;--cg:32px;--gtc:minmax(0, 12fr);--gtc-mobile:minmax(0, 12fr);--w:100%;--w-tablet:100%;--w-mobile:var(--g-ct-w, 1200px);--pc:center;--pc-tablet:center;--pc-mobile:center">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="gS3hlEAnsE gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="geGyTiRIR_"
+        class="geGyTiRIR_"
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:0px;--mb-mobile:0px;--mb-tablet:0px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <h2
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ts:none;--ta:center;--ta-tablet:center;--ta-mobile:left;--ff:var(--g-font-Baskervville, 'Baskervville'), var(--g-font-heading, heading);--size:40px;--size-tablet:32px;--size-mobile:22px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--weight:bold;--c:#151515;--tt:uppercase;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggeGyTiRIR__text | replace: '$locationOrigin', locationOrigin }}
+        </h2>
+      </div>
+    </div>
+    
+      <style id="custom-css-geGyTiRIR_">
+        @media screen and (max-width: 767px){
+    .geGyTiRIR_ {
+        color: #fff !important;
+    }
+}
+      </style>
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gGBJhkRubH"
+        class="gGBJhkRubH"
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:0px;--mb-mobile:0px;--mb-tablet:0px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ts:none;--ta:center;--ta-tablet:center;--ta-mobile:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Open-Sans, 'Open Sans'), var(--g-font-body, body);--size:29px;--size-tablet:26px;--size-mobile:17px;--lh:130%;--lh-tablet:180%;--lh-mobile:180%;--weight:bold;--c:#151515;--tt:uppercase;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          <p>{{ section.settings.ggGBJhkRubH_text | replace: '$locationOrigin', locationOrigin }}</p>
+        </div>
+      </div>
+    </div>
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gq9CQIXa72"
+        class="gq9CQIXa72"
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-l);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ts:none;--ta:center;--ta-tablet:center;--ta-mobile:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Open-Sans, 'Open Sans'), var(--g-font-body, body);--weight:400;--size:18px;--size-tablet:18px;--size-mobile:13px;--lh:180%;--lh-tablet:180%;--lh-mobile:130%;--c:#151515;--tt:none;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          <p>{{ section.settings.ggq9CQIXa72_text | replace: '$locationOrigin', locationOrigin }}</p>
+        </div>
+      </div>
+    </div>
+    
+    <gp-button
+      gp-data='{"btnLink":{"link":"#collection-template--20887480828133__featured_collection_ny_3gpetT","target":"_self","title":"Element","type":"scroll-to"}}'
+      
+      class="gp-flex gp-flex-col"
+    >
+      <div style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--ta:center;--ta-mobile:left" >
+        <style>[data-id="gtCCrgytjF"].gp-button-base::before, [data-id="gtCCrgytjF-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    border-style: none;
+  border-width: 1px 1px 1px 1px;
+  border-color: var(--g-c-line-3, line-3);
+  
+    
+      border-bottom-left-radius: 0px;
+      border-bottom-right-radius: 0px;
+      border-top-left-radius: 0px;
+      border-top-right-radius: 0px;
+      
+  
+    }
+  
+      
+  [data-id="gtCCrgytjF"]:hover::before, [data-id="gtCCrgytjF-interaction"]:hover::before {
+    
+    
+  }</style>
+        <a
+            class="gp-trigger-button-link gp-hidden"
+            href=#collection-template--20887480828133__featured_collection_ny_3gpetT
+            target=_self
+          ></a>
+        <a
+          data-id="gtCCrgytjF" dataId="gtCCrgytjF" data-state="idle" aria-label="<p>Tap to view our stunning offer</p>"
+          
+          href="#collection-template--20887480828133__featured_collection_ny_3gpetT" target="_self"
+          style="--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:12px;--pb:12px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--bgi:;--bg:var(--g-c-brand, brand);--c:var(--g-c-text-3, text-3);--size:16px;--size-tablet:15px;--size-mobile:9px;--tt:uppercase"
+          class="gtCCrgytjF gp-text-center gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 gp-text-g-text-3 gp-g-paragraph-1"
+        >
+        
+        <div class="gp-inline-flex">
+          
+          
+    <span
+      data-gp-text
+      style="--size:16px;--size-tablet:15px;--size-mobile:9px;--tt:uppercase;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      <p>{{ section.settings.ggtCCrgytjF_label }}</p>
+    </span>
+        </div>
+        
+        </a>
+      </div>
+      <script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>
+    </gp-button>
+  
+    </div>
+
+      
+    </gp-row>
+  
+  
+        
+    <picture style="border-radius:inherit" class="gp-w-full gp-invisible -gp-z-1">
+      
+      <source media="(max-width: 767px)" data-srcSet="{{ "IMG_7692.jpg" | file_url }}" srcset="{{ "IMG_7692.jpg" | file_url }}" />
+      <source media="(max-width: 1024px)" data-srcSet="{{ "ny-eve-sale-banner-new-fwefwe.png" | file_url }}" srcset="{{ "ny-eve-sale-banner-new-fwefwe.png" | file_url }}" />
+    
+      
+      <img
+        loading="eager" fetchpriority="high" title fallbackImg="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyMCIgaGVpZ2h0PSI5MDAiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayI+CiAgICA8ZGVmcz4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJnLTE5MjAtOTAwIj4KICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSJyZ2JhKDUxLCA1MSwgNTEsIDApIiBvZmZzZXQ9IjIwJSIgLz4KICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSJyZ2JhKDUxLCA1MSwgNTEsIDApIiBvZmZzZXQ9IjUwJSIgLz4KICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSJyZ2JhKDUxLCA1MSwgNTEsIDApIiBvZmZzZXQ9IjcwJSIgLz4KICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDwvZGVmcz4KICAgIDxyZWN0IHdpZHRoPSIxOTIwIiBoZWlnaHQ9IjkwMCIgZmlsbD0icmdiYSg1MSwgNTEsIDUxLCAwKSIgLz4KICAgIDxyZWN0IGlkPSJyIiB3aWR0aD0iMTkyMCIgaGVpZ2h0PSI5MDAiIGZpbGw9InVybCgjZy0xOTIwLTkwMCkiIC8+CiAgICA8YW5pbWF0ZSB4bGluazpocmVmPSIjciIgYXR0cmlidXRlTmFtZT0ieCIgZnJvbT0iLTE5MjAiIHRvPSIxOTIwIiBkdXI9IjFzIiByZXBlYXRDb3VudD0iaW5kZWZpbml0ZSIgIC8+CiAgPC9zdmc+"
+        src="{{ "ny-eve-sale-banner-new-fwefwe.png" | file_url }}" data-src="{{ "ny-eve-sale-banner-new-fwefwe.png" | file_url }}"
+        alt=""
+        width="100%"
+        style="--aspect-mobile:auto;--d:none;--d-tablet:none;--d-mobile:block;--h:600px;--h-tablet:500px;--h-mobile:auto;--w:100%;--w-tablet:100%;--w-mobile:auto"
+        class="adaptive-hero-banner"
+      />
+    
+    </picture>
+  
+  </div>
+
+        
+      </gp-hero-banner>
+       <script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-hero-banner-v2-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>
+
+  
+    </div>
+
+      
+    </gp-row>
+  
+        </section>
+      
+  
+    
+{% schema %}
+  {
+    "presets": [{ "name": "NYE-Sale-Banner" }],
+    "name": "NYE-Sale-Banner",
+    "tag": "section",
+    "class": "gps-597516236884017719 gps gpsil",
+    "settings": [{"type":"paragraph","content":"Section design by GemPages. [Click here to start design](https://admin.shopify.com/store/little-joe-woman/apps/gempages-cro/app/shopify/edit?pageType=THEME_SECTION&editorId=597516236884017719)"},{"type":"select","label":"Section Preload","id":"section_preload","options":[{"label":"On","value":"true"},{"label":"Off","value":"false"},{"label":"Off Lazy Script","value":"off_lazy_script"}],"default":"off_lazy_script"},{"type":"text","label":"Checksum","id":"checksum"},{"type":"html","id":"gg5zWTHBtFO_text","label":"gg5zWTHBtFO_text","default":"new year’s eve<br><i>party sale</i>"},{"type":"html","id":"ggFn5ngZEta_text","label":"ggFn5ngZEta_text","default":"25% OFF on bundles!"},{"type":"html","id":"gg1mYriK2q6_text","label":"gg1mYriK2q6_text","default":"promo runs from December 15-21 only"},{"type":"html","id":"gg2vRMqDeKC_label","label":"gg2vRMqDeKC_label","default":"Tap to view our stunning offer"},{"type":"html","id":"ggeGyTiRIR__text","label":"ggeGyTiRIR__text","default":"new year’s eve<br><i>party sale</i>"},{"type":"html","id":"ggGBJhkRubH_text","label":"ggGBJhkRubH_text","default":"25% OFF on bundles!"},{"type":"html","id":"ggq9CQIXa72_text","label":"ggq9CQIXa72_text","default":"promo runs from<br>December 15-21 only"},{"type":"html","id":"ggtCCrgytjF_label","label":"ggtCCrgytjF_label","default":"Tap to view our stunning offer"}],
+    "blocks": [{"type": "@app"}],
+    "locales": {}
+  }
+{% endschema %}

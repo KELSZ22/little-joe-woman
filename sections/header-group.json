@@ -1,0 +1,80 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "scrolling_announcement_z6W9eB": {
+      "type": "scrolling-announcement",
+      "blocks": {
+        "text_hE7WRA": {
+          "type": "text",
+          "settings": {
+            "text": "FREE GLOBAL SHIPPING ON ORDERS OVER $300 USD",
+            "link_text": "SHOP NOW",
+            "link": "shopify://collections/all"
+          }
+        },
+        "text_pJ4NPf": {
+          "type": "text",
+          "settings": {
+            "text": "FIRST ORDER COMES WITH A COMPLEMENTARY LACE CLUTCH BAG  — VALUED AT $85 USD",
+            "link_text": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_hE7WRA",
+        "text_pJ4NPf"
+      ],
+      "custom_css": [
+        ".announcement-track .announcement-item,.announcement-track .free-shipping {font-size: 13px !important;}",
+        "@media screen and (max-width: 768px) {.announcement-track .announcement-item, .announcement-track .free-shipping {font-size: 11px !important; }}"
+      ],
+      "settings": {
+        "custom_class": "",
+        "fs_threshold_text": "",
+        "color_scheme": "scheme-4",
+        "free_shipping_threshold": "",
+        "animation_speed": 500,
+        "spacing": 50,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "header": {
+      "type": "header",
+      "custom_css": [
+        ".wishlisthero-header-block {width: 100%; margin-top: -4px;}"
+      ],
+      "settings": {
+        "logo_position": "top-center",
+        "menu": "sub-nav",
+        "menu_type_desktop": "dropdown",
+        "sticky_header_type": "on-scroll-up",
+        "show_line_separator": true,
+        "color_scheme": "scheme-1",
+        "menu_color_scheme": "scheme-4",
+        "enable_country_selector": true,
+        "enable_language_selector": false,
+        "enable_customer_avatar": false,
+        "mobile_logo_position": "center",
+        "margin_bottom": 0,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    }
+  },
+  "order": [
+    "scrolling_announcement_z6W9eB",
+    "header"
+  ]
+}

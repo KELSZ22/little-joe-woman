@@ -1,0 +1,25 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_556007246127956769": {
+      "settings": {
+        "checksum": "2a1f282b294ac8e0595bf122352aecffb9eb21f18c706e980c726a1e24308461_1_1_0_0__1",
+        "ggcsId4WM5E_text": "Returns",
+        "ggo75yUC-D1_text": "<p><span style=\"font-size:14px;\">We&nbsp;understand that it can be tricky purchasing something online before having the chance to try it on.</span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\">Our Little Joe Woman e-boutique offers a 14&nbsp;days return policy on all full priced items&nbsp;(excluding sale &amp; promotional items).</span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\">Provided the full price item is in its original condition, has the swing tag attached and has not been worn, altered or washed, you may request&nbsp;a return within 14&nbsp;days of receiving your item for a full refund or exchange.</span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\">If you wish to return an item please contact&nbsp;</span><a href=\"mailto:customerservice@littlejoewoman.com\"><span style=\"font-size:14px;\"><i><u>customerservice@littlejoewoman.com</u></i></span></a><span style=\"font-size:14px;\">&nbsp;to request a Return Authorisation number.</span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\">If you are requesting a refund a AUD$30/USD$20 handling &amp; restocking fee will be deducted from your total.</span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\">Please note:</span></p><ul><li><span style=\"font-size:14px;\">No refunds, exchanges or credit notes are offered on&nbsp;<strong>sale</strong>&nbsp;or<strong>&nbsp;promotional&nbsp;</strong>items.</span></li><li><span style=\"font-size:14px;\">No refunds on First Purchase discounts higher than 15% - we offer exchange only.</span></li><li><span style=\"font-size:14px;\">If you receive a&nbsp;<strong>Gift With Purchase</strong>&nbsp;for a qualifying purchase with your order and decide to return your items, you no longer qualify for the gift.</span></li><li><span style=\"font-size:14px;\">If you're requesting a refund and the gift's not returned with your items, you will be charged for it.</span></li></ul><p>&nbsp;</p><p><span style=\"font-size:14px;\"><strong>RETURN SHIPPING</strong></span><br><br><span style=\"font-size:14px;\">Returning to Little Joe Woman is simple!</span><br><br><span style=\"font-size:14px;\">On receiving your Return Authorisation Number, you will be provided with the address to post your return parcel to.</span><br><br><span style=\"font-size:14px;\">We will notify you by email once your return has been received and processed.</span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\"><strong>NEED&nbsp;MORE HELP?</strong></span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\">If at any time you have any questions, please email&nbsp;</span><a href=\"mailto:customerservice@littlejoewoman.com\"><span style=\"font-size:14px;\"><i><u>customerservice@littlejoewoman.com</u></i></span></a><span style=\"font-size:14px;\"><i>&nbsp;</i>during business hours (9 am to 5.30 pm) GMT+8.</span></p>",
+        "section_preload": "true"
+      },
+      "type": "gp-section-556007246127956769"
+    }
+  },
+  "order": [
+    "gp_section_556007246127956769"
+  ]
+}

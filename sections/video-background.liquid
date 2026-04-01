@@ -1,0 +1,247 @@
+{% style %}
+  .video-banner {
+    position: relative;
+    width: 100%;
+    height: {{ section.settings.desktop_height }}px;
+    overflow: hidden;
+  }
+
+  .video-banner__video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+  }
+
+  .video-banner__video.desktop {
+    display: block !important;
+  }
+
+  .video-banner__video.mobile {
+    display: none !important;
+  }
+
+  .video-banner__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, {{ section.settings.overlay_opacity }}%);
+    z-index: 2;
+  }
+
+  .video-banner__content {
+    position: absolute;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    max-width: 80%;
+    width: max-content;
+    z-index: 2;
+  }
+
+  .video-banner__heading {
+    font-size: calc(var(--font-heading-scale) * 4rem);
+    margin-bottom: 1rem;
+    color: #fff;
+    text-transform: uppercase;
+    font-family: var(--font-heading-family);
+    font-weight: bold;
+  }
+
+  .video-banner__subheading {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #fff;
+    max-width: 500px;
+    font-family: var(--font-body-family) !important;
+  }
+
+  .video-banner__button {
+    background-color: #000;
+    color: #fff;
+    display: inline-block;
+    width: 250px;
+    padding: 15px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 2rem;
+  }
+
+  .video-banner__button:hover {
+    background-color: #000;
+    color: #fff;
+  }
+
+  /* Content positioning */
+  .video-banner[data-position="top-left"] .video-banner__content { top: 10%; left: 10%; }
+  .video-banner[data-position="top-right"] .video-banner__content { top: 10%; right: 10%; }
+  .video-banner[data-position="bottom-left"] .video-banner__content { bottom: 10%; left: 10%; }
+  .video-banner[data-position="bottom-right"] .video-banner__content { bottom: 10%; right: 10%; }
+  .video-banner[data-position="center"] .video-banner__content { top: 50%; left: 50%; transform: translate(-50%, -50%); }
+
+  @media screen and (max-width: 749px) {
+    .video-banner {
+      height: {{ section.settings.mobile_height }}px;
+    }
+
+    .video-banner__video.desktop {
+      display: none !important;
+    }
+
+    .video-banner__video.mobile {
+      display: block !important;
+    }
+
+    .video-banner__heading {
+      font-size: calc(var(--font-heading-scale) * 2.5rem);
+      margin-bottom: 1rem;
+      color: #fff;
+      text-transform: uppercase;
+      font-family: var(--font-heading-family) !important;
+      font-weight: bold;
+    }
+
+    .video-banner__subheading {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      color: #fff;
+      max-width: 500px;
+      font-family: var(--font-body-family) !important;
+    }
+
+    .video-banner__button {
+      background-color: #000;
+      color: #fff;
+      display: inline-block;
+      width: 200px;
+      padding: 10px 25px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 2rem;
+    }
+  }
+{% endstyle %}
+
+<section class="video-banner {{ section.settings.custom_class }}" data-position="{{ section.settings.content_position }}">
+  <div class="video-banner__overlay"></div>
+
+  <div class="video-banner__content">
+    <h2 class="video-banner__heading h1">{{ section.settings.heading }}</h2>
+    <p class="video-banner__subheading subtitle">{{ section.settings.subheading }}</p>
+    {% if section.settings.button_link != blank %}
+      <a href="{{ section.settings.button_link }}" class="video-banner__button">{{ section.settings.button_text }}</a>
+    {% endif %}
+  </div>
+
+  {% if section.settings.video_url != blank %}
+    <video class="video-banner__video desktop" autoplay muted loop playsinline>
+      <source src="{{ section.settings.video_url.sources[1].url }}" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  {% else %}
+    <p style="color: white; text-align: center;">Please upload a video in the settings.</p>
+  {% endif %}
+
+  {% if section.settings.video_url_mobile != blank %}
+    <video class="video-banner__video mobile" autoplay muted loop playsinline>
+      <source src="{{ section.settings.video_url_mobile.sources[1].url }}" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  {% endif %}
+</section>
+
+{% schema %}
+{
+  "name": "Video Banner",
+  "settings": [
+    {
+      "type": "video",
+      "id": "video_url",
+      "label": "Background Video"
+    },
+    {
+      "type": "video",
+      "id": "video_url_mobile",
+      "label": "Background Video Mobile"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Your Heading Here"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Your Subheading Here"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "Learn More"
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": "Custom CSS Class"
+    },
+    {
+      "type": "range",
+      "min": 300,
+      "max": 1000,
+      "step": 10,
+      "id": "desktop_height",
+      "label": "Desktop height",
+      "default": 800
+    },
+    {
+      "type": "range",
+      "min": 300,
+      "max": 1000,
+      "step": 10,
+      "id": "mobile_height",
+      "label": "Mobile height",
+      "default": 300
+    },
+    {
+      "type": "select",
+      "id": "content_position",
+      "label": "Content Position",
+      "default": "center",
+      "options": [
+        { "value": "top-left", "label": "Top Left" },
+        { "value": "top-right", "label": "Top Right" },
+        { "value": "bottom-left", "label": "Bottom Left" },
+        { "value": "bottom-right", "label": "Bottom Right" },
+        { "value": "center", "label": "Center" }
+      ]
+    },
+    {
+      "type": "range",
+      "id": "overlay_opacity",
+      "label": "Overlay Opacity (%)",
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ],
+  "presets": [
+    {
+      "name": "Video Banner",
+    }
+  ]
+}
+{% endschema %}

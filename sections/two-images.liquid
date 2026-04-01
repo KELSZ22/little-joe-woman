@@ -1,0 +1,313 @@
+{% style %}
+  .two-images-section-{{ section.id }} {
+    display: flex;
+    justify-content: center;
+    padding: 0 0 10px 0;
+  }
+
+  .two-images-container-{{ section.id }} {
+    display: flex;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .image-one-{{ section.id }},
+  .image-two-{{ section.id }} {
+    background-size: cover;
+    background-position: center;
+    position: relative;
+  }
+
+  /* Overlay styling for desktop */
+  .image-overlay-{{ section.id }} {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: flex-start;
+    color: white;
+    width: 100%;
+    height: 100%;
+  }
+
+  .overlay-text-{{ section.id }} {
+    position: relative;
+    padding: 3rem;
+    z-index: 1;
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 0, {{ section.settings.overlay_opacity | times: 0.01 }})
+  }
+
+  .overlay-text-{{ section.id }} h3 {
+    color: #fff;
+    font-family: var(--font-body-family);
+    font-size: calc(var(--font-heading-scale) * 2rem);
+    margin: 1rem 0 0 0;
+  }
+
+  .overlay-text-{{ section.id }} p {
+    margin: 0.5rem 0 0;
+    line-height: 2rem;
+  }
+
+  .image-one-{{ section.id }} {
+    width: {{ section.settings.image_one_width }}%;
+    height: 300px;
+  }
+
+  .image-two-{{ section.id }} {
+    width: {{ 100 | minus: section.settings.image_one_width  }}%;
+    height: 300px;
+  }
+
+  .image-one-desktop-{{ section.id }} {
+    display: block;
+  }
+
+  .image-one-mobile-{{ section.id }} {
+    display: none;
+  }
+
+  .image-two-desktop-{{ section.id }} {
+    display: block;
+  }
+
+  .image-two-mobile-{{ section.id }} {
+    display: none;
+  }
+
+  .image-one-{{ section.id }} .image-one-desktop-{{ section.id }}, .image-two-{{ section.id }} .image-two-desktop-{{ section.id }} {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Mobile adjustments */
+  @media (max-width: 749px) {
+    .two-images-container-{{ section.id }} {
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .image-overlay-{{ section.id }} {
+      position: static;
+      background: none;
+      padding: 0;
+      height: auto;
+    }
+
+    .overlay-text-{{ section.id }} {
+      padding: 1rem;
+      background: none;
+      color: #000;
+    }
+
+    .image-one-{{ section.id }} {
+      width: 100%;
+      height: 100%;
+    }
+
+    .image-one-{{ section.id }} img {
+      aspect-ratio: 1/1;
+      object-fit: cover;
+    }
+
+    .overlay-text-{{ section.id }} h3 {
+      color: #000;
+    }
+
+    .image-two-{{ section.id }} {
+      width: 100%;
+      height: 100%;
+    }
+
+    .image-two-{{ section.id }} img {
+      aspect-ratio: 1/1;
+      object-fit: cover;
+    }
+
+    .image-one-desktop-{{ section.id }} {
+      display: none;
+    }
+
+    .image-one-mobile-{{ section.id }} {
+      display: block;
+    }
+
+    .image-two-desktop-{{ section.id }} {
+      display: none;
+    }
+
+    .image-two-mobile-{{ section.id }} {
+      display: block;
+    }
+
+  }
+{% endstyle %}
+
+<div class="page-width">
+  <div class="two-images-section-{{ section.id }} {{ section.settings.custom_class }}">
+    <div class="two-images-container-{{ section.id }}">
+      {% if section.settings.image_one_desktop != blank %}
+        <div
+          class="image-one-{{ section.id }}"
+        >
+          <img
+            src="{{ section.settings.image_one_desktop | image_url }}"
+            alt="{{ section.settings.image_one_desktop.alt }}"
+            width="100%"
+            height="auto"
+            class="image-one-desktop-{{ section.id }}"
+          >
+          <img
+            src="{{ section.settings.image_one_mobile | image_url }}"
+            alt="{{ section.settings.image_one_mobile.alt }}"
+            width="100%"
+            height="auto"
+            class="image-one-mobile-{{ section.id }}"
+          >
+          <div
+            class="image-overlay image-overlay-{{ section.id }}"
+          >
+            <div
+              class="overlay-text overlay-text-{{ section.id }}"
+            >
+              <h3>{{ section.settings.title_one }}</h3>
+              <p>{{ section.settings.text_one }}</p>
+              {% if section.settings.link_one != blank %}
+                <a href="{{ section.settings.link_one.url }}">Shop now</a>
+              {% endif %}
+            </div>
+          </div>
+        </div>
+      {% endif %}
+      {% if section.settings.image_two_desktop != blank %}
+        <div
+          class="image-two-{{ section.id }}"
+        >
+          <img
+            src="{{ section.settings.image_two_desktop | image_url }}"
+            alt="{{ section.settings.image_two_desktop.alt }}"
+            width="100%"
+            height="auto"
+            class="image-two-desktop-{{ section.id }}"
+          >
+          <img
+            src="{{ section.settings.image_two_mobile | image_url }}"
+            alt="{{ section.settings.image_two_mobile.alt }}"
+            width="100%"
+            height="auto"
+            class="image-two-mobile-{{ section.id }}"
+          >
+          <div
+            class="image-overlay image-overlay-{{ section.id }}"
+          >
+            <div
+              class="overlay-text overlay-text-{{ section.id }}"
+            >
+              <h3>{{ section.settings.title_two }}</h3>
+              <p>{{ section.settings.text_two }}</p>
+              {% if section.settings.link_two != blank %}
+                <a href="{{ section.settings.link_two.url }}">Shop now</a>
+              {% endif %}
+            </div>
+          </div>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Two Images",
+  "settings": [
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": "Custom class"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_one_desktop",
+      "label": "First Image - Desktop"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_one_mobile",
+      "label": "First Image - Mobile"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_two_desktop",
+      "label": "Second Image - Desktop"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_two_mobile",
+      "label": "Second Image - Mobile"
+    },
+    {
+      "type": "range",
+      "id": "image_one_width",
+      "label": "First Image Width (%)",
+      "default": 50,
+      "min": 20,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "type": "range",
+      "id": "overlay_opacity",
+      "label": "Image Overlay Intensity (%)",
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "type": "text",
+      "id": "title_one",
+      "label": "First Image Title",
+      "default": "First Image Title"
+    },
+    {
+      "type": "textarea",
+      "id": "text_one",
+      "label": "First Image Text",
+      "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "type": "text",
+      "id": "title_two",
+      "label": "Second Image Title",
+      "default": "Second Image Title"
+    },
+    {
+      "type": "textarea",
+      "id": "text_two",
+      "label": "Second Image Text",
+      "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "type": "url",
+      "id": "link_one",
+      "label": "Link one"
+    },
+    {
+      "type": "url",
+      "id": "link_two",
+      "label": "Link two"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Two Images",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

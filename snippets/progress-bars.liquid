@@ -1,0 +1,48 @@
+<style>
+  cart-goal-widget {
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+  }
+  cart-goal-widget .cart-goal-widget {
+    font-family: inherit;
+    margin: 1rem 0;
+  }
+
+  cart-goal-widget .progress-bar {
+    position: relative;
+    height: 8px !important;
+    background: #f0f0f0;
+    border-radius: 999px;
+    margin-top: 0.5rem;
+    overflow: hidden;
+  }
+
+  cart-goal-widget .bar {
+    height: 100%;
+    background: #000;
+    width: 0%;
+    transition: width 0.3s ease;
+    border-radius: 999px;
+    display: block;
+  }
+
+  cart-goal-widget .marker {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    opacity: 0.8;
+    height: 2px !important;
+  }
+  .progress-bar {
+    margin-bottom: 1rem;
+  }
+  #CartDrawer {
+    width: 100% !important;
+    max-width: 60rem !important;
+  }
+</style>
+
+<cart-goal-widget></cart-goal-widget>
+
+<script type="module" src="{{ 'cart-goals.js' | asset_url }}"></script>

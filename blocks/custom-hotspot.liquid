@@ -1,0 +1,231 @@
+{% assign hotspot_product = block.settings.product %}
+
+<div 
+  class="hotspot{% if block.settings.vertical >= 90 %} hotspot--bottom{% endif %}"
+  style="left:{{ block.settings.horizontal }}%;top:{{ block.settings.vertical }}%;"
+>
+  <button 
+    class="hotspot-trigger"
+    data-product-handle="{{ hotspot_product.handle }}"
+  >
+    <span class="hotspot-dot"></span>
+  </button>
+
+  <div class="hotspot-popover">
+    <div class="popover-grid">
+      <div class="popover-image">
+        {% if hotspot_product.images.size > 1 %}
+          <img src="{{ hotspot_product.images[1] | image_url }}">
+        {% else %}
+          <img src="{{ hotspot_product.featured_image | image_url }}">
+        {% endif %}
+      </div>
+      <div class="popover-info">
+        <div class="popover-info__product">
+          <div class="popover-title">{{ hotspot_product.title }}</div>
+          <span
+            class="stamped-product-reviews-badge"
+            data-id="{{ hotspot_product.id }}"
+            data-product-sku="{{ hotspot_product.handle }}"
+            data-product-type="{{hotspot_product.type}}"
+            data-product-title="{{hotspot_product.title}}"
+          >
+            {{ hotspot_product.metafields.stamped.badge }}
+          </span>
+          {% render 'price', product: hotspot_product %}
+        </div>
+        <a class="popover-link" href="{{ hotspot_product.url }}">View Product</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% javascript %}
+  document.querySelectorAll(".hotspot-trigger").forEach(btn => {
+    btn.addEventListener("click", async (e) => {
+      e.stopPropagation();
+
+      const hotspot = btn.closest(".hotspot");
+      const popover = hotspot.querySelector(".hotspot-popover");
+      const handle = btn.dataset.productHandle;
+
+      document.querySelectorAll(".hotspot")
+        .forEach(h => h.classList.remove("active"));
+
+      hotspot.classList.add("active");
+
+      if (!handle) return;
+
+      const res = await fetch(`/products/${handle}.js`);
+      const product = await res.json();
+
+      popover.querySelector(".popover-title").innerText = product.title;
+      popover.querySelector(".popover-price").innerText =
+        Shopify.formatMoney(product.price);
+
+      popover.querySelector(".popover-image").innerHTML =
+        `<img src="${product.images[0]}" alt="${product.title}">`;
+
+      popover.querySelector(".popover-link").href =
+        `/products/${product.handle}`;
+    });
+  });
+
+  document.addEventListener("click", () => {
+    document.querySelectorAll(".hotspot")
+      .forEach(h => h.classList.remove("active"));
+  });
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const isDesktop = window.matchMedia("(min-width: 720px)").matches;
+
+    if (!isDesktop) return;
+
+    const firstHotspot = document.querySelector(".hotspot-trigger");
+    if (firstHotspot) {
+      firstHotspot.click();
+    }
+  });
+{% endjavascript %}
+
+{% stylesheet %}
+  .hotspot {
+    position: absolute;
+    transform: translate(-50%, -50%);
+  }
+  .hotspot-trigger {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+  }
+  .hotspot-popover {
+    position: absolute;
+    top: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    width: 300px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15);
+    padding: 10px 14px;
+    opacity: 0;
+    pointer-events: none;
+    transition: all .25s ease;
+    z-index: 20;
+  }
+  .hotspot.active .hotspot-popover {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+    pointer-events: auto;
+  }
+  .hotspot--bottom .hotspot-popover {
+    margin-top: -150px !important;
+    margin-left: -50px !important;
+  }
+  .popover-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 15px;
+  }
+  .popover-image img {
+    width: 100%;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    display: block;
+  }
+  .popover-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 3px 0 3px 0;
+  }
+  .popover-title,
+  .popover-price {
+    margin: 0;
+    font-size: 14px;
+  }
+  .popover-title {
+    text-transform: uppercase;
+  }
+  .stamped-fa-star:before {
+    font-size: 14px;
+  }
+  .stamped-fa-star:before,
+  .stamped-badge-caption {
+    font-size: 13px;
+  }
+  .popover-link {
+    color: #000000;
+    text-decoration: underline;
+    text-transform: uppercase;
+  }
+  .hotspot-dot {
+    width: 14px;
+    height: 14px;
+    background: var(--hotspot-color);
+    border-radius: 50%;
+    display: block !important;
+    position: relative;
+  }
+  .hotspot-dot::before,
+  .hotspot-dot::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: var(--hotspot-color);;
+    animation: pulse 2s infinite;
+  }
+  .hotspot-dot::after {
+    animation-delay: 1s;
+  }
+  @keyframes pulse {
+    0% {
+      transform: scale(1);
+      opacity: 0.7;
+    }
+    100% {
+      transform: scale(2);
+      opacity: 0;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+    "name": "Hotspot",
+    "tag": null,
+    "settings": [
+        {
+            "type": "range",
+            "id": "horizontal",
+            "label": "Horizontal position",
+            "min": 10,
+            "max": 90,
+            "step": 1,
+            "default": 50,
+            "unit": "%"
+        },
+        {
+            "type": "range",
+            "id": "vertical",
+            "label": "Vertical position",
+            "min": 10,
+            "max": 90,
+            "step": 1,
+            "default": 50,
+            "unit": "%"
+        },
+        {
+            "type": "product",
+            "id": "product",
+            "label": "Product"
+        }
+    ],
+    "presets": [
+      {
+        "name": "Hotspot",
+        "category": "Custom blocks by AJ"
+      }
+    ]
+}
+{% endschema %}

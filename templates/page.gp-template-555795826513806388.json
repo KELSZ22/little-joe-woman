@@ -1,0 +1,56 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_555795990360097714": {
+      "settings": {
+        "checksum": "42ac5dbe8906e157aeba8622d16384d697694219ce63aa4a9d53f0b973b6e1fa_1_1_0_0__1",
+        "ggUH9NrV_Tw_text": "Frequently Asked Questions",
+        "section_preload": "true"
+      },
+      "type": "gp-section-555795990360097714"
+    },
+    "gp_section_555796751273952499": {
+      "settings": {
+        "checksum": "3059e6d41d326748a92da78ff67d5cab82ff8f6f1fa4716bee25162d10a38d33_1_1_0_0__1",
+        "gg08_JA3Vxp_text": "<p><strong>Orders &amp; Shipping</strong></p>",
+        "gg9_2SHJ7el_text": "<p>We ship to all locations worldwide by DHL.</p>",
+        "ggMu9u1LDMg_text": "<p>We are sorry, but once an order has been registered, it is processed automatically and cannot be canceled. The package can be returned as indicated in our<strong> </strong><a href=\"https://littlejoewoman.com/pages/returns-policy\"><strong><u>Return Policy</u></strong></a>.</p>",
+        "ggTtil7w8W3_text": "<p>Your order should arrive 5-7 business days for standard shipping, and 3-5 business days for express. The estimated delivery time is determined based on the delivery location.</p>",
+        "ggaIPQa0utK_childItem_0": "<p>How do I track my order?</p>",
+        "ggaIPQa0utK_childItem_1": "<p>When will my order arrive?</p>",
+        "ggaIPQa0utK_childItem_2": "<p>What are your shipping rates?</p>",
+        "ggaIPQa0utK_childItem_3": "<p>Where do you ship to?</p>",
+        "ggaIPQa0utK_childItem_4": "<p>Where can I find my order history?</p>",
+        "ggaIPQa0utK_childItem_5": "<p>How do I cancel my order?</p>",
+        "ggg6Xq2tfLE_text": "<p>Free standard shipping worldwide via DHL on orders over AUD$300/$USD200.<br>AUD$30/USD$20 standard shipping worldwide via DHL on orders under AUD$300/USD$200.<br>AUD$40/USD$30 express shipping (3 - 5 business days).</p>",
+        "ggihRw9ueat_text": "<p>On <a href=\"http://littlejoewoman.com\"><u>littlejoewoman.com</u></a> homepage, click person icon in the top right corner and you can see 'Order History' to review all your favorite items!</p>",
+        "ggkZQ68nP4S_text": "<p>As soon as your order has shipped, we'll notify you by email providing you with the tracking information for your package!</p>"
+      },
+      "type": "gp-section-555796751273952499"
+    },
+    "gp_section_555807167089738529": {
+      "settings": {
+        "checksum": "385b32de7e3515ca149f09d152a901ac8e26b5e4d7e095d7369ab15bff9ec036_1_1_0_0__1",
+        "gg80yArySIc_text": "<p>If you wish to return an item please contact <a href=\"mailto:customerservice@littlejoewoman.com\"><strong><u>customerservice@littlejoewoman.com</u></strong></a> to request a Return Authorisation number. One of our team members will reach out to you as soon as possible with the next steps!</p>",
+        "ggSfTHpJEvW_text": "<p>Our Little Joe Woman e-boutique offers a 14 days return policy on all full priced items (excluding sale &amp; promotional items).</p><p>&nbsp;</p><p>Provided the full price item is in its original condition, has the swing tag attached and has not been worn, altered or washed, you may request a return within 14 days of receiving your item for a full refund or exchange.</p><p>&nbsp;</p><p>If you are requesting a refund a AUD$30/USD$20 handling &amp; restocking fee will be deducted from your total.</p><p>&nbsp;</p><p>If you receive a Gift With Purchase for a qualifying purchase with your order and decide to return your items, you no longer qualify for the gift.</p><p>&nbsp;</p><p>If you’re requesting a refund and the gift’s not returned with your items, you will be charged for it.</p>",
+        "ggUd2zZo-pD_childItem_0": "<p>What is your return policy?</p>",
+        "ggUd2zZo-pD_childItem_1": "<p>How do I make a return request?</p>",
+        "gghxq_ofjwi_text": "<p><strong>RETURNS</strong></p>"
+      },
+      "type": "gp-section-555807167089738529"
+    }
+  },
+  "order": [
+    "gp_section_555795990360097714",
+    "gp_section_555796751273952499",
+    "gp_section_555807167089738529"
+  ]
+}

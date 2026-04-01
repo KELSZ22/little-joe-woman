@@ -1,0 +1,30 @@
+{% capture children %}
+  {% content_for 'blocks' %}
+{% endcapture %}
+
+{% render 'custom-image-hotspot-block', settings: block.settings, children: children %}
+
+{% schema %}
+{
+    "name": "Custom Hotspot Block",
+    "tag": null,
+    "blocks": [
+        {
+            "type": "custom-hotspot"
+        }
+    ],
+    "settings": [
+        {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+        }
+    ],
+    "presets": [
+      {
+        "name": "Custom Hotspot Block",
+        "category": "Custom blocks by AJ",
+      }
+    ]
+}
+{% endschema %}

@@ -1,0 +1,99 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_global_section_555150674677990480-1": {
+      "type": "gp-global-section-555150674677990480",
+      "settings": {
+        "section_preload": "true",
+        "checksum": "",
+        "ggmtbfmWkjc_text": "YOUR PERSONAL STYLIST",
+        "ggbkb0DXb4r_text": "If you have any questions about sizing, fit, color or anything else you may need to know about our brand, I will be here to personally answer all your inquiries.",
+        "ggPXvykXxnb_label": "CHAT WITH GAIL NOW"
+      }
+    },
+    "gp_global_section_555150710598009936-2": {
+      "type": "gp-global-section-555150710598009936",
+      "settings": {
+        "section_preload": "false",
+        "checksum": "",
+        "gg7q3WUG8OF_text": "FREE ALTERATIONS AND</strong></span><br><span style=\"font-size:14px;\"><strong>PERSONAL STYLING",
+        "ggMl7QLJqpb_text": "For your most perfect fit",
+        "ggjvAsUrNEe_text": "FREE WORLDWIDE SHIPPING",
+        "ggPC_xzreTY_text": "Via DHL on qualifying orders",
+        "gg2mFD5qRrf_text": "ETHICAL, SUSTAINABLE, &amp;</strong></span><br><span style=\"font-size:14px;\"><strong>FAIR TRADE",
+        "ggUmO9Qsyl-_text": "By a team of experienced &amp;</span></p><p><span style=\"font-size:14px;\">talented local women"
+      }
+    },
+    "gp_section_569369172803322901": {
+      "type": "gp-section-569369172803322901",
+      "blocks": {
+        "stamped_reviews_main_widget_3gtgJb": {
+          "type": "shopify://apps/stamped-reviews/blocks/main-widget/a103faaf-2125-4b0e-89fa-de5149736723",
+          "settings": {
+            "animation": true,
+            "tags_exclude": "",
+            "tags_include": "",
+            "search": "",
+            "linkify": true,
+            "use_metafields": false,
+            "sku_tagtype": "sku"
+          }
+        }
+      },
+      "block_order": [
+        "stamped_reviews_main_widget_3gtgJb"
+      ],
+      "settings": {
+        "checksum": "9d47b2d2014563a3ffa5618f4380b2ca7a3190834b048b544a614ec03c097858_1_1_1_0__1"
+      }
+    },
+    "gp_section_569369172803388437": {
+      "type": "gp-section-569369172803388437",
+      "blocks": {
+        "stamped_reviews_star_rating_badge_fNyUFf": {
+          "type": "shopify://apps/stamped-reviews/blocks/star-rating-badge/a103faaf-2125-4b0e-89fa-de5149736723",
+          "settings": {
+            "use_metafields": false,
+            "sku_tagtype": "sku",
+            "is_featured_product": false,
+            "featured_product_handle": ""
+          }
+        }
+      },
+      "block_order": [
+        "stamped_reviews_star_rating_badge_fNyUFf"
+      ],
+      "settings": {
+        "section_preload": "true",
+        "checksum": "5b008d4f96f5369765fdd53e03314b299bc058bcef78afa767c0193f19e4459e_1_1_1_0__1",
+        "gghwDzePB5R_text": "<p>For accurate sizing, please open the chart below to know which size is best for you in this style.</p>",
+        "gg3zuGxkvIR_childItem_0": "<p><u>Body Measurements chart</u></p>",
+        "ggHI28nh-5G_text": "<p>For accurate sizing, please open the chart below to know which size is best for you in this style.</p>",
+        "gg9RHtNSYpU_childItem_0": "<p><u>Shoe size measurement chart</u></p>",
+        "ggdr37UT9Vf_text": "<p>For accurate sizing, please open the chart below to know which size is best for you in this style.</p>",
+        "ggHlO8Q4eEM_childItem_0": "<p><u>Size guide</u></p>",
+        "ggqoX0TVgay_label": "Add to cart",
+        "ggqoX0TVgay_outOfStockLabel": "Out of stock",
+        "ggqoX0TVgay_unavailableLabel": "Unavailable",
+        "ggqoX0TVgay_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggqyupMzveO_childItem_0": "<p><span style=\"font-size:14px;\">Details &amp; Care</span></p>",
+        "ggqyupMzveO_childItem_1": "<p>Delivery &amp; Returns</p>",
+        "ggYPJcc0eHV_text": "<ul><li>﻿﻿Please allow 3 days for us to process your order.</li><li>﻿﻿All international orders are shipped via DHL.</li><li>﻿﻿Allow 5 - 7 days delivery for standard shipping and 3 - 5 business days for express.</li><li>﻿﻿Free DHL shipping on all orders of $300 USD.</li><li>﻿﻿We offer a 14 day return policy. Simply email us within 14 days of receiving your order to advise if you'd like to return your order and request a Return Authorisation number (This excludes sale &amp; promotional items).</li><li><a href=\"https://chatting.page/la48lfqqrjxutgw7ehsku7ttnefpbfhx\" target=\"_blank\">Chat with customer service</a>&nbsp;if you have any questions.</li></ul>"
+      }
+    }
+  },
+  "order": [
+    "gp_section_569369172803388437",
+    "gp_global_section_555150674677990480-1",
+    "gp_section_569369172803322901",
+    "gp_global_section_555150710598009936-2"
+  ]
+}

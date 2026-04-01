@@ -1,0 +1,139 @@
+<div class="custom-image-hotspot-container">
+    <div class="custom-image-hotspot swiper">
+        <div 
+            class="custom-image-hotspot__blocks swiper-wrapper"
+            style="--hotspot-color: {{ section.settings.hotspot_color }};"
+        >
+            {% content_for 'blocks' %}
+        </div>
+    </div>
+</div>
+
+{% stylesheet %}
+@media screen and (min-width: 720px) {
+    .custom-image-hotspot-container {
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+}
+/* .swiper {
+  overflow: visible !important;
+}
+.swiper-wrapper {
+  overflow: visible !important;
+} */
+{% endstylesheet %}
+
+{% javascript %}
+    const swiper = new Swiper('.custom-image-hotspot.swiper', {
+        slidesPerView: 1.1,
+        spaceBetween: 10,
+        breakpoints: {
+            480: {
+            slidesPerView: 1.2,
+            },
+            720: {
+            slidesPerView: 3,
+            spaceBetween: 20
+            }
+        }
+    });
+
+    
+    document.querySelectorAll(".hotspot-trigger").forEach(btn => {
+        btn.addEventListener("click", async (e) => {
+        e.stopPropagation();
+
+        const hotspot = btn.closest(".hotspot");
+        const popover = hotspot.querySelector(".hotspot-popover");
+        const handle = btn.dataset.productHandle;
+
+        document.querySelectorAll(".hotspot")
+            .forEach(h => h.classList.remove("active"));
+
+        hotspot.classList.add("active");
+
+        requestAnimationFrame(() => {
+            const popover = hotspot.querySelector(".hotspot-popover");
+            const rect = popover.getBoundingClientRect();
+            const padding = 12;
+
+            let offsetX = 0;
+
+            if (rect.left < padding) {
+                offsetX = padding - rect.left;
+            }
+
+            if (rect.right > window.innerWidth - padding) {
+                offsetX = (window.innerWidth - padding) - rect.right;
+            }
+
+            
+            if (rect.bottom > window.innerHeight - padding) {
+                popover.style.top = "auto";
+                popover.style.bottom = "26px";
+            }
+
+            popover.style.transform =
+                `translateX(calc(-50% + ${offsetX}px)) translateY(0)`;
+        });
+
+        if (!handle) return;
+
+        const res = await fetch(`/products/${handle}.js`);
+        const product = await res.json();
+
+        popover.querySelector(".popover-title").innerText = product.title;
+        popover.querySelector(".popover-price").innerText =
+            Shopify.formatMoney(product.price);
+
+        popover.querySelector(".popover-image").innerHTML =
+            `<img src="${product.images[0]}" alt="${product.title}">`;
+
+        popover.querySelector(".popover-link").href =
+            `/products/${product.handle}`;
+        });
+    });
+
+    document.addEventListener("click", () => {
+        document.querySelectorAll(".hotspot")
+        .forEach(h => h.classList.remove("active"));
+    });
+
+    document.addEventListener("DOMContentLoaded", () => {
+        const isDesktop = window.matchMedia("(min-width: 720px)").matches;
+
+        if (!isDesktop) return;
+
+        const firstHotspot = document.querySelector(".hotspot-trigger");
+        if (firstHotspot) {
+        firstHotspot.click();
+        }
+    });
+{% endjavascript %}
+
+{% schema %}
+{
+    "name": "Custom Image Hotspot",
+    "class": "custom-image-hotspot-section",
+    "settings": [
+        {
+            "type": "color",
+            "id": "hotspot_color",
+            "label": "Hotspot color",
+            "default": "#FFFFFF"
+        }
+    ],
+    "blocks": [
+        {
+            "type": "custom-image-hotspot-block"
+        }
+    ],
+    "presets": [
+        {
+            "name": "Custom Image Hotspot",
+            "category": "Custom sections by AJ"
+        }
+    ]
+}
+{% endschema %}

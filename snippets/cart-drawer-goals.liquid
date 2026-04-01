@@ -1,0 +1,205 @@
+{% assign ai_gen_id = 'cartDrawerGoals' | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-progress-goals__title-{{ ai_gen_id }} {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #212529;
+    text-align: center;
+  }
+
+  .ai-progress-goal-{{ ai_gen_id }} {
+    margin-bottom: 10px;
+  }
+
+  .ai-progress-goal__header-{{ ai_gen_id }} {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+
+  .ai-progress-goal__name-{{ ai_gen_id }} {
+    font-size: 13px;
+    font-weight: 500;
+    color: #495057;
+    margin: 0;
+  }
+
+  .ai-progress-goal__amounts-{{ ai_gen_id }} {
+    font-size: 12px;
+    color: #6c757d;
+  }
+
+  .ai-progress-goal__bar-container-{{ ai_gen_id }} {
+    width: 100%;
+    height: 12px;
+    background-color: #e9ecef;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .ai-progress-goal__bar-{{ ai_gen_id }} {
+    height: 100%;
+    background: #000;
+    border-radius: 12px;
+    transition: width 0.3s ease;
+    position: relative;
+  }
+
+  .ai-progress-goal__percentage-{{ ai_gen_id }} {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 8px;
+    font-weight: 600;
+    color: #ffffff;
+    z-index: 2;
+    text-align: center;
+    width: 100%;
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-progress-goal__header-{{ ai_gen_id }} {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+{% endstyle %}
+
+<progress-goals-{{ ai_gen_id }}
+  class="ai-progress-goals-{{ ai_gen_id }}"
+  {{ block.shopify_attributes }}
+  data-cart-total="{{ cart.total_price }}"
+>
+  {% for i in (1..3) %}
+    {% liquid
+      assign goal_title_key = 'goal_' | append: i | append: '_title'
+      assign goal_amount_key = 'goal_' | append: i | append: '_amount'
+      assign goal_title = settings[goal_title_key]
+      assign goal_amount = settings[goal_amount_key]
+      assign goal_amount_cents = goal_amount | times: 100
+      assign percentage = 0
+      if goal_amount_cents > 0
+        assign percentage = cart.total_price | times: 100 | divided_by: goal_amount_cents
+        if percentage > 100
+          assign percentage = 100
+        endif
+      endif
+    %}
+
+    {% if goal_title != blank and goal_amount > 0 %}
+      <div class="ai-progress-goal-{{ ai_gen_id }}">
+        <div class="ai-progress-goal__header-{{ ai_gen_id }}">
+          <h4 class="ai-progress-goal__name-{{ ai_gen_id }}">{{ goal_title }}</h4>
+          <div class="ai-progress-goal__amounts-{{ ai_gen_id }}">
+            <span class="current-amount">{{ cart.total_price | money }}</span> /
+            <span class="goal-amount" data-goal-amount-cents="{{ goal_amount_cents }}">
+              {{- goal_amount_cents | money -}}
+            </span>
+          </div>
+        </div>
+        <div class="ai-progress-goal__bar-container-{{ ai_gen_id }}">
+          <div
+            class="ai-progress-goal__bar-{{ ai_gen_id }}"
+            data-goal-amount="{{ goal_amount_cents }}"
+            style="width: {{ percentage }}%"
+          >
+            <span class="ai-progress-goal__percentage-{{ ai_gen_id }}">{{ percentage }}%</span>
+          </div>
+        </div>
+      </div>
+    {% endif %}
+  {% endfor %}
+</progress-goals-{{ ai_gen_id }}>
+
+<script>
+  class ProgressGoals{{ ai_gen_id }} extends HTMLElement {
+    constructor() {
+      super();
+      this.cartTotal = 0;
+      this.updateProgressBars = this.updateProgressBars.bind(this);
+    }
+
+    connectedCallback() {
+      this.updateProgressBars();
+      document.addEventListener('cart:updated', this.updateProgressBars);
+    }
+
+    disconnectedCallback() {
+      document.removeEventListener('cart:updated', this.updateProgressBars);
+    }
+
+    formatMoney(cents) {
+      const currency = window?.Shopify?.currency?.active || 'USD';
+      return new Intl.NumberFormat(undefined, {
+        style: 'currency',
+        currency,
+      }).format(cents);
+    }
+
+    convertMoney(cents) {
+      const rate = window?.shopCurrencyRate || 1;
+      const amount = cents / 100;
+      return Math.round(amount * rate);
+    }
+
+updateProgressBars() {
+  fetch('/cart.js')
+    .then((res) => res.json())
+    .then((cart) => {
+      const formattedCartTotal = this.formatMoney(cart.total_price / 100);
+
+      this.querySelectorAll('.current-amount').forEach(el => {
+        el.textContent = formattedCartTotal;
+      });
+
+      this.querySelectorAll('.goal-amount').forEach(el => {
+        const raw = parseInt(el.dataset.goalAmountCents || '0', 10);
+        const convertedGoal = this.convertMoney(raw);
+        el.textContent = this.formatMoney(convertedGoal);
+      });
+
+      this.querySelectorAll('.ai-progress-goal-{{ ai_gen_id }}').forEach(goal => {
+        const bar = goal.querySelector('.ai-progress-goal__bar-{{ ai_gen_id }}');
+        const header = goal.querySelector('.ai-progress-goal__header-{{ ai_gen_id }}');
+        const goalTitle = goal.querySelector('.ai-progress-goal__name-{{ ai_gen_id }}')?.textContent?.trim();
+
+        const goalRaw = parseInt(bar.dataset.goalAmount || '0', 10);
+        const convertedGoal = this.convertMoney(goalRaw);
+        let percent = 0;
+
+        if (convertedGoal > 0) {
+          percent = Math.min(100, Math.round(cart.total_price / this.convertMoney(goalRaw)));
+        }
+
+        // Update width and percentage label
+        bar.style.width = percent + '%';
+        const label = bar.querySelector('[class^="ai-progress-goal__percentage-"]');
+        if (label) label.textContent = `${percent}%`;
+
+        // Add success message if goal is reached and not already shown
+        if (percent >= 100 && header) {
+          const msg = document.createElement('div');
+          msg.className = 'goal-success-message';
+          msg.style.cssText = `
+            font-size: 13px;
+            color: #000;
+            font-weight: 500;
+            margin-top: 4px;
+          `;
+          msg.textContent = `🎉 You received ${goalTitle}`;
+          header.innerHTML = msg.outerHTML;
+        }
+      });
+    })
+    .catch(err => console.error('Progress Goal error:', err));
+}
+
+  }
+
+  customElements.define('progress-goals-{{ ai_gen_id }}', ProgressGoals{{ ai_gen_id }});
+</script>

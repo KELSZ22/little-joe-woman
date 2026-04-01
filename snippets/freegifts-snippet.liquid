@@ -1,0 +1,17 @@
+<script>
+  const bogosProcess = () => {
+     setTimeout(() => {
+      window.BOGOS_CART?.refresh().done(() => {
+        window.BOGOS_CART?.open();
+        window.FGSECOMAPP?.fetchCheckoutEvents();
+      })
+    }, 1200);
+    window.FGSECOMAPP?.fetchCheckoutEvents()
+  }
+  document.addEventListener("fg-gifts:updated", async () => {
+    bogosProcess()
+  })
+   document.addEventListener("cart:add", async () => {
+    bogosProcess()
+  })
+</script>

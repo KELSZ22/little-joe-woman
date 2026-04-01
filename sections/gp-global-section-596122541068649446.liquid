@@ -1,0 +1,222 @@
+
+    {% render 'gp-head', isThemeSection: true %}
+    
+    <style {% if section.settings.section_preload == "false" %} class="gps-link gps-style" type="text/disabled-css" {% endif %}>.gps-596122541068649446.gps.gpsil [style*="--bg:"]{background:var(--bg)}.gps-596122541068649446.gps.gpsil [style*="--bga:"]{background-attachment:var(--bga)}.gps-596122541068649446.gps.gpsil [style*="--bgc:"]{background-color:var(--bgc)}.gps-596122541068649446.gps.gpsil [style*="--bgi:"]{background-image:var(--bgi)}.gps-596122541068649446.gps.gpsil [style*="--bgp:"]{background-position:var(--bgp)}.gps-596122541068649446.gps.gpsil [style*="--bgr:"]{background-repeat:var(--bgr)}.gps-596122541068649446.gps.gpsil [style*="--bgs:"]{background-size:var(--bgs)}.gps-596122541068649446.gps.gpsil [style*="--b:"]{border:var(--b)}.gps-596122541068649446.gps.gpsil [style*="--hvr-b:"]:hover{border:var(--hvr-b)}.gps-596122541068649446.gps.gpsil [style*="--focus-b:"]:focus{border:var(--focus-b)}.gps-596122541068649446.gps.gpsil [style*="--bb:"]{border-bottom:var(--bb)}.gps-596122541068649446.gps.gpsil [style*="--hvr-bb:"]:hover{border-bottom:var(--hvr-bb)}.gps-596122541068649446.gps.gpsil [style*="--focus-bb:"]:focus{border-bottom:var(--focus-bb)}.gps-596122541068649446.gps.gpsil [style*="--bc:"]{border-color:var(--bc)}.gps-596122541068649446.gps.gpsil [style*="--bblr:"]{border-bottom-left-radius:var(--bblr)}.gps-596122541068649446.gps.gpsil [style*="--hvr-bblr:"]:hover{border-bottom-left-radius:var(--hvr-bblr)}.gps-596122541068649446.gps.gpsil [style*="--focus-bblr:"]:focus{border-bottom-left-radius:var(--focus-bblr)}.gps-596122541068649446.gps.gpsil [style*="--bbrr:"]{border-bottom-right-radius:var(--bbrr)}.gps-596122541068649446.gps.gpsil [style*="--hvr-bbrr:"]:hover{border-bottom-right-radius:var(--hvr-bbrr)}.gps-596122541068649446.gps.gpsil [style*="--focus-bbrr:"]:focus{border-bottom-right-radius:var(--focus-bbrr)}.gps-596122541068649446.gps.gpsil [style*="--bl:"]{border-left:var(--bl)}.gps-596122541068649446.gps.gpsil [style*="--bs:"]{border-style:var(--bs)}.gps-596122541068649446.gps.gpsil [style*="--bt:"]{border-top:var(--bt)}.gps-596122541068649446.gps.gpsil [style*="--hvr-bt:"]:hover{border-top:var(--hvr-bt)}.gps-596122541068649446.gps.gpsil [style*="--focus-bt:"]:focus{border-top:var(--focus-bt)}.gps-596122541068649446.gps.gpsil [style*="--btlr:"]{border-top-left-radius:var(--btlr)}.gps-596122541068649446.gps.gpsil [style*="--hvr-btlr:"]:hover{border-top-left-radius:var(--hvr-btlr)}.gps-596122541068649446.gps.gpsil [style*="--focus-btlr:"]:focus{border-top-left-radius:var(--focus-btlr)}.gps-596122541068649446.gps.gpsil [style*="--btrr:"]{border-top-right-radius:var(--btrr)}.gps-596122541068649446.gps.gpsil [style*="--hvr-btrr:"]:hover{border-top-right-radius:var(--hvr-btrr)}.gps-596122541068649446.gps.gpsil [style*="--focus-btrr:"]:focus{border-top-right-radius:var(--focus-btrr)}.gps-596122541068649446.gps.gpsil [style*="--bw:"]{border-width:var(--bw)}.gps-596122541068649446.gps.gpsil [style*="--c:"]{color:var(--c)}.gps-596122541068649446.gps.gpsil [style*="--cg:"]{-moz-column-gap:var(--cg);column-gap:var(--cg)}.gps-596122541068649446.gps.gpsil [style*="--size:"]{font-size:var(--size)}.gps-596122541068649446.gps.gpsil [style*="--weight:"]{font-weight:var(--weight)}.gps-596122541068649446.gps.gpsil [style*="--gtc:"]{grid-template-columns:var(--gtc)}.gps-596122541068649446.gps.gpsil [style*="--h:"]{height:var(--h)}.gps-596122541068649446.gps.gpsil [style*="--jc:"]{justify-content:var(--jc)}.gps-596122541068649446.gps.gpsil [style*="--tdt:"]{text-decoration-thickness:var(--tdt)}.gps-596122541068649446.gps.gpsil [style*="--tdl:"]{text-decoration-line:var(--tdl)}.gps-596122541068649446.gps.gpsil [style*="--m:"]{margin:var(--m)}.gps-596122541068649446.gps.gpsil [style*="--mb:"]{margin-bottom:var(--mb)}.gps-596122541068649446.gps.gpsil [style*="--op:"]{opacity:var(--op)}.gps-596122541068649446.gps.gpsil [style*="--o:"]{order:var(--o)}.gps-596122541068649446.gps.gpsil [style*="--pc:"]{place-content:var(--pc)}.gps-596122541068649446.gps.gpsil [style*="--p:"]{padding:var(--p)}.gps-596122541068649446.gps.gpsil [style*="--pb:"]{padding-bottom:var(--pb)}.gps-596122541068649446.gps.gpsil [style*="--pl:"]{padding-left:var(--pl)}.gps-596122541068649446.gps.gpsil [style*="--pr:"]{padding-right:var(--pr)}.gps-596122541068649446.gps.gpsil [style*="--pt:"]{padding-top:var(--pt)}.gps-596122541068649446.gps.gpsil [style*="--rg:"]{row-gap:var(--rg)}.gps-596122541068649446.gps.gpsil [style*="--t:"]{transform:var(--t)}.gps-596122541068649446.gps.gpsil [style*="--w:"]{width:var(--w)}@media only screen and (max-width:1024px){.gps-596122541068649446.gps.gpsil [style*="--size-tablet:"]{font-size:var(--size-tablet)}.gps-596122541068649446.gps.gpsil [style*="--mb-tablet:"]{margin-bottom:var(--mb-tablet)}.gps-596122541068649446.gps.gpsil [style*="--pb-tablet:"]{padding-bottom:var(--pb-tablet)}.gps-596122541068649446.gps.gpsil [style*="--pl-tablet:"]{padding-left:var(--pl-tablet)}.gps-596122541068649446.gps.gpsil [style*="--pr-tablet:"]{padding-right:var(--pr-tablet)}.gps-596122541068649446.gps.gpsil [style*="--pt-tablet:"]{padding-top:var(--pt-tablet)}.gps-596122541068649446.gps.gpsil [style*="--w-tablet:"]{width:var(--w-tablet)}}@media only screen and (max-width:767px){.gps-596122541068649446.gps.gpsil [style*="--size-mobile:"]{font-size:var(--size-mobile)}.gps-596122541068649446.gps.gpsil [style*="--mb-mobile:"]{margin-bottom:var(--mb-mobile)}.gps-596122541068649446.gps.gpsil [style*="--pb-mobile:"]{padding-bottom:var(--pb-mobile)}.gps-596122541068649446.gps.gpsil [style*="--pl-mobile:"]{padding-left:var(--pl-mobile)}.gps-596122541068649446.gps.gpsil [style*="--pr-mobile:"]{padding-right:var(--pr-mobile)}.gps-596122541068649446.gps.gpsil [style*="--pt-mobile:"]{padding-top:var(--pt-mobile)}.gps-596122541068649446.gps.gpsil [style*="--w-mobile:"]{width:var(--w-mobile)}}.gps-596122541068649446 .gp-g-paragraph-1{font-family:var(--g-p1-ff);font-size:var(--g-p1-size);font-style:var(--g-p1-fs);font-weight:var(--g-p1-weight);letter-spacing:var(--g-p1-ls);line-height:var(--g-p1-lh)}.gps-596122541068649446 .gp-g-paragraph-2{font-family:var(--g-p2-ff);font-size:var(--g-p2-size);font-style:var(--g-p2-fs);font-weight:var(--g-p2-weight);letter-spacing:var(--g-p2-ls);line-height:var(--g-p2-lh)}.gps-596122541068649446 .gp-relative{position:relative}.gps-596122541068649446 .gp-mx-auto{margin-left:auto;margin-right:auto}.gps-596122541068649446 .gp-mb-0{margin-bottom:0}.gps-596122541068649446 .gp-flex{display:flex}.gps-596122541068649446 .gp-grid{display:grid}.gps-596122541068649446 .\!gp-hidden{display:none!important}.gps-596122541068649446 .gp-hidden{display:none}.gps-596122541068649446 .gp-w-max{width:-moz-max-content;width:max-content}.gps-596122541068649446 .gp-min-w-max{min-width:-moz-max-content;min-width:max-content}.gps-596122541068649446 .\!gp-max-w-max{max-width:-moz-max-content!important;max-width:max-content!important}.gps-596122541068649446 .gp-max-w-full{max-width:100%}.gps-596122541068649446 .gp-flex-1{flex:1 1 0%}.gps-596122541068649446 .gp-grid-rows-\[1fr\]{grid-template-rows:1fr}.gps-596122541068649446 .gp-flex-col{flex-direction:column}.gps-596122541068649446 .gp-flex-wrap{flex-wrap:wrap}.gps-596122541068649446 .gp-text-center{text-align:center}.gps-596122541068649446 .gp-text-g-text-2{color:var(--g-c-text-2)}.gps-596122541068649446 .gp-transition-colors{transition-duration:.15s;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-596122541068649446 .gp-duration-200{transition-duration:.2s}.gps-596122541068649446 .gp-ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}@media (max-width:1024px){.gps-596122541068649446 .tablet\:\!gp-hidden{display:none!important}.gps-596122541068649446 .tablet\:gp-hidden{display:none}}@media (max-width:767px){.gps-596122541068649446 .mobile\:\!gp-hidden{display:none!important}.gps-596122541068649446 .mobile\:gp-hidden{display:none}}.gps-596122541068649446 .\[\&_\*\]\:gp-max-w-full *{max-width:100%}</style>
+    
+  
+    
+    
+    
+
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+
+    
+        <section
+          class="gp-mx-auto gp-max-w-full [&_*]:gp-max-w-full {% if section.settings.section_preload == "false" %}gps-lazy {% endif %}"
+          style="--w:100%;--w-tablet:calc(var(--g-ct-w, 100%) + 2 * var(--g-ct-p, 15px));--w-mobile:calc(var(--g-ct-w, 100%) + 2 * var(--g-ct-p, 15px));--pl:none;--pl-tablet:none;--pl-mobile:none;--pr:none;--pr-tablet:none;--pr-mobile:none"
+        >
+          
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"transparent","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"gYftEHNVuE"}' data-id="gYftEHNVuE" id="gYftEHNVuE" data-same-height-subgrid-container class="gYftEHNVuE gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--blockPadding:base;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--pt:0px;--pb:0px;--pt-mobile:0px;--pb-mobile:0px;--pt-tablet:0px;--pb-tablet:0px;--cg:16px;--rg:0px;--gtc:minmax(0, 12fr);--w:100%;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gTcntqtF2c gp-relative gp-flex gp-flex-col"
+    >
+      <div gp-el-wrapper style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-2xl);--mb-mobile:var(--g-s-2xl);--mb-tablet:var(--g-s-2xl)" class="gA11DNnI4x ">
+      
+    <gp-countdown-timer
+        data-id="gA11DNnI4x"
+        gp-href
+        class="gp-flex"
+        style="--jc:center"
+        gp-data='{"autoHideWhenTimeout":false,"behaviour":"standard","dateStandard":"2025-12-05T15:59:49.560Z","dayLabel":"Day","enableDay":true,"enableHour":true,"enableMinute":true,"enableSecond":true,"enableWeek":false,"hourLabel":"Hours","loopAfterFinish":true,"minuteLabel":"Minutes","redirectUrl":{"link":"","target":"_self","type":"stay-on-page"},"secondLabel":"Seconds","timeZone":"UTC+11","timerDaily":{"format":"am","hours":10,"mins":0},"timerEverygreen":{"days":0,"endTime":1764653329560,"hours":3,"mins":0,"startTime":1764642529560},"translate":"dayLabel,hourLabel,minuteLabel,secondLabel,weekLabel","weekLabel":"Week","uid":"gA11DNnI4x","builderData":{"advanced":{"border":{"desktop":{"normal":{"border":"none","borderType":"none","borderWidth":"1px","color":"line-3","isCustom":true,"width":"1px 1px 1px 1px"}}},"boxShadow":{"desktop":{"normal":{}}},"d":{"desktop":true,"mobile":true,"tablet":true},"hasBoxShadow":{"desktop":{"normal":false}},"op":{"desktop":"100%"},"rounded":{"desktop":{"normal":{"bblr":"0px","bbrr":"0px","btlr":"0px","btrr":"0px","radiusType":"none"}}},"spacing-setting":{"desktop":{"link":false,"margin":{"bottom":"var(--g-s-2xl)"}},"edited":["desktop"],"mobile":{"margin":{"bottom":"var(--g-s-2xl)"}},"tablet":{"margin":{"bottom":"var(--g-s-2xl)"}}}},"label":"Countdown Timer","settings":{"autoHideWhenTimeout":false,"behaviour":"standard","dateStandard":"2025-12-05T15:59:49.560Z","dayLabel":"Day","enableDay":true,"enableHour":true,"enableMinute":true,"enableSecond":true,"enableWeek":false,"hourLabel":"Hours","loopAfterFinish":true,"minuteLabel":"Minutes","redirectUrl":{"link":"","target":"_self","type":"stay-on-page"},"secondLabel":"Seconds","timeZone":"UTC+11","timerDaily":{"format":"am","hours":10,"mins":0},"timerEverygreen":{"days":0,"endTime":1764653329560,"hours":3,"mins":0,"startTime":1764642529560},"translate":"dayLabel,hourLabel,minuteLabel,secondLabel,weekLabel","weekLabel":"Week"},"styles":{"backgroundItemColor":"bg-2","borderState":{"normal":{"border":"none","borderType":"none","borderWidth":"1px","isCustom":false,"width":"1px 1px 1px 1px"}},"colorLabel":"text-2","colorNumber":"text-2","enableLabelTextStyle":true,"horizontalGap":"8px","itemPadding":{"desktop":{"bottom":"8px","left":"24px","right":"24px","top":"8px"},"mobile":{"bottom":"8px","left":"16px","link":false,"right":"16px","top":"8px"}},"labelTypo":{"attrs":{"bold":true,"color":"text-1"},"custom":{"fontSize":{"desktop":"15px","mobile":"12px","tablet":"16px"}},"type":"paragraph-2"},"numTypo":{"attrs":{"bold":true,"color":"text-2"},"custom":{"fontSize":{"desktop":"23px","mobile":"18px","tablet":"21px"}},"type":"paragraph-1"},"padding":{"desktop":{"padding":{"bottom":"12px","left":"24px","right":"24px","top":"12px","type":"custom"}}},"roundedState":{"normal":{"bblr":"5px","bbrr":"5px","btlr":"5px","btrr":"5px","radiusType":"rounded"}},"textAlign":{"desktop":"center"},"verticalGap":"0px"},"tag":"Countdown","uid":"gA11DNnI4x","childrens":[],"type":"component"}}'>
+        <div id="section-countdown" class="gp-flex gp-flex-wrap gp-w-max gp-relative " style="gap:8px;--jc:center">
+          
+          
+          
+    <div style="--pl:24px;--pr:24px;--pt:8px;--pb:8px;--pl-mobile:16px;--pr-mobile:16px;--pt-mobile:8px;--pb-mobile:8px;--bs:none;--bw:1px 1px 1px 1px;--bblr:5px;--bbrr:5px;--btlr:5px;--btrr:5px;--hvr-bblr:5px;--hvr-bbrr:5px;--hvr-btlr:5px;--hvr-btrr:5px;--focus-bblr:5px;--focus-bbrr:5px;--focus-btlr:5px;--focus-btrr:5px;-undefined-bblr:5px;-undefined-bbrr:5px;-undefined-btlr:5px;-undefined-btrr:5px;--bg:var(--g-c-bg-2, bg-2)" class="gp-flex-1 gp-text-center gp-min-w-max !gp-max-w-max">
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gA11DNnI4x-text" id="day"
+        class="gA11DNnI4x"
+        style="--mb:0px;--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class="gp-countdown-number gp-text-g-text-2 gp-g-paragraph-1  gp-text-instant"
+          style="--w:100%;--tdt:auto;--size:23px;--size-tablet:21px;--size-mobile:18px;--weight:bold;--c:var(--g-c-text-2, text-2);word-break:break-word;overflow:hidden;--tdl:"
+        >
+          00
+        </div>
+      </div>
+    </div>
+    
+    
+         
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gA11DNnI4x-text"
+        class="gA11DNnI4x"
+        style="--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class=" gp-text-g-text-2 gp-g-paragraph-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--size:15px;--size-tablet:16px;--size-mobile:12px;--weight:bold;--c:var(--g-c-text-1, text-1);word-break:break-word;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggA11DNnI4x_dayLabel }}
+        </div>
+      </div>
+    </div>
+    
+    
+    </div>
+    
+          
+    <div style="--pl:24px;--pr:24px;--pt:8px;--pb:8px;--pl-mobile:16px;--pr-mobile:16px;--pt-mobile:8px;--pb-mobile:8px;--bs:none;--bw:1px 1px 1px 1px;--bblr:5px;--bbrr:5px;--btlr:5px;--btrr:5px;--hvr-bblr:5px;--hvr-bbrr:5px;--hvr-btlr:5px;--hvr-btrr:5px;--focus-bblr:5px;--focus-bbrr:5px;--focus-btlr:5px;--focus-btrr:5px;-undefined-bblr:5px;-undefined-bbrr:5px;-undefined-btlr:5px;-undefined-btrr:5px;--bg:var(--g-c-bg-2, bg-2)" class="gp-flex-1 gp-text-center gp-min-w-max !gp-max-w-max">
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gA11DNnI4x-text" id="hour"
+        class="gA11DNnI4x"
+        style="--mb:0px;--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class="gp-countdown-number gp-text-g-text-2 gp-g-paragraph-1  gp-text-instant"
+          style="--w:100%;--tdt:auto;--size:23px;--size-tablet:21px;--size-mobile:18px;--weight:bold;--c:var(--g-c-text-2, text-2);word-break:break-word;overflow:hidden;--tdl:"
+        >
+          00
+        </div>
+      </div>
+    </div>
+    
+    
+         
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gA11DNnI4x-text"
+        class="gA11DNnI4x"
+        style="--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class=" gp-text-g-text-2 gp-g-paragraph-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--size:15px;--size-tablet:16px;--size-mobile:12px;--weight:bold;--c:var(--g-c-text-1, text-1);word-break:break-word;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggA11DNnI4x_hourLabel }}
+        </div>
+      </div>
+    </div>
+    
+    
+    </div>
+    
+          
+    <div style="--pl:24px;--pr:24px;--pt:8px;--pb:8px;--pl-mobile:16px;--pr-mobile:16px;--pt-mobile:8px;--pb-mobile:8px;--bs:none;--bw:1px 1px 1px 1px;--bblr:5px;--bbrr:5px;--btlr:5px;--btrr:5px;--hvr-bblr:5px;--hvr-bbrr:5px;--hvr-btlr:5px;--hvr-btrr:5px;--focus-bblr:5px;--focus-bbrr:5px;--focus-btlr:5px;--focus-btrr:5px;-undefined-bblr:5px;-undefined-bbrr:5px;-undefined-btlr:5px;-undefined-btrr:5px;--bg:var(--g-c-bg-2, bg-2)" class="gp-flex-1 gp-text-center gp-min-w-max !gp-max-w-max">
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gA11DNnI4x-text" id="minute"
+        class="gA11DNnI4x"
+        style="--mb:0px;--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class="gp-countdown-number gp-text-g-text-2 gp-g-paragraph-1  gp-text-instant"
+          style="--w:100%;--tdt:auto;--size:23px;--size-tablet:21px;--size-mobile:18px;--weight:bold;--c:var(--g-c-text-2, text-2);word-break:break-word;overflow:hidden;--tdl:"
+        >
+          00
+        </div>
+      </div>
+    </div>
+    
+    
+         
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gA11DNnI4x-text"
+        class="gA11DNnI4x"
+        style="--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class=" gp-text-g-text-2 gp-g-paragraph-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--size:15px;--size-tablet:16px;--size-mobile:12px;--weight:bold;--c:var(--g-c-text-1, text-1);word-break:break-word;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggA11DNnI4x_minuteLabel }}
+        </div>
+      </div>
+    </div>
+    
+    
+    </div>
+    
+          
+    <div style="--pl:24px;--pr:24px;--pt:8px;--pb:8px;--pl-mobile:16px;--pr-mobile:16px;--pt-mobile:8px;--pb-mobile:8px;--bs:none;--bw:1px 1px 1px 1px;--bblr:5px;--bbrr:5px;--btlr:5px;--btrr:5px;--hvr-bblr:5px;--hvr-bbrr:5px;--hvr-btlr:5px;--hvr-btrr:5px;--focus-bblr:5px;--focus-bbrr:5px;--focus-btlr:5px;--focus-btrr:5px;-undefined-bblr:5px;-undefined-bbrr:5px;-undefined-btlr:5px;-undefined-btrr:5px;--bg:var(--g-c-bg-2, bg-2)" class="gp-flex-1 gp-text-center gp-min-w-max !gp-max-w-max">
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gA11DNnI4x-text" id="second"
+        class="gA11DNnI4x"
+        style="--mb:0px;--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class="gp-countdown-number gp-text-g-text-2 gp-g-paragraph-1  gp-text-instant"
+          style="--w:100%;--tdt:auto;--size:23px;--size-tablet:21px;--size-mobile:18px;--weight:bold;--c:var(--g-c-text-2, text-2);word-break:break-word;overflow:hidden;--tdl:"
+        >
+          00
+        </div>
+      </div>
+    </div>
+    
+    
+         
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gA11DNnI4x-text"
+        class="gA11DNnI4x"
+        style="--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class=" gp-text-g-text-2 gp-g-paragraph-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--size:15px;--size-tablet:16px;--size-mobile:12px;--weight:bold;--c:var(--g-c-text-1, text-1);word-break:break-word;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggA11DNnI4x_secondLabel }}
+        </div>
+      </div>
+    </div>
+    
+    
+    </div>
+    
+        </div>
+     </gp-countdown-timer>
+    <script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-countdown-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>
+  
+      </div>
+    </div>
+
+      
+    </gp-row>
+  
+        </section>
+      
+  
+    
+{% schema %}
+  {
+    "presets": [{ "name": "TDOC Countdown Timer" }],
+    "name": "TDOC Countdown Timer",
+    "tag": "section",
+    "class": "gps-596122541068649446 gps gpsil",
+    "settings": [{"type":"paragraph","content":"Section design by GemPages. [Click here to start design](https://admin.shopify.com/store/little-joe-woman/apps/gempages-cro/app/shopify/edit?pageType=THEME_SECTION&editorId=596122541068649446)"},{"type":"select","label":"Section Preload","id":"section_preload","options":[{"label":"On","value":"true"},{"label":"Off","value":"false"},{"label":"Off Lazy Script","value":"off_lazy_script"}],"default":"off_lazy_script"},{"type":"text","label":"Checksum","id":"checksum"},{"type":"html","id":"ggA11DNnI4x_dayLabel","label":"ggA11DNnI4x_dayLabel","default":"Day"},{"type":"html","id":"ggA11DNnI4x_hourLabel","label":"ggA11DNnI4x_hourLabel","default":"Hours"},{"type":"html","id":"ggA11DNnI4x_minuteLabel","label":"ggA11DNnI4x_minuteLabel","default":"Minutes"},{"type":"html","id":"ggA11DNnI4x_secondLabel","label":"ggA11DNnI4x_secondLabel","default":"Seconds"},{"type":"html","id":"ggA11DNnI4x_weekLabel","label":"ggA11DNnI4x_weekLabel","default":"Week"}],
+    "blocks": [{"type": "@app"}],
+    "locales": {}
+  }
+{% endschema %}

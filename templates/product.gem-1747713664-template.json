@@ -1,0 +1,322 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_yRENXg": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "stamped_reviews_star_rating_badge_wqAUEg": {
+          "type": "shopify:\/\/apps\/stamped-reviews\/blocks\/star-rating-badge\/a103faaf-2125-4b0e-89fa-de5149736723",
+          "settings": {
+            "use_metafields": false,
+            "sku_tagtype": "sku",
+            "is_featured_product": false,
+            "featured_product_handle": ""
+          }
+        },
+        "custom_liquid_pzPrDX": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"short-description\">\n{% if product.metafields.custom.short_description != blank %}\n{{ product.metafields.custom.short_description | metafield_tag }}\n{% endif %}\n<\/div>"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "wishlist_plus_wishlist_pdp_button_jgiibf": {
+          "type": "shopify:\/\/apps\/wishlist-plus\/blocks\/wishlist-pdp-button\/80c3b1fc-3a8f-407e-8367-ffdeebb8b612",
+          "settings": {
+            "swym_atw_button_icon": "heart",
+            "swym_atw_display_btn_text": true,
+            "swym_button_position": "default",
+            "swym_atw_button_vertical_offset": 0,
+            "swym_atw_full_width": true,
+            "swym_atw_button_alignment": "center",
+            "swym_add_to_wishlist_color": "#ffffff",
+            "swym_added_to_wishlist_color": "#ffffff",
+            "swym_button_text_color": "#000000",
+            "swym_atw_border_color": "#000000",
+            "swym_atw_border_thickness": 1,
+            "swym_atw_button_border_radius": 0,
+            "swym_enable_hover_customization": false,
+            "swym_hover_add_to_wishlist_color": "#000000",
+            "swym_hover_added_to_wishlist_color": "#222222",
+            "swym_hover_button_text_color": "#ffffff",
+            "swym_hover_atw_border_color": "#000000",
+            "swym_hover_atw_border_thickness": 0,
+            "swym_hover_atw_button_border_radius": 0,
+            "swym_custom_css": ""
+          }
+        },
+        "custom_liquid_k7Qw9E": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'info-below-atc' %}"
+          }
+        },
+        "product_accordion_B3pked": {
+          "type": "product_accordion",
+          "settings": {
+            "title": "Editor's Notes",
+            "content": "",
+            "fallback_metafield": "editor_s_note",
+            "html_content": false,
+            "is_size_chart": false
+          }
+        },
+        "product_accordion_RDpjnV": {
+          "type": "product_accordion",
+          "settings": {
+            "title": "Size & Fit",
+            "content": "",
+            "fallback_metafield": "size_and_fit",
+            "html_content": false,
+            "is_size_chart": true
+          }
+        },
+        "product_accordion_J7djcT": {
+          "type": "product_accordion",
+          "settings": {
+            "title": "Details & Care",
+            "content": "",
+            "fallback_metafield": "details_and_care",
+            "html_content": false,
+            "is_size_chart": false
+          }
+        },
+        "product_accordion_aLkmCb": {
+          "type": "product_accordion",
+          "settings": {
+            "title": "Delivery & Returns",
+            "content": "<ul><li>﻿﻿Please allow 3 days for us to process your order.<\/li><li>﻿﻿All international orders are shipped via DHL.<\/li><li>﻿﻿Allow 5 - 7 days delivery for standard shipping and 3 - 5 business days for express.<\/li><li>﻿﻿Free DHL shipping on all orders of AUD$300 and USD$200.<\/li><li>﻿﻿We offer a 14 day return policy. Simply email us within 14 days of receiving your order to advise if you'd like to return your order and request a Return Authorisation number (This excludes sale & promotional items).<\/li><li><a href=\"https:\/\/chatting.page\/la48lfqqrjxutgw7ehsku7ttnefpbfhx\" target=\"_blank\" title=\"https:\/\/chatting.page\/la48lfqqrjxutgw7ehsku7ttnefpbfhx\">Chat with customer service<\/a> if you have any questions.<\/li><\/ul>",
+            "fallback_metafield": "",
+            "html_content": false,
+            "is_size_chart": false
+          }
+        }
+      },
+      "block_order": [
+        "title_yRENXg",
+        "price",
+        "stamped_reviews_star_rating_badge_wqAUEg",
+        "custom_liquid_pzPrDX",
+        "variant_picker",
+        "buy_buttons",
+        "wishlist_plus_wishlist_pdp_button_jgiibf",
+        "custom_liquid_k7Qw9E",
+        "product_accordion_B3pked",
+        "product_accordion_RDpjnV",
+        "product_accordion_J7djcT",
+        "product_accordion_aLkmCb"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "small",
+        "constrain_to_viewport": false,
+        "media_fit": "cover",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 44
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "17336975275aed1a15": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "image_banner_YfV9Lc": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_bbcWKp": {
+          "type": "heading",
+          "settings": {
+            "heading": "YOUR PERSONAL STYLIST",
+            "heading_size": "h2"
+          }
+        },
+        "text_tLMjRn": {
+          "type": "text",
+          "settings": {
+            "text": "“If you have any questions about sizing, fit, colour or anything else you may need to know about our brand, I will be here to personally answer all your enqueries.”",
+            "text_style": "body"
+          }
+        },
+        "buttons_pkWeEB": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "CHAT WITH GAIL NOW",
+            "button_link_1": "https:\/\/wa.me\/6282146561075",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false,
+            "button_label_3": "",
+            "button_link_3": "",
+            "button_style_secondary_3": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_bbcWKp",
+        "text_tLMjRn",
+        "buttons_pkWeEB"
+      ],
+      "settings": {
+        "custom_class": "personal-stylist",
+        "image": "shopify:\/\/shop_images\/gempages_551153789537616769-8dd9029c-ac8b-4458-bbe9-956e3f17cccf.jpg",
+        "image_2": "shopify:\/\/shop_images\/gempages_551153789537616769-8dd9029c-ac8b-4458-bbe9-956e3f17cccf.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "17403630792bb79ecb": {
+      "type": "apps",
+      "blocks": {
+        "stamped_reviews_main_widget_gzEdEL": {
+          "type": "shopify:\/\/apps\/stamped-reviews\/blocks\/main-widget\/a103faaf-2125-4b0e-89fa-de5149736723",
+          "settings": {
+            "animation": true,
+            "tags_exclude": "",
+            "tags_include": "",
+            "search": "",
+            "linkify": true,
+            "use_metafields": false,
+            "sku_tagtype": "sku"
+          }
+        }
+      },
+      "block_order": [
+        "stamped_reviews_main_widget_gzEdEL"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "multicolumn_BN3mDk": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_GWfK6h": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/gempages_551153789537616769-3c005440-52f2-4dfd-9b67-64b4c9debafb.png",
+            "title": "The finest edit in luxury",
+            "text": "<p>Finest edit of more than 200 international luxury brands<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_XzJVfU": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/gempages_551153789537616769-47044ae4-a25c-4cd1-8886-3ecfb0787832.png",
+            "title": "designer collaborations",
+            "text": "<p>Exclusive capsule collections that you won’t find anywhere else<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Cpawew": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/gempages_551153789537616769-462b95cb-14ce-4c8b-ac53-e4cfe5402219.png",
+            "title": "fast delivery",
+            "text": "<p>Deliver to over 130 countries<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_GWfK6h",
+        "column_XzJVfU",
+        "column_Cpawew"
+      ],
+      "settings": {
+        "custom_class": "usp",
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related-products",
+    "17336975275aed1a15",
+    "image_banner_YfV9Lc",
+    "17403630792bb79ecb",
+    "multicolumn_BN3mDk"
+  ]
+}

@@ -1,0 +1,55 @@
+{% assign current_date = 'now' | date: "%s" %}
+{% assign min_delivery_timestamp = current_date | plus: 432000 %}
+{% assign max_delivery_timestamp = current_date | plus: 864000 %}
+
+{% assign min_delivery_date = min_delivery_timestamp | date: "%Y-%m-%d" %}
+{% assign max_delivery_date = max_delivery_timestamp | date: "%Y-%m-%d" %}
+
+{% assign min_delivery_month = min_delivery_date | date: "%b" %}
+{% assign min_delivery_day = min_delivery_date | date: "%d" %}
+{% assign min_delivery_year = min_delivery_date | date: "%Y" %}
+
+{% assign max_delivery_month = max_delivery_date | date: "%b" %}
+{% assign max_delivery_day = max_delivery_date | date: "%d" %}
+{% assign max_delivery_year = max_delivery_date | date: "%Y" %}
+
+<div class="delivery-range">
+  <p class="delivery-range-text">
+    <span class="delivery-date-min">
+      {{ min_delivery_month }} {{ min_delivery_day }}, {{ min_delivery_year }}
+    </span>
+    -
+    <span class="delivery-date-max">
+      {{ max_delivery_month }} {{ max_delivery_day }}, {{ max_delivery_year }}
+    </span>
+  </p>
+</div>
+
+<style>
+  .delivery-range {
+    text-align: left;
+  }
+
+  .delivery-range-text {
+    font-size: 13px !important;
+    color: #333;
+    font-family: 'Open Sans', sans-serif;
+    letter-spacing: 0;
+  }
+
+  .estimated-delivery {
+    font-weight: bold;
+  }
+
+  .delivery-date-min, .delivery-date-max {
+    font-family: 'Open Sans', sans-serif;
+    letter-spacing: 0;
+  }
+
+  .delivery-range p {
+    margin: 0;
+    padding: 0;
+    font-family: 'Open Sans', sans-serif;
+    letter-spacing: 0;
+  }
+</style>

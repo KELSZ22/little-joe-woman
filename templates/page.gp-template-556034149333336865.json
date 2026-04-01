@@ -1,0 +1,25 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_556034188709463092": {
+      "settings": {
+        "checksum": "1693872bed6a312ac491aff23e51217c19bf5d406993341d4d1bd4832d376afd_1_1_0_0__1",
+        "ggIVIXNwGFX_text": "<strong>Privacy</strong>",
+        "ggd1H3zll1Q_text": "<p><span style=\"font-size:14px;\">Please be assured that we consider all the information you share with us totally private and confidential. At no point will we share, rent or sell your personal information without your consent.&nbsp;</span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\">In order to register as a user at Little Joe Woman, we will need to know your name, mailing address and e-mail address. In order to process credit card orders online, we will also need information including your billing address, shipping address, telephone number, credit card number, CCV 3 digit security code and your card&nbsp; expiration date.</span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\">We will use your billing and credit card information to process your order and inform you of its delivery. Please note that Little Joe Woman does not keep your credit card details on the Little Joe Woman website, and these details are therefore protected from any breach of security at the Little Joe Woman website. We may also use the information we collect to inform you of new goods and services via email. If you do not wish to receive these emails, please send an email to </span><a href=\"mailto:customerservice@littlejoewoman.com\"><span style=\"font-size:14px;\"><u>customerservice@littlejoewoman.com</u></span></a><span style=\"font-size:14px;\">.</span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\">Little Joe Woman will store a record of your transactions for a minimum of one year. Please note that for your security only a record of your transaction (excluding credit card details) is kept on the Little Joe Woman website.</span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\">SMS ABANDONED CART DISCLOSURE</span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\">Our brand uses cookies to keep track of items added to your cart. This assists us in reminding you of your choices and we can send you an update via sms.</span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\">THIRD PARTY DATA SHARING</span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\">We will not share your opt in to an SMS campaign with any third party for purposes unrelated to providing you with the services of that campaign.</span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\">We may share your Personal Data, including your SMS opt-in or consent status with third parties that help us provide our messaging services, including but not limited to platform providers, phone companies and any other vendors who assist us in the delivery of text messages.&nbsp;</span></p>",
+        "section_preload": "true"
+      },
+      "type": "gp-section-556034188709463092"
+    }
+  },
+  "order": [
+    "gp_section_556034188709463092"
+  ]
+}

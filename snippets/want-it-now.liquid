@@ -1,0 +1,54 @@
+{% style %}
+.info-box {
+  border: 1px solid #d1b3a1; /* Border color */
+  padding: 2rem;
+  text-align: center;
+  max-width: 100%;
+  margin: auto;
+  position: relative;
+  margin-bottom: 2rem !important;
+}
+
+.info-box__icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #d1b3a1;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  top: -25px; /* Adjusts icon position above the box */
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+}
+
+.info-box__title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-top: 1.5rem; /* Adjusts title position below icon */
+  color: #000;
+  font-family: var(--font-body-family);
+}
+
+.info-box__description {
+  font-size: 1.5rem;
+  color: #555;
+  margin-top: 0.5rem;
+}
+{% endstyle %}
+
+<div class="info-box">
+  <div class="info-box__icon">
+    <!-- Replace the src with the actual URL of your icon -->
+    <img src="https://cdn.shopify.com/s/files/1/0464/7337/9995/files/want-it-now-image.png?v=1731491810" alt="Icon" class="icon">
+  </div>
+  <h3 class="info-box__title">WANT IT NOW?</h3>
+  <p class="info-box__description">Choose "Pick up" at checkout to arrange your own courier and get your order on the same day!</p>
+</div>

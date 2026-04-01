@@ -1,0 +1,333 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_edmxxy": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_PR9tVm": {
+          "type": "heading",
+          "settings": {
+            "heading": "Wedding Gifts & Bridal Registry",
+            "heading_size": "h1"
+          }
+        },
+        "text_Lc7bdj": {
+          "type": "text",
+          "settings": {
+            "text": "All your favorite items for your most important occasions.",
+            "text_style": "body"
+          }
+        },
+        "buttons_qPWEpi": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Create my registry",
+            "button_link_1": "https://mayfairhome.co/pages/swym-registry-form?mode=create",
+            "button_style_secondary_1": true,
+            "button_label_2": "Find a registry",
+            "button_link_2": "https://mayfairhome.co/pages/swym-registry-manage",
+            "button_style_secondary_2": true,
+            "button_label_3": "Access my registry",
+            "button_link_3": "https://mayfairhome.co/pages/swym-registry-manage",
+            "button_style_secondary_3": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_PR9tVm",
+        "text_Lc7bdj",
+        "buttons_qPWEpi"
+      ],
+      "settings": {
+        "custom_class": "",
+        "image": "shopify://shop_images/Banner-min.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "desktop_content_position": "bottom-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-a3ce0c90-adab-44d1-8d7f-2421f671a20d",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "rich_text_m8Hkd3": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_EeTBz8": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Create the best beginnings with Mayfair & Co.</strong>",
+            "heading_size": "h1"
+          }
+        },
+        "text_3ktC7b": {
+          "type": "text",
+          "settings": {
+            "text": "<p>When planning a wedding in the Philippines, creating the perfect Bridal Registry can be both exciting and overwhelming.</p><p>At Mayfair & Co., we understand the importance of this special moment in your life. We're thrilled to introduce the Mayfair & Co. Bridal Registry, the finest choice for Bridal Registry in the Philippines!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_EeTBz8",
+        "text_3ktC7b"
+      ],
+      "settings": {
+        "custom_class": "",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": false,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multicolumn_slider_for_3_LdwmE9": {
+      "type": "multicolumn-slider-for-3",
+      "blocks": {
+        "column_7B3Bn6": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/VIP_Gifts.png",
+            "title": "VIP Gifts",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_bVW4qC": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Souvenrs.png",
+            "title": "Souvenirs",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_xxhWMV": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Wedding_Sponsor.png",
+            "title": "Wedding Sponsor",
+            "text": "",
+            "link_label": "See More",
+            "link": ""
+          }
+        },
+        "column_KcJjtd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/VIP_Gifts.png",
+            "title": "VIP GIFTS",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_7B3Bn6",
+        "column_bVW4qC",
+        "column_xxhWMV",
+        "column_KcJjtd"
+      ],
+      "custom_css": [
+        ".button {opacity: 0;}"
+      ],
+      "settings": {
+        "custom_class": "need-insparation",
+        "title": "NEED INSPIRATION?",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "See more",
+        "button_link": "",
+        "color_scheme": "scheme-3dd7a6db-77ac-4ba7-a8f5-f403cde256c5",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_xymDVz": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".wc_overall_review .wc_review_product_dropdown_content {margin-bottom: 5px;}",
+        "@media (max-width: 1199px) {.wc_review_layout_section {padding: 0 !important; }}",
+        ".wc_review_app_paginate {padding-bottom: 0px !important;}"
+      ],
+      "settings": {
+        "custom_liquid": "<div class=\"page-width\">\n  <div id=\"wc_all_review_page\" class=\"wc_review_main_content\" data-url=\"{{ shop.url }}\" data-limit=\"0\"\n    style=\": block;\"></div>\n</div>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_PcBHbL": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_hYAtmi": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Why Choose Mayfair & Co. for Your Bridal Registry in the Philippines?</strong>",
+            "heading_size": "h1"
+          }
+        },
+        "text_fWe3bj": {
+          "type": "text",
+          "settings": {
+            "text": "<ol><li><strong>Elegance Meets Utility:</strong> Mayfair & Co. is renowned for seamlessly blending elegance with functionality. Our Bridal Registry allows you to curate pieces that transform your home into a haven of beauty and practicality, setting the stage for a harmonious life together.</li><li><strong>Meticulously Designed:</strong> Every product in our collection undergoes a meticulous design process, ensuring that even the smallest details are perfect. We believe that exceptional design enhances the aesthetics and functionality of your home.</li><li><strong>Personalized Experience:</strong> Your Bridal Registry should be a reflection of your unique style and preferences. Mayfair & Co. offers a curated selection of items that can be personalized, making it a unique and personal extension of your journey as a couple.</li><li><strong>Exceptional Quality:</strong> We are committed to delivering exceptional quality. Our registry selections are not only stunning but also built to last, ensuring that your home remains warm and welcoming for years to come.</li><li><strong>Ease and Convenience:</strong> Creating your Mayfair & Co. Bridal Registry is simple and entirely free. Our user-friendly website allows you to add items with just a few clicks, making it easy for your guests to select the perfect gift for your special day.</li></ol>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_hYAtmi",
+        "text_fWe3bj"
+      ],
+      "settings": {
+        "custom_class": "",
+        "desktop_content_position": "center",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 20
+      }
+    },
+    "rich_text_MTy4wK": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_QFygX3": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Exclusive Benefits</strong>",
+            "heading_size": "h1"
+          }
+        },
+        "text_ym8cdm": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li><strong>FREE CONSULT</strong> with experienced Style Consultants who can help pick the right registry items for your newlywed home</li><li><strong>10% OFF</strong> on all items in the Bridal Registry throughout your registry timeline (from date of registry to wedding date).</li><li><strong>5% REBATE</strong> in form of a non-expiring GIFT VOUCHER based on the total eligible items purchased from your bridal registry</li><li><strong>FREE DELIVERY</strong> of Bridal Registry gifts to the couple’s home address.</li><li><strong>FREE LABEL APPLICATION</strong> on all your wedding registry items</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_QFygX3",
+        "text_ym8cdm"
+      ],
+      "settings": {
+        "custom_class": "",
+        "desktop_content_position": "center",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 12
+      }
+    },
+    "rich_text_J9rXeF": {
+      "type": "rich-text",
+      "blocks": {
+        "text_qbn7bk": {
+          "type": "text",
+          "settings": {
+            "text": "<p>When you choose to register with Mayfair & Co., you're not merely creating a list of items; you're embarking on a journey towards a more beautiful, organized, and harmonious home. Each selection tells a story of thoughtful design and impeccable craftsmanship, setting the stage for a lifetime of love and togetherness.</p><p>Mayfair & Co. is your perfect partner in creating a living space that reflects the warmth and elegance of your love story. Our Bridal Registry is your key to elevating your home into a masterpiece of beauty and utility, one carefully chosen piece at a time.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_qbn7bk"
+      ],
+      "settings": {
+        "custom_class": "",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "rich_text_Qd4C9Q": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_7crfMG": {
+          "type": "heading",
+          "settings": {
+            "heading": "Let's get you registered!",
+            "heading_size": "h1"
+          }
+        },
+        "button_bjznjM": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "",
+            "button_link": "{{ page.url }}",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_7crfMG",
+        "button_bjznjM"
+      ],
+      "settings": {
+        "custom_class": "",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-a25d9d00-7510-4c61-bfda-4660f7966c87",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    },
+    "custom_liquid_bYCrdA": {
+      "type": "custom-liquid",
+      "custom_css": [],
+      "settings": {
+        "custom_liquid": "<div style=\"background-color: #c39b82; padding: 20px; text-align: center;\">\n  <link href=\"https://calendar.google.com/calendar/scheduling-button-script.css\" rel=\"stylesheet\">\n  <script src=\"https://calendar.google.com/calendar/scheduling-button-script.js\" async></script>\n  <script>\n    (function() {\n      var targetDiv = document.currentScript.previousElementSibling;\n      window.addEventListener('load', function() {\n        calendar.schedulingButton.load({\n          url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ05QVVOEUWIHEOcESJU1YI3YZskkk0vCTW1Wi5wi3HFbyZjX4OIArpnW1EcnCINk9zZ0l0iTQ2k?gv=true',\n          color: '#FFFFFF', /* Background color of the button */\n          label: 'Book appointment',\n          target: targetDiv\n        });\n\n        // Apply custom font color to the button\n        const observer = new MutationObserver(() => {\n          const button = targetDiv.querySelector('.calendar-button');\n          if (button) {\n            button.style.color = '#6a4d4d'; /* Custom font color */\n            observer.disconnect(); // Stop observing once the button is styled\n          }\n        });\n        observer.observe(targetDiv, { childList: true });\n      });\n    })();\n  </script>\n</div>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_edmxxy",
+    "rich_text_m8Hkd3",
+    "multicolumn_slider_for_3_LdwmE9",
+    "custom_liquid_xymDVz",
+    "rich_text_PcBHbL",
+    "rich_text_MTy4wK",
+    "rich_text_J9rXeF",
+    "rich_text_Qd4C9Q",
+    "custom_liquid_bYCrdA"
+  ]
+}

@@ -1,0 +1,243 @@
+{% style %}
+  .megamenu-section-container {
+    position: relative;
+  }
+  .megamenu-wrapper {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0px;
+  }
+
+  .megamenu .page-width {
+    width: 100%;
+  }
+
+  .megamenu-left {
+    width: 25%;
+  }
+
+  .megamenu-right {
+    width: 75%;
+  }
+
+  .hidden {
+    display: none;
+  }
+{% endstyle %}
+
+<div class="megamenu-section-container">
+  <div id="megamenu" class="megamenu hidden">
+    <div class="page-width">
+      <div class="megamenu-wrapper">
+        <div class="megamenu-left">
+          <span id="backToMenu">
+            <svg width="30px" height="30px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M10.7672 7.5431C11.0672 7.25744 11.0788 6.78271 10.7931 6.48276C10.5074 6.18281 10.0327 6.17123 9.73276 6.4569L10.7672 7.5431ZM4.48276 11.4569C4.18281 11.7426 4.17123 12.2173 4.4569 12.5172C4.74256 12.8172 5.21729 12.8288 5.51724 12.5431L4.48276 11.4569ZM5.51724 11.4569C5.21729 11.1712 4.74256 11.1828 4.4569 11.4828C4.17123 11.7827 4.18281 12.2574 4.48276 12.5431L5.51724 11.4569ZM9.73276 17.5431C10.0327 17.8288 10.5074 17.8172 10.7931 17.5172C11.0788 17.2173 11.0672 16.7426 10.7672 16.4569L9.73276 17.5431ZM5 11.25C4.58579 11.25 4.25 11.5858 4.25 12C4.25 12.4142 4.58579 12.75 5 12.75V11.25ZM19 12.75C19.4142 12.75 19.75 12.4142 19.75 12C19.75 11.5858 19.4142 11.25 19 11.25V12.75ZM9.73276 6.4569L4.48276 11.4569L5.51724 12.5431L10.7672 7.5431L9.73276 6.4569ZM4.48276 12.5431L9.73276 17.5431L10.7672 16.4569L5.51724 11.4569L4.48276 12.5431ZM5 12.75H19V11.25H5V12.75Z" fill="#ffffff"></path> </g>
+            </svg>
+            Back
+          </span>
+          <ul>
+            {% for block in section.blocks %}
+              <li>
+                <a
+                  href="#"
+                  class="megamenu-collection {% if forloop.first %} active {% endif %}"
+                  data-collection-id="{{ block.id }}"
+                >
+                  <span>{{- block.settings.category_title -}}</span>
+                  <svg width="30px" height="30px" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path fill-rule="evenodd" clip-rule="evenodd" d="M6.18194 4.18185C6.35767 4.00611 6.6426 4.00611 6.81833 4.18185L9.81833 7.18185C9.90272 7.26624 9.95013 7.3807 9.95013 7.50005C9.95013 7.6194 9.90272 7.73386 9.81833 7.81825L6.81833 10.8182C6.6426 10.994 6.35767 10.994 6.18194 10.8182C6.0062 10.6425 6.0062 10.3576 6.18194 10.1819L8.86374 7.50005L6.18194 4.81825C6.0062 4.64251 6.0062 4.35759 6.18194 4.18185Z" fill="#ffffff"></path> </g>
+                  </svg>
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+
+        <div class="megamenu-right">
+          <span id="backToCategories">
+            <svg width="30px" height="30px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M10.7672 7.5431C11.0672 7.25744 11.0788 6.78271 10.7931 6.48276C10.5074 6.18281 10.0327 6.17123 9.73276 6.4569L10.7672 7.5431ZM4.48276 11.4569C4.18281 11.7426 4.17123 12.2173 4.4569 12.5172C4.74256 12.8172 5.21729 12.8288 5.51724 12.5431L4.48276 11.4569ZM5.51724 11.4569C5.21729 11.1712 4.74256 11.1828 4.4569 11.4828C4.17123 11.7827 4.18281 12.2574 4.48276 12.5431L5.51724 11.4569ZM9.73276 17.5431C10.0327 17.8288 10.5074 17.8172 10.7931 17.5172C11.0788 17.2173 11.0672 16.7426 10.7672 16.4569L9.73276 17.5431ZM5 11.25C4.58579 11.25 4.25 11.5858 4.25 12C4.25 12.4142 4.58579 12.75 5 12.75V11.25ZM19 12.75C19.4142 12.75 19.75 12.4142 19.75 12C19.75 11.5858 19.4142 11.25 19 11.25V12.75ZM9.73276 6.4569L4.48276 11.4569L5.51724 12.5431L10.7672 7.5431L9.73276 6.4569ZM4.48276 12.5431L9.73276 17.5431L10.7672 16.4569L5.51724 11.4569L4.48276 12.5431ZM5 12.75H19V11.25H5V12.75Z" fill="#ffffff"></path> </g>
+            </svg>
+            Back
+          </span>
+          {% for block in section.blocks %}
+            <div
+              class="category-content {% unless forloop.first %} hidden {% endunless %}"
+              data-collection-id="{{ block.id }}"
+            >
+              <div class="category-content-collections">
+                {% for collection in block.settings.collections %}
+                  <div class="category-content-collection">
+                    <div class="category-content-collection--item">
+                      <a href="{{ collection.url }}">
+                        <h3>
+                          <span>{{ collection.title }}</span>
+                          <svg
+                            width="18px"
+                            height="18px"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M4 12H20M20 12L14 6M20 12L14 18" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path> </g>
+                          </svg>
+                        </h3>
+                      </a>
+                      <ul>
+                        {% for product in collection.products limit: 4 %}
+                          <li>
+                            <a href="{{ product.url }}">{{ product.title }}</a>
+                          </li>
+                        {% endfor %}
+                        {% if collection.all_products_count > 4 %}
+                          <li style="margin-top: 1.5rem;">
+                            <a href="{{ collection.url }}" style="text-decoration: underline;">View all</a>
+                          </li>
+                        {% endif %}
+                      </ul>
+                    </div>
+                  </div>
+                {% endfor %}
+              </div>
+              <div class="category-content-product">
+                {% if block.settings.featured_product != blank %}
+                  <div class="featured-product-wrapper">
+                    <span>Featured product</span>
+                    <div class="image-wrapper">
+                      <img src="{{ block.settings.featured_product.featured_media | image_url: width: 533 }} }}">
+                    </div>
+                    <h3>{{ block.settings.featured_product.title }}</h3>
+                    {% comment %} <p>{{ block.settings.featured_product.metafields.custom.short_description | metafield_tag | truncate: 200 }}</p> {% endcomment %}
+                    <a href="{{ block.settings.featured_product.url }}" class="button button--primary">Learn more</a>
+                  </div>
+                {% endif %}
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // document.getElementById('HeaderDrawer-shop').addEventListener('click', function (e) {
+    //   e.preventDefault();
+    //   document.getElementById('link-shop').style.display = 'none';
+    //   document.getElementById('megamenu').classList.remove('hidden');
+    //   document.querySelector('.megamenu-left').classList.add('show');
+    // });
+
+    document.getElementById('backToCategories').addEventListener('click', function (e) {
+      e.preventDefault();
+      document.querySelector('.megamenu-right').classList.remove('show');
+    });
+
+    document.getElementById('backToMenu').addEventListener('click', function (e) {
+      e.preventDefault();
+      document.querySelector('.submenu-open').style.visibility = 'visible';
+      document.querySelector('.megamenu-left').classList.remove('show');
+      document.getElementById('megamenu').classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('.megamenu-collection').forEach((collection) => {
+      var megamenuRight = document.querySelector('.megamenu-right');
+      if (window.innerWidth >= 1199) {
+        collection.addEventListener('mouseover', function (e) {
+          e.preventDefault();
+
+          document.querySelectorAll('.megamenu-collection').forEach((collection) => {
+            collection.classList.remove('active');
+          });
+
+          e.currentTarget.classList.add('active');
+          let collectionId = this.dataset.collectionId;
+
+          // Hide all subcategories and products
+          document.querySelectorAll('.category-content').forEach((item) => {
+            item.classList.add('hidden');
+          });
+
+          // Show subcategories and products related to the clicked collection
+          document.querySelectorAll(`[data-collection-id="${collectionId}"]`).forEach((item) => {
+            item.classList.remove('hidden');
+          });
+
+          // Slide collections screen to left
+          megamenuRight.classList.add('show');
+        });
+      } else {
+        collection.addEventListener('click', function (e) {
+          e.preventDefault();
+
+          document.querySelectorAll('.megamenu-collection').forEach((collection) => {
+            collection.classList.remove('active');
+          });
+
+          e.currentTarget.classList.add('active');
+          let collectionId = this.dataset.collectionId;
+
+          // Hide all subcategories and products
+          document.querySelectorAll('.category-content').forEach((item) => {
+            item.classList.add('hidden');
+          });
+
+          // Show subcategories and products related to the clicked collection
+          document.querySelectorAll(`[data-collection-id="${collectionId}"]`).forEach((item) => {
+            item.classList.remove('hidden');
+          });
+
+          // Slide collections screen to left
+          megamenuRight.classList.add('show');
+        });
+      }
+    });
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Mega Menu",
+  "enabled_on": {
+    "groups": ["header"]
+  },
+  "settings": [
+    {
+      "type": "text",
+      "id": "menu_title",
+      "label": "Menu Title",
+      "default": "Shop All"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "category",
+      "name": "Category",
+      "settings": [
+        {
+          "type": "text",
+          "id": "category_title",
+          "label": "Category Title"
+        },
+        {
+          "type": "collection_list",
+          "id": "collections",
+          "label": "Select Collections"
+        },
+        {
+          "type": "product",
+          "id": "featured_product",
+          "label": "Featured Product"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Mega Menu",
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,41 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_556003203892642868": {
+      "settings": {
+        "checksum": "85214e7076d4850251ca9b108442553686c7b25ae0076e46cfb4810ab82d3b02_1_1_0_0__1",
+        "gg8ENR3C73B_errorMessage": "Can’t send email. Please try again later.",
+        "gg8ENR3C73B_successMessage": "Thanks for contacting us. We'll get back to you as soon as possible.",
+        "ggRG3rIAdmM_text": "<p><span style=\"font-size:14px;\">Little Joe Woman by Gail Elliott designs are for the modern woman.</span></p><p>&nbsp;</p><p><span style=\"font-size:14px;\">Women who are proud of who they are.</span><br><span style=\"font-size:14px;\">Women who like to look elegant with an edge.</span></p><p><span style=\"font-size:14px;\">Women who dress for themselves.</span></p><p><span style=\"font-size:14px;\">Women who love delicately feminine pieces sprinkled with rock-chic glamour.</span><br>&nbsp;</p><p><span style=\"font-size:14px;\">If you would like to become a retailer of our Little Joe Woman by Gail Elliott&nbsp;brand</span></p><p><span style=\"font-size:14px;\">please contact us at: </span><a href=\"mailto:customerservice@littlejoewoman.com\"><span style=\"font-size:14px;\"><i><u>customerservice@littlejoewoman.com</u></i></span></a></p>",
+        "ggm3ONtra3l_placeholder": "Email",
+        "ggmdExGiO9J_text": "<p><span style=\"font-size:14px;\"><strong>Message</strong></span></p>",
+        "ggo934Gk9fH_text": "<p><span style=\"font-size:14px;\"><strong>Name</strong></span></p>",
+        "ggp8XXfOzB0_placeholder": "Name",
+        "ggv9EH4v4b6_text": "<p><span style=\"font-size:14px;\"><strong>Email</strong></span></p>",
+        "ggvajGJeMRz_placeholder": "Message",
+        "ggx8dsW2BSF_label": "Send"
+      },
+      "type": "gp-section-556003203892642868"
+    },
+    "gp_section_556003532608636147": {
+      "settings": {
+        "checksum": "7177eb20a8cf2bc8e2237fdb6dcbd7657764aada3aea21b09ec4be104d28f752_1_1_0_0__1",
+        "ggLprueazXp_text": "Wholesale",
+        "section_preload": "true"
+      },
+      "type": "gp-section-556003532608636147"
+    }
+  },
+  "order": [
+    "gp_section_556003532608636147",
+    "gp_section_556003203892642868"
+  ]
+}

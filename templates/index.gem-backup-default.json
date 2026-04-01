@@ -1,0 +1,634 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner_qjXWrz": {
+      "type": "image-banner",
+      "blocks": {
+        "banner_stars_944EDE": {
+          "type": "banner_stars",
+          "settings": {
+            "text": "10,000+ Satisfied Customers Worldwide"
+          }
+        },
+        "text_GQj4eF": {
+          "type": "text",
+          "settings": {
+            "text": "Timeless pieces for life, work and everything in between.",
+            "text_style": "body"
+          }
+        },
+        "buttons_98jkhK": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "SHOP NOW",
+            "button_link_1": "shopify:\/\/collections\/newarrivals",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false,
+            "button_label_3": "",
+            "button_link_3": "",
+            "button_style_secondary_3": false
+          }
+        }
+      },
+      "block_order": [
+        "banner_stars_944EDE",
+        "text_GQj4eF",
+        "buttons_98jkhK"
+      ],
+      "settings": {
+        "custom_class": "main-image-banner",
+        "image": "shopify:\/\/shop_images\/gempages_551153789537616769-238cf2e8-fd74-43e0-ba33-2c19028f9826.webp",
+        "image_2": "shopify:\/\/shop_images\/gempages_551153789537616769-f05926ae-801c-4a9e-b920-867e76c4b9a8.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "free_items_nnVj9K": {
+      "type": "free-items",
+      "blocks": {
+        "column_ydJAPz": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/IMG_3870.jpg",
+            "title": "",
+            "text": "<p>Receive FREE sarong with every order. No minimum spend required.<\/p>"
+          }
+        },
+        "column_jUgbgJ": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/WhatsApp_Image_2025-03-24_at_12.34.23_PM.jpg",
+            "title": "",
+            "text": "<p>Receive FREE a Set of Beautiful Handmade Friendship Bracelets & a Necklace <span>when you spend over $400 USD<\/span>.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "column_ydJAPz",
+        "column_jUgbgJ"
+      ],
+      "settings": {
+        "columns_per_row": 2,
+        "image_position": "left"
+      }
+    },
+    "scrolling_logos_W6GFtf": {
+      "type": "scrolling-logos",
+      "blocks": {
+        "logo_hGjqbH": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/gempages_551153789537616769-6ade9e3f-947b-44dd-9147-531528635800.png",
+            "logo_width": 50
+          }
+        },
+        "logo_J6RiW4": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/gempages_551153789537616769-a394e543-3acc-4158-97a0-53081ca4133b.png",
+            "logo_width": 70
+          }
+        },
+        "logo_r3mWmg": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/gempages_551153789537616769-cce917b7-21bf-4660-b2ff-c2df663d924f.png",
+            "logo_width": 130
+          }
+        },
+        "logo_ewppXB": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/gempages_551153789537616769-a41e5179-3092-4ae2-a557-93efb29ceab3.png",
+            "logo_width": 170
+          }
+        },
+        "logo_fT98Hn": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/gempages_551153789537616769-931ddf0e-8c3b-4685-a6f1-3bd02f9f0d5f.png",
+            "logo_width": 70
+          }
+        },
+        "logo_dU8UmX": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/gempages_551153789537616769-c35fc68b-ce3f-4c48-8613-183587ce771c.png",
+            "logo_width": 80
+          }
+        },
+        "logo_8L8itM": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/gempages_551153789537616769-1c104d11-6bf7-47eb-b0d5-8e344b3750bd.png",
+            "logo_width": 100
+          }
+        },
+        "logo_g4ATXj": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/gempages_551153789537616769-8fc74821-8776-4db1-b1d7-48e232a1a0af.png",
+            "logo_width": 120
+          }
+        },
+        "logo_Bn9diT": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/gempages_551153789537616769-70670fd8-ae2f-4137-96b2-57e7fe1b2140.png",
+            "logo_width": 120
+          }
+        },
+        "logo_L4aHFM": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/gempages_551153789537616769-c3b0b4e1-0f01-4aa9-9e15-ba6dc6145de6.png",
+            "logo_width": 120
+          }
+        },
+        "logo_qAPYbr": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/gempages_551153789537616769-8a7be765-dedd-4c7a-85a0-e2de19ec55b4.png",
+            "logo_width": 50
+          }
+        },
+        "logo_edtiwR": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/gempages_551153789537616769-1baffd39-5d74-451a-baee-83e54aea5464.png",
+            "logo_width": 50
+          }
+        }
+      },
+      "block_order": [
+        "logo_hGjqbH",
+        "logo_J6RiW4",
+        "logo_r3mWmg",
+        "logo_ewppXB",
+        "logo_fT98Hn",
+        "logo_dU8UmX",
+        "logo_8L8itM",
+        "logo_g4ATXj",
+        "logo_Bn9diT",
+        "logo_L4aHFM",
+        "logo_qAPYbr",
+        "logo_edtiwR"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "scroll_speed": 30,
+        "spacing": 35,
+        "logo_width": 100,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_MkH9UE": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_XUpr6b": {
+          "type": "heading",
+          "settings": {
+            "heading": "2025 COLLECTION",
+            "heading_size": "h1"
+          }
+        },
+        "text_MQBJm6": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Refresh your wardrobe with Little Joe Woman's latest designs made with the same luxurious fabrics and feminine details.<\/p>"
+          }
+        },
+        "button_nDEy8G": {
+          "type": "button",
+          "settings": {
+            "button_label": "SHOP ALL",
+            "button_link": "shopify:\/\/collections\/all",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_XUpr6b",
+        "text_MQBJm6",
+        "button_nDEy8G"
+      ],
+      "settings": {
+        "custom_class": "collection-heading",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "collection_slider_qBeWrj": {
+      "type": "collection-slider",
+      "settings": {
+        "custom_class": "featured-collection-slider",
+        "title": "",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "best-sellers",
+        "products_to_show": 25,
+        "columns_desktop": 5,
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "video_background_zQCYaA": {
+      "type": "video-background",
+      "settings": {
+        "video_url": "shopify:\/\/files\/videos\/IMG_1762.mov",
+        "video_url_mobile": "shopify:\/\/files\/videos\/IMG_1761.mov",
+        "heading": "Best Sellers",
+        "subheading": "Explore our best-selling women's dresses — timeless styles and everyday favorites loved by all.",
+        "button_link": "shopify:\/\/collections\/best-sellers",
+        "button_text": "SHOP NOW",
+        "custom_class": "",
+        "desktop_height": 700,
+        "mobile_height": 500,
+        "content_position": "center",
+        "overlay_opacity": 0
+      }
+    },
+    "collection_list_FQz9i7": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_MNNBMz": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "designer-dresses-for-women",
+            "custom_title": "All Dresses"
+          }
+        },
+        "featured_collection_KAb9mf": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "maxi-dresses",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_JbDrky": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "below-knee-dresses",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_CKthPM": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "above-knee-dresses",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_VxRUnn": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "tops",
+            "custom_title": "Tops & Jackets"
+          }
+        },
+        "featured_collection_w7Gfe7": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "bottoms",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_bdRcfP": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "newarrivals",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_PKQgrd": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "womens-silk-slip-dresses",
+            "custom_title": "Slip Dresses"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_MNNBMz",
+        "featured_collection_KAb9mf",
+        "featured_collection_JbDrky",
+        "featured_collection_CKthPM",
+        "featured_collection_VxRUnn",
+        "featured_collection_w7Gfe7",
+        "featured_collection_bdRcfP",
+        "featured_collection_PKQgrd"
+      ],
+      "settings": {
+        "custom_class": "shop-by-category",
+        "title": "SHOP BY CATEGORY",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "color_scheme": "",
+        "show_view_all": true,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "chat_with_gail_YfV9Lc": {
+      "type": "chat-with-gail",
+      "blocks": {
+        "heading_bbcWKp": {
+          "type": "heading",
+          "settings": {
+            "heading": "YOUR PERSONAL STYLIST",
+            "heading_size": "h2"
+          }
+        },
+        "text_tLMjRn": {
+          "type": "text",
+          "settings": {
+            "text": "“If you have any questions about sizing, fit, colour or anything else you may need to know about our brand, I will be here to personally answer all your enqueries.”",
+            "text_style": "body"
+          }
+        },
+        "buttons_pkWeEB": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "CHAT WITH GAIL NOW",
+            "button_link_1": "https:\/\/wa.me\/6282146561075",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false,
+            "button_label_3": "",
+            "button_link_3": "",
+            "button_style_secondary_3": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_bbcWKp",
+        "text_tLMjRn",
+        "buttons_pkWeEB"
+      ],
+      "settings": {
+        "custom_class": "personal-stylist",
+        "image": "shopify:\/\/shop_images\/chat-with-gail-image-new-resized.png",
+        "image_2": "shopify:\/\/shop_images\/chat-with-gail-image-new-resized-edited-mobile.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "rich_text_cCpbrc": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_DWyWWY": {
+          "type": "heading",
+          "settings": {
+            "heading": "SHOP WHAT GAIL'S WEARING",
+            "heading_size": "h1"
+          }
+        },
+        "text_LtgUFT": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A collection of her most favorite pieces, curated for the woman who loves effortless elegance.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_DWyWWY",
+        "text_LtgUFT"
+      ],
+      "settings": {
+        "custom_class": "shop-what-gail-heading",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multicolumn_TLKVCE": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_673Tci": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/gempages_551153789537616769-c9a7-min.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_KcifiY": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/gempages_551153789537616769-c9a7053f-102c-44e3-bfe2-d18ad2ddc0f6.png",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_673Tci",
+        "column_KcifiY"
+      ],
+      "settings": {
+        "custom_class": "shop-what-gail-images",
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_AkMEMf": {
+      "type": "rich-text",
+      "blocks": {
+        "button_pmzXrV": {
+          "type": "button",
+          "settings": {
+            "button_label": "DISCOVER MORE",
+            "button_link": "https:\/\/littlejoewoman.com\/collections\/whatgailswearing",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "button_pmzXrV"
+      ],
+      "settings": {
+        "custom_class": "",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 52
+      }
+    },
+    "1740347008d0d13b3f": {
+      "type": "apps",
+      "blocks": {
+        "stamped_reviews_main_widget_rFw6dm": {
+          "type": "shopify:\/\/apps\/stamped-reviews\/blocks\/main-widget\/a103faaf-2125-4b0e-89fa-de5149736723",
+          "settings": {
+            "animation": true,
+            "tags_exclude": "",
+            "tags_include": "",
+            "search": "",
+            "linkify": true,
+            "use_metafields": false,
+            "sku_tagtype": "sku"
+          }
+        }
+      },
+      "block_order": [
+        "stamped_reviews_main_widget_rFw6dm"
+      ],
+      "custom_css": [
+        ".stamped-header-title {margin-bottom: 0 !important;}",
+        ".stamped-summary-caption {font-family: var(--font-heading-family);}"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "multicolumn_BN3mDk": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_GWfK6h": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/gempages_551153789537616769-4b3662a2-f8f4-47b5-afca-cb798a50a610.png",
+            "title": "Free alterations and personal styling",
+            "text": "<p>For your most perfect fit<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_XzJVfU": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/1_3.png",
+            "title": "Free worldwide shipping",
+            "text": "<p>Via DHL on qualifying order<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Cpawew": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/sustainable.png",
+            "title": "Ethical, sustainable, & fair trade",
+            "text": "<p>By a team of experienced and talented local women<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_GWfK6h",
+        "column_XzJVfU",
+        "column_Cpawew"
+      ],
+      "settings": {
+        "custom_class": "usp",
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "image_banner_qjXWrz",
+    "free_items_nnVj9K",
+    "scrolling_logos_W6GFtf",
+    "rich_text_MkH9UE",
+    "collection_slider_qBeWrj",
+    "video_background_zQCYaA",
+    "collection_list_FQz9i7",
+    "chat_with_gail_YfV9Lc",
+    "rich_text_cCpbrc",
+    "multicolumn_TLKVCE",
+    "rich_text_AkMEMf",
+    "1740347008d0d13b3f",
+    "multicolumn_BN3mDk"
+  ]
+}

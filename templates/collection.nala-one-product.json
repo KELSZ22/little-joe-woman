@@ -1,0 +1,64 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "custom_css": [
+        "/* Push collection title down */.collection-hero {padding-top: 30px !important;}"
+      ],
+      "settings": {
+        "show_collection_description": false,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "custom_css": [
+        ".wc_product_review_title {display: none;}",
+        " /* Center items when the list is CSS grid */.product-grid,.grid.product-grid,ul.product-grid {justify-items: center !important; justify-content: center !important;}"
+      ],
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "standard",
+        "enable_filtering": false,
+        "filter_type": "vertical",
+        "enable_sorting": false,
+        "columns_mobile": "1",
+        "collection_category_menu": "",
+        "padding_top": 16,
+        "padding_bottom": 0
+      }
+    },
+    "custom_liquid_MNx7cG": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"promo-gwp\">\n  <div class=\"promo-gwp__inner\">\n    <div class=\"promo-gwp__media\">\n      <img\n        src=\"https://cdn.shopify.com/s/files/1/0158/4864/files/IMG_8849.jpg?v=1770283389\"\n        alt=\"Free Lace Clutch Bag\"\n        class=\"promo-gwp__image\"\n      >\n    </div>\n\n    <div class=\"promo-gwp__panel\">\n      <p class=\"promo-gwp__text\">\n        Receive <strong>FREE</strong> Lace Clutch Bag valued at $85<br>\n        when you spend over $400 USD.\n      </p>\n    </div>\n  </div>\n</div>\n\n<style>\n/* Keep the whole block aligned like your page content */\n.promo-gwp{\n  padding: 0 20px;\n  margin-top: -10px; /* bring closer to products */\n}\n\n/* Two-column layout */\n.promo-gwp__inner{\n  display: flex;\n  align-items: stretch;  /* makes the beige panel match the image height */\n  gap: 0;                /* no gap so it feels like a 2-col card */\n  max-width: 700px;      /* controls how wide the whole block is */\n  margin: 0 auto;\n}\n\n/* Left column: image */\n.promo-gwp__media{\n  flex: 0 0 220px;       /* fixed image column width */\n}\n\n.promo-gwp__image{\n  width: 100%;\n  height: 100%;\n  object-fit: cover;     /* fills the column like your sample */\n  display: block;\n}\n\n/* Right column: beige text panel */\n.promo-gwp__panel{\n  flex: 1;\n  background: #f4ede5;\n  display: flex;\n  align-items: center;   /* vertical center text */\n  padding: 22px 26px;\n}\n\n/* Typography */\n.promo-gwp__text{\n  font-family: \"Libre Baskerville\", serif;\n  font-weight: 400;\n  font-size: 16px;\n  line-height: 1.6;\n  margin: 0;\n  max-width: 500px;      /* keeps text from stretching too wide */\n}\n\n.promo-gwp__text strong{\n  font-weight: 700;\n  letter-spacing: 0.4px;\n}\n\n/* Mobile: stack */\n@media (max-width: 749px){\n  .promo-gwp{\n    padding: 0 16px;\n    margin-top: 0;\n  }\n\n  .promo-gwp__inner{\n    flex-direction: column;\n    max-width: 520px;\n  }\n\n  .promo-gwp__media{\n    flex: none;\n    width: 100%;\n  }\n\n  .promo-gwp__image{\n    height: auto;\n    object-fit: contain;\n  }\n\n  .promo-gwp__panel{\n    text-align: center;\n    justify-content: center;\n    padding: 18px 18px;\n  }\n}\n</style>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "custom_liquid_MNx7cG"
+  ]
+}

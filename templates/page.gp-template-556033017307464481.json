@@ -1,0 +1,34 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_556033261583729907": {
+      "settings": {
+        "checksum": "cd2833c4e1d451644e3eb0f4e1fdd1b475b7860b0a90714f1d79445b2c7be105_1_1_0_0__1",
+        "gg0iZxOn1fE_placeholder": "Message",
+        "gg6Zt9P2m9L_text": "<strong>Help</strong>",
+        "ggPD99ai_KH_text": "<p>Email</p>",
+        "ggQjJbG9W7__errorMessage": "Can’t send email. Please try again later.",
+        "ggQjJbG9W7__successMessage": "Thanks for contacting us. We'll get back to you as soon as possible.",
+        "ggmOofjvf_p_text": "<p>Name</p>",
+        "ggnSQJLPyoo_text": "<p>Message</p>",
+        "ggrigBllo_5_label": "Send",
+        "ggvdkkQqGfh_placeholder": "Email",
+        "ggxqyQOSfSO_label": "<p>fill-in our customer contact form.</p>",
+        "ggyfWO2xeSV_placeholder": "Name",
+        "section_preload": "true"
+      },
+      "type": "gp-section-556033261583729907"
+    }
+  },
+  "order": [
+    "gp_section_556033261583729907"
+  ]
+}

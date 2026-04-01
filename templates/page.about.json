@@ -1,0 +1,499 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_bMP7jE": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_fT9d3h": {
+          "type": "heading",
+          "settings": {
+            "heading": "Mayfair & Co. A Life Solution",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_fT9d3h"
+      ],
+      "custom_css": [],
+      "settings": {
+        "custom_class": "about-us-banner-one",
+        "image": "shopify://shop_images/about-us-banner-image_1_1.png",
+        "image_2": "shopify://shop_images/about-us-banner-image_1_1.png",
+        "image_overlay_opacity": 30,
+        "image_height": "medium",
+        "desktop_content_position": "top-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
+      }
+    },
+    "image_with_text_BNJjPM": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_4iHC63": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Women Behind the Scenes",
+            "heading_size": "h1"
+          }
+        },
+        "text_nKpTEE": {
+          "type": "text",
+          "settings": {
+            "text": "<p>In running the business, the sisters know it takes more than a merging of their expertise. “It’s a funny dynamic,” Iris comments about working with her sisters. “Yes, we’re all family but we’re all BFFs… we understand each other’s strengths. There’s a lot of respect in what each strength is, and there is a lot of trust.”</p><p>Imee adds, “I learned not to react, but to listen first before I respond.” Armed with a background in interior design, she is now the Creative Director of Mayfair & Co. She works with her eldest sister Ivy, the atelier’s head of Brand and Marketing. Ivy was in a multinational consumer goods company before moving to Madrid as a full-time homemaker while handling several businesses remotely.</p><p>Meanwhile, Iris handles Global Supply Chain at Mayfair & Co. The role is perfect for her—after spending years with a digital media firm in the advertising industry. She also runs their family business on wholesale trading.</p><p>The sisters may have different backgrounds and are each expressive about their vision for the brand. Yet they work to arrive at a common ground, merging their passions to fuel Mayfair’s growth. “What makes Mayfair different is the trust and the bond has been way there longer,” Iris says.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_4iHC63",
+        "text_nKpTEE"
+      ],
+      "disabled": true,
+      "settings": {
+        "custom_class": "about-section-one",
+        "image": "shopify://shop_images/image.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_EFYGPK": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_hKHk6F": {
+          "type": "heading",
+          "settings": {
+            "heading": "Beyond Labels",
+            "heading_size": "h1"
+          }
+        },
+        "text_AtBy8J": {
+          "type": "text",
+          "settings": {
+            "text": "<p>“One of the things I really embrace is to never think that you are less than what you are… It doesn’t matter that I am a woman. I can be as strong as a man. I can succeed regardless of my gender. I can take on whatever a man can take on.” - Iris Pineda</p><p>Living at home takes a different narrative from building one. It takes heart, hard work, patience, and commitment to make the home one wants to live in. It should be the home one is proud of and feel comfortable in, a “haven” as Ivy calls it, or a “sanctuary” as Iris refers to it.</p><p>Everything they do now in building their homes is rooted in what they learned from their Mom. She was both a corporate executive and a homemaker. “I’m seeing how she handled herself in her career [and] that’s where I gravitated to,” Imee shares, bringing to mind the driven spirit of their Mom.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_hKHk6F",
+        "text_AtBy8J"
+      ],
+      "disabled": true,
+      "settings": {
+        "custom_class": "about-section-two",
+        "image": "shopify://shop_images/beyond-labels.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_adrxxE": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_KHV7U6": {
+          "type": "heading",
+          "settings": {
+            "heading": "Start every morning with beautifully organized essentials—preserved freshness, timeless style, and a perfect start to your day.",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_KHV7U6"
+      ],
+      "disabled": true,
+      "settings": {
+        "custom_class": "about-us-banner-two",
+        "image": "shopify://shop_images/about-us-banner-two_1_1.png",
+        "image_overlay_opacity": 0,
+        "image_height": "large",
+        "desktop_content_position": "top-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "image_with_text_ErczAE": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_4yzpkg": {
+          "type": "heading",
+          "settings": {
+            "heading": "Design with Purpose",
+            "heading_size": "h1"
+          }
+        },
+        "text_ktFMYn": {
+          "type": "text",
+          "settings": {
+            "text": "<p>“Mayfair is a life solution.To me, it helps makes sense of things. It’s easy for you to see things [and] to group them.” - Imee Magdaraog</p><p>In designing their houses, all sisters share a liking for a neutral palette. “We got this from our mom,” Iris says. When one steps into their home, light tints like soft beige welcome the guests, creating a bright yet pleasant atmosphere all around.</p><p>The fondness for such hues is part of the reason behind Mayfair & Co.’s signature palette. It makes sense, given the broad target market of homemakers. The colors can easily complement any house design. Yet the sisters emphasize the brand is not simply about the aesthetics of the products. “It’s truly a marry of beauty and utility,” Imee says.</p><p>Imee echoes a similar sentiment. “Mayfair is a life solution,” she says. “To me, it helps makes sense of things. It’s easy for you to see things [and] to group them.”</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_4yzpkg",
+        "text_ktFMYn"
+      ],
+      "disabled": true,
+      "settings": {
+        "custom_class": "about-section-three",
+        "image": "shopify://shop_images/design-with-purpose_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_yyxBLt": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_dcKQLR": {
+          "type": "heading",
+          "settings": {
+            "heading": "In The Comforts Of A Home",
+            "heading_size": "h1"
+          }
+        },
+        "text_UDDyFz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A typical day for each of the sisters differs yet is largely similar in balancing building a career and caring for the family. For mothers Ivy and Imee, a portion of their day involves tending to their children’s needs before and after they immerse in their work.</p><p>Any mother can attest to the difficulty of this challenge. It is why despite having a productive day, the three women would reflect on how each of their days went. It becomes an evaluation where they think about what they prefer in contrast to what everyone else needs at home. Imee shares that what works for her is sticking to a calendar to which Ivy agrees. “I have to timebox to distance [each aspect],” Imee clarifies. She ensures she has ample time for her family, her work, and for herself.</p><p>Iris explores a little different approach. “I’m a big fan of compartmentalization,” she says. When she gets home from work, an imaginary wall is built within her mind. From reading books and watching K-Dramas to hanging out with friends, Iris unwinds and sees to it that work doesn’t overtake her life.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_dcKQLR",
+        "text_UDDyFz"
+      ],
+      "disabled": true,
+      "settings": {
+        "custom_class": "about-section-four",
+        "image": "shopify://shop_images/in-the-comfort_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_TEXHzQ": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_TBBi73": {
+          "type": "heading",
+          "settings": {
+            "heading": "How It Started",
+            "heading_size": "h1"
+          }
+        },
+        "text_mxnyxd": {
+          "type": "text",
+          "settings": {
+            "text": "<p>It was the pandemic. </p><p>Schools, offices, and businesses were closed. Everyone was advised to stay home. With a lot more time to spend indoors, people looked for ways on how to make their houses more beautiful and more comfortable for work,studies, and everyday living. </p><p>Many invested in home renovation projects and began decluttering their spaces. </p><p>That’s when sisters Ivy, Iris, and Imee established the brand. When people needed home organizing products, Mayfair & Co. delivered.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_TBBi73",
+        "text_mxnyxd"
+      ],
+      "settings": {
+        "custom_class": "about-section-one",
+        "image": "shopify://shop_images/DSCF5824_1_1.jpg",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_RPj8FN": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_TKBkEK": {
+          "type": "heading",
+          "settings": {
+            "heading": "<em>Design Marries Function. Aesthetic Meets Practical.</em>",
+            "heading_size": "h1"
+          }
+        },
+        "text_RW4wCm": {
+          "type": "text",
+          "settings": {
+            "text": "<em>Our mission is to help customers transform their homes into beautifully organized spaces.</em>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_TKBkEK",
+        "text_RW4wCm"
+      ],
+      "custom_css": [
+        "@media screen and (min-width: 750px) {.banner__box {width: auto; max-width: 71rem; min-width: 70rem; }}"
+      ],
+      "settings": {
+        "custom_class": "about-us-banner-two",
+        "image": "shopify://shop_images/about-us-banner-two_1_1.png",
+        "image_2": "shopify://shop_images/about-us-banner-two_1_1.png",
+        "image_overlay_opacity": 20,
+        "image_height": "large",
+        "desktop_content_position": "top-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "image_with_text_V3myN4": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_8cr4Rm": {
+          "type": "heading",
+          "settings": {
+            "heading": "Homemaking Redefined",
+            "heading_size": "h1"
+          }
+        },
+        "text_cL43WD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>It’s no longer about domestic chores alone. Being a homemaker today requires a conscious choice. An ongoing effort to cultivate a meaningful life and transform a house into a home. <br/>A commitment. <br/><br/>However…<br/><br/>In this age where everyone juggles a lot of responsibilities, creating & maintaining a beautiful home is a tall order. <br/><br/>But it’s not impossible.<br/></p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_8cr4Rm",
+        "text_cL43WD"
+      ],
+      "settings": {
+        "custom_class": "about-section-four",
+        "image": "shopify://shop_images/IMG_3844_0a2ba22f-0cbd-4f8b-8bce-ea27dee2266d.jpg",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_Bm6jqb": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_eenBiE": {
+          "type": "heading",
+          "settings": {
+            "heading": "Design with Purpose",
+            "heading_size": "h1"
+          }
+        },
+        "text_cQfain": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Mayfair & Co. is not just another store offering household items and basic containers.<br/><br/>We want you to experience a home where everything has a place. Everything is in order. Everything is decanted. <br/><br/>Using our pieces and collections, homemaking becomes easier. Creating a home that you love is possible. <br/><br/>You can finally enjoy a mess-free, clutter-free house. A sanctuary designed by you and for you. <br/><br/>And we can’t wait to see your new home.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_eenBiE",
+        "text_cQfain"
+      ],
+      "disabled": true,
+      "settings": {
+        "custom_class": "about-section-three",
+        "image": "shopify://shop_images/design-with-purpose_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_W3kB4t": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_Lf9tBF": {
+          "type": "heading",
+          "settings": {
+            "heading": "Organize your mornings in style with our premium storage containers—keeping your cereal, oats, and essentials fresh and beautifully displayed.",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Lf9tBF"
+      ],
+      "disabled": true,
+      "settings": {
+        "custom_class": "about-us-banner-three",
+        "image": "shopify://shop_images/about-us-banner-three_1_-min.png",
+        "image_overlay_opacity": 0,
+        "image_height": "large",
+        "desktop_content_position": "top-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "image_banner_X48kzN": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_ckVUJH": {
+          "type": "heading",
+          "settings": {
+            "heading": "Design With Purpose",
+            "heading_size": "h1"
+          }
+        },
+        "text_GHcthD": {
+          "type": "text",
+          "settings": {
+            "text": "Mayfair & Co. is not just another store offering household items and basic containers.We want you to experience a home where everything has a place. Everything is in order. Everything is decanted. Using our pieces and collections, homemaking becomes easier. Creating a home that you love is possible. You can finally enjoy a mess-free, clutter-free house. A sanctuary designed by you and for you. And we can’t wait to see your new home.",
+            "text_style": "body"
+          }
+        },
+        "buttons_BrWN73": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "SHOP NOW",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": false,
+            "button_label_2": "READ FULL STORY",
+            "button_link_2": "https://mayfairhome.co/blogs/the-modern-homemaker/the-power-of-three",
+            "button_style_secondary_2": false,
+            "button_label_3": "",
+            "button_link_3": "",
+            "button_style_secondary_3": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_ckVUJH",
+        "text_GHcthD",
+        "buttons_BrWN73"
+      ],
+      "settings": {
+        "custom_class": "about-us-banner-three",
+        "image": "shopify://shop_images/about-us-banner-three_1_-min.png",
+        "image_2": "shopify://shop_images/about-us-banner-three_1_-min_1.png",
+        "image_overlay_opacity": 20,
+        "image_height": "large",
+        "desktop_content_position": "top-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_bMP7jE",
+    "image_with_text_BNJjPM",
+    "image_with_text_EFYGPK",
+    "image_banner_adrxxE",
+    "image_with_text_ErczAE",
+    "image_with_text_yyxBLt",
+    "image_with_text_TEXHzQ",
+    "image_banner_RPj8FN",
+    "image_with_text_V3myN4",
+    "image_with_text_Bm6jqb",
+    "image_banner_W3kB4t",
+    "image_banner_X48kzN"
+  ]
+}

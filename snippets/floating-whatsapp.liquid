@@ -1,0 +1,54 @@
+<!-- Floating Whatsapp Icon -->
+<a
+  href="https://wa.me/6282146561075"
+  target="_blank"
+  id="messenger-float"
+  aria-label="Chat on Messenger"
+  onclick="fbq('trackCustom','Whatsapp');ga('send','event','Whatsapp','Whatsapp','Whatsapp');"
+>
+  <img src="https://cdn.shopify.com/s/files/1/0158/4864/files/whatsapp-svgrepo-com.png?v=1750758973" width="50" height="50">
+</a>
+
+<style>
+  #messenger-float {
+    position: fixed;
+    bottom: 50px;
+    right: 20px;
+    z-index: 9999;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+    text-decoration: none;
+    
+  }
+
+  #messenger-float:hover {
+    transform: scale(1.1);
+  }
+
+  #messenger-float svg {
+    display: block;
+  }
+
+   #messenger-float img {
+     width: 60px;
+     height: 60px;
+     border-radius: 50%;
+     background: #fff;
+   }
+
+  @media screen and (max-width: 749px){
+     #messenger-float {
+       bottom: 20px;
+     }
+    #messenger-float img {
+     width: 50px;
+     height: 50px;
+     border-radius: 50%;
+   }
+  }
+</style>

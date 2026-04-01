@@ -1,0 +1,92 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_nzQzFw": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_fPCe8n": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Mayfair & Co. Corporate Gifting Program</strong>",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_fPCe8n"
+      ],
+      "settings": {
+        "custom_class": "",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_H7JFUU": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_pWtdxq": {
+          "type": "heading",
+          "settings": {
+            "heading": "Make your brand stand out",
+            "heading_size": "h1"
+          }
+        },
+        "text_pVRB3n": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Mayfair & Co. corporate gifting program is designed to make your next business gift memorable.</p><p>We offer a wide range of stylish & functional home gifts that will surely be appreciated by your employees, clients, and customers.</p><p>We understand that every company has different needs when it comes time for corporate gifting; therefore we provide you with flexibility and customization.</p><p>Our products are well-designed and made from premium materials. In addition, we offer products that are sustainable and environmentally friendly.</p><p>Customize the products and packaging to your specifications for gifts that your recipients will use and appreciate.</p><p>We offer a wide range of products and services that can be tailored to suit your needs. Our selection includes:</p><ul><li>Superior quality gifts and accessories</li><li>Customizable options for every budget</li><li>Door-to-door delivery</li></ul><p>Contact our Branded Merchandise Expert for more information</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_pWtdxq",
+        "text_pVRB3n"
+      ],
+      "settings": {
+        "custom_class": "",
+        "desktop_content_position": "center",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "contact_form_t8weUc": {
+      "type": "contact-form",
+      "settings": {
+        "heading": "Contact us",
+        "heading_size": "h1",
+        "color_scheme": "scheme-f86c48f7-f556-4bdb-85eb-f23d9d533094",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_nzQzFw",
+    "rich_text_H7JFUU",
+    "contact_form_t8weUc"
+  ]
+}

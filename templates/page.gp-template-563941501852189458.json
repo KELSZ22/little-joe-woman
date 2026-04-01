@@ -1,0 +1,30 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_global_section_567380009468036005-1": {
+      "type": "gp-global-section-567380009468036005",
+      "settings": {
+        "section_preload": "false",
+        "checksum": "",
+        "gguc7uL7gn6_text": "Please subscribe to receive 15% OFF your first purchase.",
+        "ggwYLN74ztv_text": "You will also receive our newsletters created by me with news on the latest trends, my fashion advice and travel tips.</p><p>&nbsp;</p><p>Plus, be the first to know about upcoming sales and gifts with purchase.</p><p>&nbsp;</p><p>Gail xx",
+        "gg5a3zNnECg_successMessage": "Thank you for subscribing! Check your email for your 15% OFF code. Excited to have you with us!",
+        "gg5a3zNnECg_errorMessage": "Can’t send email. Please try again later.",
+        "ggSpJaDYR3Y_placeholder": "Enter Your Email",
+        "gge--TKKi1g_label": "Subscribe",
+        "gg61ypfO9hn_text": "Join our list to stay in the loop! By doing so, you’re cool with our <a href=\"https://littlejoewoman.com/policies/terms-of-service\"><u>Terms and Conditions</u></a>."
+      }
+    }
+  },
+  "order": [
+    "gp_global_section_567380009468036005-1"
+  ]
+}

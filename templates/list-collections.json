@@ -1,0 +1,168 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-list-collections",
+      "disabled": true,
+      "settings": {
+        "title": "Collections",
+        "sort": "alphabetical",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "columns_mobile": "2"
+      }
+    },
+    "collection_list_QgB3fR": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_AbtBWJ": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "newarrivals",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_rTbfEN": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "best-sellers",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_QHez3E": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "womens-silk-slip-dresses",
+            "custom_title": "Slip Dresses"
+          }
+        },
+        "featured_collection_wxx6Qn": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "maxi-dresses",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_LfkQDa": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "below-knee-dresses",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_YiqbNF": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "above-knee-dresses",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_wBVMkk": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "designer-dresses-for-women",
+            "custom_title": "All Dresses"
+          }
+        },
+        "featured_collection_gk678A": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "tops",
+            "custom_title": "Tops & Jackets"
+          }
+        },
+        "featured_collection_iLPrmb": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "bottoms",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_gQG7bm": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "jumpsuits-playsuits",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_nGzheU": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "lingerie",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_aEAzFB": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "bags-shoes",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_7p6EE8": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "jewellery",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_3iVr8E": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "belts-and-scarves",
+            "custom_title": ""
+          }
+        },
+        "featured_collection_WVPCak": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "on-sale",
+            "custom_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_AbtBWJ",
+        "featured_collection_rTbfEN",
+        "featured_collection_QHez3E",
+        "featured_collection_wxx6Qn",
+        "featured_collection_LfkQDa",
+        "featured_collection_YiqbNF",
+        "featured_collection_wBVMkk",
+        "featured_collection_gk678A",
+        "featured_collection_iLPrmb",
+        "featured_collection_gQG7bm",
+        "featured_collection_nGzheU",
+        "featured_collection_aEAzFB",
+        "featured_collection_7p6EE8",
+        "featured_collection_3iVr8E",
+        "featured_collection_WVPCak"
+      ],
+      "settings": {
+        "custom_class": "shop-by-category",
+        "title": "SHOP BY CATEGORY",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collection_list_QgB3fR"
+  ]
+}
